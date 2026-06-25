@@ -13,3 +13,4 @@ This repository contains reusable documentation, templates, workflows, and gover
 ## Key References
 
 - [AI Platform Feature Comparison & Usage Guide](docs/ai-platforms/ai-platform-feature-comparison-and-usage-guide.md)
+- [Custom GPT Skill Prompt Library](docs/ai-platforms/prompts/skills/custom-gpts/README.md)
