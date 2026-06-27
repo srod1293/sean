@@ -1,38 +1,45 @@
 # Templates
 
-This folder contains reusable templates that can be copied, adapted, and reused across projects, workflows, documentation, and repeatable tasks.
+This folder contains reusable checklists, prompts, and workflow templates that help standardize AI-assisted work, documentation, decision-making, and operational processes.
 
 ## Purpose
 
-Use this folder to store standardized formats that help keep work consistent, clear, and easy to maintain over time.
+Use this folder for repeatable resources that can be copied, reused, or adapted across different tasks.
 
-Templates are useful for reducing rework, improving quality, and making repeatable processes easier to follow.
+Templates should help make work more consistent, easier to review, and easier to improve over time.
 
-## Recommended Contents
+## Available Templates
 
-Examples of templates that may belong here:
+| Template                                                            | Description                                                                                                             |
+| ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| [AI Platform Decision Checklist](ai-platform-decision-checklist.md) | Helps determine which AI platform, feature set, or workflow pattern should be used before starting an AI-assisted task. |
 
-- Meeting notes templates
-- Project planning templates
-- Requirements templates
-- Process documentation templates
-- Email templates
-- Issue or task templates
-- AI prompt templates
-- Status update templates
-- Resume or job application templates
-- Decision record templates
+## When to Use Templates
 
-## Suggested File Naming
+Use templates when:
 
-Use clear and descriptive names.
+* A task is likely to happen more than once
+* A decision needs to be documented consistently
+* A workflow needs repeatable inputs and outputs
+* A process should be easier to review or hand off
+* A prompt, checklist, or workflow can save time in the future
 
-Examples:
+## Recommended Future Templates
 
-```text
-meeting-notes-template.md
-project-plan-template.md
-requirements-template.md
-status-update-template.md
-ai-prompt-template.md
-decision-record-template.md
+| Future Template                         | Purpose                                                                                              |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `ai-workflow-design-template.md`        | Helps design repeatable AI-assisted workflows from start to finish.                                  |
+| `ai-tool-evaluation-template.md`        | Helps compare AI tools, features, pricing, governance, and use cases.                                |
+| `ai-agent-build-readiness-checklist.md` | Helps decide whether a workflow is ready to become an agent, skill, automation, or custom assistant. |
+| `mcp-server-evaluation-checklist.md`    | Helps evaluate whether an MCP server is safe, useful, and appropriate for a specific agent workflow. |
+
+## Maintenance Guidelines
+
+When adding or updating templates:
+
+1. Use clear, descriptive filenames.
+2. Keep templates reusable and task-focused.
+3. Include enough structure for repeat use, but avoid overcomplicating simple workflows.
+4. Update this README whenever a new template is added.
+5. Keep long-form explanation documents in `docs/`.
+6. Keep GitHub-specific process files in `.github/`.
