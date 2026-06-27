@@ -19,7 +19,8 @@ The goal is to help answer questions such as:
 | Document | Description |
 |---|---|
 | [AI Platform Feature Comparison & Usage Guide](ai-platform-feature-comparison-and-usage-guide.md) | Main reference guide comparing Claude, ChatGPT, Codex, Microsoft Copilot, Copilot Studio, and GitHub Copilot. Includes feature mappings, pros and cons, decision rules, and best-practice recommendations. |
-| [MCP Integration Patterns](mcp-integration-patterns.md) | Guidance for understanding MCP as an external tool and data integration layer for agent workflows, including permissions, authentication, safety, and implementation patterns. |                                       
+| [MCP Integration Patterns](mcp-integration-patterns.md) | Guidance for understanding MCP as an external tool and data integration layer for agent workflows, including permissions, authentication, safety, and implementation patterns. |
+| [Public API MCP Context Patterns](public-api-mcp-context-patterns.md) | Guidance for using public APIs as MCP-powered context sources for AI agent workflows, including API categories, example tools, use cases, governance considerations, and prototype recommendations. |                                  
 
 ## Recommended Future Additions
 
