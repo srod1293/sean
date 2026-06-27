@@ -10,10 +10,11 @@ Templates should help make work more consistent, easier to review, and easier to
 
 ## Available Templates
 
-| Template                                                              | Description                                                                                                             |
-| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [AI Platform Decision Checklist](ai-platform-decision-checklist.md)   | Helps determine which AI platform, feature set, or workflow pattern should be used before starting an AI-assisted task. |
-| [MCP Server Evaluation Checklist](mcp-server-evaluation-checklist.md) | Helps evaluate whether an MCP server is safe, useful, properly scoped, and appropriate for a specific agent workflow.   |
+| Template | Description |
+|---|---|
+| [AI Platform Decision Checklist](ai-platform-decision-checklist.md) | Helps determine which AI platform, feature set, or workflow pattern should be used before starting an AI-assisted task. |
+| [MCP Server Evaluation Checklist](mcp-server-evaluation-checklist.md) | Helps evaluate whether an MCP server is safe, useful, properly scoped, and appropriate for a specific agent workflow. |
+| [Public API MCP Evaluation Checklist](public-api-mcp-evaluation-checklist.md) | Helps evaluate whether a public API should be wrapped as an MCP tool for AI agent workflows, including use case fit, access requirements, rate limits, credential handling, response design, and prototype readiness. |
 
 
 ## When to Use Templates
