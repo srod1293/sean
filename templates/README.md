@@ -10,9 +10,11 @@ Templates should help make work more consistent, easier to review, and easier to
 
 ## Available Templates
 
-| Template                                                            | Description                                                                                                             |
-| ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [AI Platform Decision Checklist](ai-platform-decision-checklist.md) | Helps determine which AI platform, feature set, or workflow pattern should be used before starting an AI-assisted task. |
+| Template                                                              | Description                                                                                                             |
+| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| [AI Platform Decision Checklist](ai-platform-decision-checklist.md)   | Helps determine which AI platform, feature set, or workflow pattern should be used before starting an AI-assisted task. |
+| [MCP Server Evaluation Checklist](mcp-server-evaluation-checklist.md) | Helps evaluate whether an MCP server is safe, useful, properly scoped, and appropriate for a specific agent workflow.   |
+
 
 ## When to Use Templates
 
@@ -31,7 +33,7 @@ Use templates when:
 | `ai-workflow-design-template.md`        | Helps design repeatable AI-assisted workflows from start to finish.                                  |
 | `ai-tool-evaluation-template.md`        | Helps compare AI tools, features, pricing, governance, and use cases.                                |
 | `ai-agent-build-readiness-checklist.md` | Helps decide whether a workflow is ready to become an agent, skill, automation, or custom assistant. |
-| `mcp-server-evaluation-checklist.md`    | Helps evaluate whether an MCP server is safe, useful, and appropriate for a specific agent workflow. |
+
 
 ## Maintenance Guidelines
 
