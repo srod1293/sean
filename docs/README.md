@@ -6,6 +6,12 @@ This folder contains supporting documentation for the repository.
 
 Use this folder for guides, setup notes, process documentation, decision records, troubleshooting steps, and other long-term reference material.
 
+## Documentation Areas
+
+| Area                                   | Description                                                                                                                                                                         |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [AI Platforms](ai-platforms/README.md) | Reference guides for comparing AI platforms, selecting the right tool for specific workflows, documenting MCP integration patterns, and maintaining AI workflow guidance over time. |
+
 ## Recommended Contents
 
 - `overview.md` — high-level explanation of the project or repository
