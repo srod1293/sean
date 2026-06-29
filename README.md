@@ -110,6 +110,9 @@ docs/portfolio/
 - [Public API Catalog for MCP Context Strategy](docs/ai-platforms/mcp/public-api-catalog.md)
 - [UI Tools for AI Tool Product Development](docs/ai-platforms/ui-tools-for-ai-tool-product-development.md)
 - [Custom GPT Skill Prompt Library](docs/ai-platforms/prompts/skills/custom-gpts/README.md)
+- [MCP Integration and Public API Context Strategy](docs/ai-platforms/mcp/README.md)
+- [Public API Catalog for MCP Context Strategy](docs/ai-platforms/mcp/public-api-catalog.md)
+- [UI Tools for AI Tool Product Development](docs/ai-platforms/ui-tools-for-ai-tool-product-development.md)
 ```
 
 
@@ -262,7 +265,7 @@ This repository is designed around reusable templates.
 | UI Tool Evaluation Checklist | Select the right design, prototyping, or diagramming tool |
 | Governance Readiness Checklist | Review privacy, access, auditability, human approval, and operational risk |
 | Success Metrics Template | Define how the AI workflow will be measured |
-| UI Tool Evaluation Checklist | Select the right design, prototyping, or diagramming tool |
+
 
 ---
 
