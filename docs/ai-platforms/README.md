@@ -16,9 +16,15 @@ The goal is to help answer questions such as:
 
 ## Documents
 
-| Document                                                                                          | Description                                                                                                                                                                                                |
-| ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [AI Platform Feature Comparison & Usage Guide](ai-platform-feature-comparison-and-usage-guide.md) | Main reference guide comparing Claude, ChatGPT, Codex, Microsoft Copilot, Copilot Studio, and GitHub Copilot. Includes feature mappings, pros and cons, decision rules, and best-practice recommendations. |
+| Document | Description |
+| --- | --- |
+| [AI Platform Feature Comparison & Usage Guide](ai-platform-feature-comparison-and-usage-guide.md) | Compares AI platforms, coding tools, workflow assistants, and best-fit use cases. |
+| [Enterprise AI Product Solution Architecture Capability Model](enterprise-ai-product-solution-architecture-capability-model.md) | Defines the end-to-end enterprise AI architecture model from business strategy through measurement and scaling. |
+| [MCP Integration and Public API Context Strategy](mcp/README.md) | Index for MCP tool design, public API context strategy, and AI-accessible business capabilities. |
+| [Public API Catalog for MCP Context Strategy](mcp/public-api-catalog.md) | Catalog of public APIs and open data sources for AI MCP workflows, monitoring, analysis, and decision support. |
+| [UI Tools for AI Tool Product Development](ui-tools-for-ai-tool-product-development.md) | Explains UI, product design, diagramming, and prototyping tools for AI-enabled workflows. |
+```
+
 
 ## Recommended Future Additions
 
