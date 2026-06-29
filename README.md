@@ -105,6 +105,7 @@ docs/portfolio/
 
 ## Key References
 
+- [Enterprise AI Product Solution Architecture Capability Model](docs/ai-platforms/enterprise-ai-product-solution-architecture-capability-model.md)
 - [AI Platform Feature Comparison & Usage Guide](docs/ai-platforms/ai-platform-feature-comparison-and-usage-guide.md)
 - [Custom GPT Skill Prompt Library](docs/ai-platforms/prompts/skills/custom-gpts/README.md)
 
