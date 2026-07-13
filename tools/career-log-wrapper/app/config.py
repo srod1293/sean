@@ -53,7 +53,7 @@ def load_settings() -> Settings:
         wrapper_api_key=_required("WRAPPER_API_KEY"),
         approval_signing_secret=_required("APPROVAL_SIGNING_SECRET"),
         github_owner=os.getenv("GITHUB_OWNER", "seanrpar").strip(),
-        github_repo=os.getenv("GITHUB_REPO", "SEAN-1").strip(),
+        github_repo=os.getenv("GITHUB_REPO", "sean").strip(),
         github_branch=os.getenv("GITHUB_BRANCH", "main").strip(),
         github_api_version=os.getenv("GITHUB_API_VERSION", "2026-03-10").strip(),
         allowed_prefixes=normalized,
