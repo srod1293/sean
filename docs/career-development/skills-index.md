@@ -4,6 +4,17 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| AI workflow design | AI and automation | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Strengthened through applied project | 2026-07-13 |
+| Custom GPT system instruction design | Prompt engineering | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Strengthened through applied project | 2026-07-13 |
+| Human-in-the-loop automation | Workflow governance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated in project design | 2026-07-13 |
+| FastAPI development | Software and APIs | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced through wrapper implementation | 2026-07-13 |
+| OpenAPI schema design | Software and APIs | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced through GPT Action integration | 2026-07-13 |
+| Private GitHub API integration | Version control and integration | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated through authenticated wrapper access | 2026-07-13 |
+| Secrets management | Security and governance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Strengthened through credential separation | 2026-07-13 |
+| Docker containerization | Deployment | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced through wrapper deployment | 2026-07-13 |
+| Render cloud deployment | Deployment | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced and validated | 2026-07-13 |
+| Technical QA and validation | Quality assurance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | In progress through staged testing | 2026-07-13 |
+| Technical documentation | Documentation | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated through implementation and handoff records | 2026-07-13 |
 
 ## Usage Rules
 
