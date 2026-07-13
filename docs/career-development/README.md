@@ -1,0 +1,24 @@
+# Career Development
+
+This directory contains Sean Rogers's structured career-development records.
+
+## Indexes
+
+- [Career Development Log](career-development-log.md)
+- [Skills Index](skills-index.md)
+- [Goals and Development Plan](goals-and-development-plan.md)
+
+## Records
+
+- `training/` — processed training lessons
+- `certifications/` — confirmed certification records
+- `applied-learning/` — examples of learning used in real projects
+- `source-notes/` — original transcripts or source notes only when explicitly requested
+
+## Record standards
+
+- Training records use YAML front matter and Markdown.
+- Missing metadata remains blank or is marked `unknown`.
+- Source-supported content is separated from interpretation and suggested application.
+- Sensitive or confidential information must be sanitized before repository storage.
+- The original transcript is not stored unless explicitly requested.
