@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Creative meeting design | Facilitation | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
+| Forced-connections facilitation | Creativity and innovation | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
+| Provocative questioning | Communication and influence | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
+| Structured wild-idea evaluation | Strategy and decision-making | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
+| Team agility facilitation | Leadership | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
+| Customer opportunity discovery | Strategy and decision-making | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
 | Creative climate development | Leadership | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
 | Psychological safety | Leadership | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
 | SBI feedback delivery | Communication and influence | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
