@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| unknown | [Jeff Dyer on Innovation](training/undated-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | unknown | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | unknown | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | unknown | [Building Creative Organizations](training/undated-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
