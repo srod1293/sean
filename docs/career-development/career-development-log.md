@@ -14,6 +14,7 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Jeff Dyer on Innovation](training/2025-02-11-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | 2025-02-11 | [Unlock Your Team's Creativity](training/2025-02-11-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
+| 2025-02-10 | [Communicating about Culturally Sensitive Issues](training/2025-02-10-communicating-about-culturally-sensitive-issues.md) | LinkedIn Learning | cross-cultural communication | completed |
 | 2025-02-07 | [Digital Body Language](training/2025-02-07-digital-body-language.md) | LinkedIn Learning | digital communication | completed |
 | 2025-02-07 | [Influencing Others (2019)](training/2025-02-07-influencing-others-2019.md) | LinkedIn Learning | influence | completed |
 | 2025-02-05 | [Conflict Resolution Foundations](training/2025-02-05-conflict-resolution-foundations.md) | LinkedIn Learning | conflict resolution | completed |
