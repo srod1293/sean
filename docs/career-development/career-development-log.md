@@ -6,6 +6,7 @@ A chronological index of approved career-development records.
 |---|---|---|---|---|
 | 2025-11-19 | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
 | 2025-09-26 | [Strengthen Your Decision-Making with Generative AI](training/2025-09-26-strengthen-decision-making-with-generative-ai.md) | LinkedIn Learning | decision-making | completed |
+| 2025-02-11 | [Building Creative Organizations](training/2025-02-11-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
 | 2025-02-11 | [Creativity Boot Camp 2: Creative Fuel](training/2025-02-11-creativity-boot-camp-2-creative-fuel.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-11 | [Creativity: Generate Ideas in Greater Quantity and Quality](training/2025-02-11-creativity-generate-ideas-in-greater-quantity-and-quality.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
@@ -15,7 +16,6 @@ A chronological index of approved career-development records.
 | unknown | [Jeff Dyer on Innovation](training/undated-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | unknown | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | unknown | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
-| unknown | [Building Creative Organizations](training/undated-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
 | unknown | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | LinkedIn Learning | negotiation | completed |
