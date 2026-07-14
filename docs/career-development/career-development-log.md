@@ -9,12 +9,12 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Creativity Boot Camp 2: Creative Fuel](training/2025-02-11-creativity-boot-camp-2-creative-fuel.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-11 | [Creativity: Generate Ideas in Greater Quantity and Quality](training/2025-02-11-creativity-generate-ideas-in-greater-quantity-and-quality.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
+| 2025-01-08 | [The Six Biases of Decision-Making](training/2025-01-08-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | unknown | [Jeff Dyer on Innovation](training/undated-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | unknown | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | unknown | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | unknown | [Building Creative Organizations](training/undated-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
 | unknown | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | LinkedIn Learning | decision-making | needs-review |
-| unknown | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | unknown | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | LinkedIn Learning | negotiation | completed |
