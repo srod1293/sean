@@ -15,6 +15,7 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Unlock Your Team's Creativity](training/2025-02-11-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-04 | [Communicating with Confidence](training/2025-02-04-communicating-with-confidence.md) | LinkedIn Learning | communication | completed |
+| 2025-02-04 | [Effective Listening (2019)](training/2025-02-04-effective-listening-2019.md) | LinkedIn Learning | active listening | completed |
 | 2025-01-31 | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | LinkedIn Learning | data management | completed |
 | 2025-01-30 | [Learning Data Science: Understanding the Basics](training/2025-01-30-learning-data-science-understanding-the-basics.md) | LinkedIn Learning | data science | completed |
 | 2025-01-30 | [Managing Projects with Microsoft 365](training/2025-01-30-managing-projects-with-microsoft-365.md) | LinkedIn Learning | project management | completed |
