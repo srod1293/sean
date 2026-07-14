@@ -17,10 +17,10 @@ A chronological index of approved career-development records.
 | 2025-01-28 | [Negotiating with Agility](training/2025-01-28-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-27 | [How to Prepare for Your Negotiations](training/2025-01-27-how-to-prepare-for-your-negotiations.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-23 | [When Negotiation's about More than Money: How to Negotiate (Almost) Anything](training/2025-01-23-when-negotiations-about-more-than-money.md) | LinkedIn Learning | negotiation | completed |
+| 2025-01-13 | [Strategic Negotiation](training/2025-01-13-strategic-negotiation.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-08 | [Improving Your Judgment for Better Decision-Making](training/2025-01-08-improving-your-judgment-for-better-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [The Six Biases of Decision-Making](training/2025-01-08-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
-| unknown | [Strategic Negotiation](training/undated-strategic-negotiation.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiation Foundations](training/undated-negotiation-foundations.md) | LinkedIn Learning | communication | completed |
 | unknown | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Self-directed project with OpenAI ChatGPT assistance | AI product development | applied |
 
