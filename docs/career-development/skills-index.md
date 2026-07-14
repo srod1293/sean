@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Adaptive negotiation | Communication and influence | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
+| Deep listening | Communication and influence | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
+| Negotiation improvisation | Communication and influence | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
+| Emotional preparation | Leadership and self-management | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
+| Value creation and capture | Strategy and decision-making | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
+| Negotiation self-assessment | Leadership and self-management | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
 | Negotiation research | Communication and influence | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
 | Negotiation rehearsal | Communication and influence | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
 | Post-negotiation review | Strategy and decision-making | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |

@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| unknown | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiation Skills](training/undated-negotiation-skills.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Strategic Negotiation](training/undated-strategic-negotiation.md) | LinkedIn Learning | negotiation | completed |
