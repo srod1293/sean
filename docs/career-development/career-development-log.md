@@ -13,6 +13,7 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Jeff Dyer on Innovation](training/2025-02-11-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | 2025-02-11 | [Unlock Your Team's Creativity](training/2025-02-11-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
+| 2025-01-29 | [Business Analyst and Project Manager Collaboration (2018)](training/2025-01-29-business-analyst-and-project-manager-collaboration-2018.md) | LinkedIn Learning | cross-team collaboration | completed |
 | 2025-01-29 | [Requirements Elicitation for Business Analysis: Stakeholder Conversations](training/2025-01-29-requirements-elicitation-for-business-analysis-stakeholder-conversations.md) | LinkedIn Learning | requirements elicitation | completed |
 | 2025-01-29 | [Business Analysis Foundations: Business Process Modeling](training/2025-01-29-business-analysis-foundations-business-process-modeling.md) | LinkedIn Learning | business process management | completed |
 | 2025-01-28 | [Business Benefits Realization Foundations](training/2025-01-28-business-benefits-realization-foundations.md) | LinkedIn Learning | benefits realization | completed |
