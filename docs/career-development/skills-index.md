@@ -4,6 +4,13 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Structured decision-making | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
+| Problem framing | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
+| AI-assisted research | AI and automation | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
+| Bias management | Critical thinking | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
+| Premortem analysis | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
+| Stakeholder perspective analysis | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
+| Futurecasting | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
 | Rapport building | Communication and influence | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
 | Assertive negotiation | Communication and influence | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
 | Negotiation resilience | Leadership and self-management | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
