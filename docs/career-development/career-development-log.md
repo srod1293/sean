@@ -18,6 +18,7 @@ A chronological index of approved career-development records.
 | 2025-01-27 | [How to Prepare for Your Negotiations](training/2025-01-27-how-to-prepare-for-your-negotiations.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-23 | [Negotiation Foundations](training/2025-01-23-negotiation-foundations.md) | LinkedIn Learning | communication | completed |
 | 2025-01-23 | [When Negotiation's about More than Money: How to Negotiate (Almost) Anything](training/2025-01-23-when-negotiations-about-more-than-money.md) | LinkedIn Learning | negotiation | completed |
+| 2025-01-14 | [What Is Business Analysis?](training/2025-01-14-what-is-business-analysis.md) | LinkedIn Learning | business analysis | completed |
 | 2025-01-13 | [Strategic Negotiation](training/2025-01-13-strategic-negotiation.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-08 | [Improving Your Judgment for Better Decision-Making](training/2025-01-08-improving-your-judgment-for-better-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | LinkedIn Learning | decision-making | completed |
