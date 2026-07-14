@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| High-volume ideation | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
+| Relevance and novelty balancing | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
+| Constraint-based creativity | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
+| Divergent thinking | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
+| Creative motivation | Leadership and self-management | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
+| Creative burnout prevention | Leadership and self-management | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
 | Systematic inventive thinking | Creativity and innovation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
 | Creative problem-solving | Creativity and innovation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
 | Fixedness reduction | Creativity and innovation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |

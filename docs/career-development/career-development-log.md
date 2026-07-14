@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| unknown | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | LinkedIn Learning | creativity | completed |
 | unknown | [Thinking Creatively](training/undated-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | unknown | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | LinkedIn Learning | decision-making | needs-review |
 | unknown | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
