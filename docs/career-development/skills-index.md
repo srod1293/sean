@@ -40,11 +40,11 @@ This index links demonstrated or strengthened skills to supporting career-develo
 | Ideation facilitation | Facilitation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
 | Idea evaluation | Strategy and decision-making | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
 | Team creativity | Leadership | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
-| Judgment calibration | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
-| Root-cause analysis | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
-| Urgency assessment | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
-| Collaborative decision-making | Leadership | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
-| Decision implementation | Leadership | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
+| Judgment calibration | Strategy and decision-making | [Improving Your Judgment for Better Decision-Making](training/2025-01-08-improving-your-judgment-for-better-decision-making.md) | Strengthened through completed training | 2025-01-08 |
+| Root-cause analysis | Strategy and decision-making | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | Strengthened through completed training | 2025-01-08 |
+| Urgency assessment | Strategy and decision-making | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | Strengthened through completed training | 2025-01-08 |
+| Collaborative decision-making | Leadership | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | Strengthened through completed training | 2025-01-08 |
+| Decision implementation | Leadership | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | Strengthened through completed training | 2025-01-08 |
 | Cognitive-bias identification | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
 | Base-rate analysis | Strategy and decision-making | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
 | Confirmation-bias mitigation | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
