@@ -4,6 +4,11 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Judgment calibration | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
+| Root-cause analysis | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
+| Urgency assessment | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
+| Collaborative decision-making | Leadership | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
+| Decision implementation | Leadership | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
 | Cognitive-bias identification | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
 | Base-rate analysis | Strategy and decision-making | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
 | Confirmation-bias mitigation | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
