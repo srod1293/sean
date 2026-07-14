@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Microsoft 365 data management | Data and analytics | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
+| Microsoft Forms | Data collection | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
+| Power Automate workflow development | AI and automation | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
+| Excel PivotTable analysis | Data and analytics | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
+| XLOOKUP data integration | Data and analytics | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
+| Power BI data modeling and visualization | Business intelligence | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
 | Agile requirements analysis | Business analysis | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
 | Backlog refinement | Product development | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
 | User story development | Product development | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
