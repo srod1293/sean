@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Interest-based negotiation | Communication and influence | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
+| Negotiation preparation | Communication and influence | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
+| Tactical empathy | Communication and influence | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
+| Collaborative problem-solving | Conflict resolution | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
+| Conflict management | Conflict resolution | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
+| Influence planning | Leadership | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
 | AI workflow design | AI and automation | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Strengthened through applied project | 2026-07-13 |
 | Custom GPT system instruction design | Prompt engineering | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Strengthened through applied project | 2026-07-13 |
 | Human-in-the-loop automation | Workflow governance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated in project design | 2026-07-13 |
