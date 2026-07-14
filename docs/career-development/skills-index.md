@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Negotiation research | Communication and influence | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
+| Negotiation rehearsal | Communication and influence | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
+| Post-negotiation review | Strategy and decision-making | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
+| Agenda preparation | Communication and influence | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
+| Counterpart analysis | Strategy and decision-making | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
+| Follow-up documentation | Documentation | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | Strengthened through completed training | unknown |
 | Walk-away analysis | Communication and influence | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
 | Tradeable identification | Communication and influence | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
 | Salary negotiation | Career management | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
@@ -30,7 +36,7 @@ This index links demonstrated or strengthened skills to supporting career-develo
 | OpenAPI schema design | Software and APIs | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced through GPT Action integration | 2026-07-13 |
 | Private GitHub API integration | Version control and integration | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated through authenticated wrapper access | 2026-07-13 |
 | Secrets management | Security and governance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Strengthened through credential separation | 2026-07-13 |
-| Docker containerization | Deployment | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced through wrapper deployment | 2026-07-13 |
+| Docker containerization | Deployment | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced through wrapper implementation | 2026-07-13 |
 | Render cloud deployment | Deployment | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced and validated | 2026-07-13 |
 | Technical QA and validation | Quality assurance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | In progress through staged testing | 2026-07-13 |
 | Technical documentation | Documentation | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated through implementation and handoff records | 2026-07-13 |
