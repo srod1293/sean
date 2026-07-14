@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Cognitive-bias identification | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
+| Base-rate analysis | Strategy and decision-making | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
+| Confirmation-bias mitigation | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
+| Availability-bias mitigation | Critical thinking | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
+| Probability calibration | Strategy and decision-making | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
+| Sunk-cost analysis | Strategy and decision-making | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | Strengthened through completed training | unknown |
 | Structured decision-making | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
 | Problem framing | Strategy and decision-making | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |
 | AI-assisted research | AI and automation | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | Strengthened through completed training | unknown |

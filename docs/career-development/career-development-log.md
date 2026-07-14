@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| unknown | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | unknown | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | LinkedIn Learning | decision-making | completed |
 | unknown | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
