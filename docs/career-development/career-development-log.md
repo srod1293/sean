@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| unknown | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/undated-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
 | unknown | [Jeff Dyer on Innovation](training/undated-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | unknown | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | unknown | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
