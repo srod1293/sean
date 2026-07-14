@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Walk-away analysis | Communication and influence | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
+| Tradeable identification | Communication and influence | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
+| Salary negotiation | Career management | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
+| Procurement negotiation | Commercial and vendor management | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
+| Sales negotiation | Commercial and vendor management | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
+| Conditional concession management | Communication and influence | [Negotiation Skills](training/undated-negotiation-skills.md) | Strengthened through completed training | unknown |
 | Strategic negotiation planning | Communication and influence | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
 | Stakeholder analysis | Strategy and decision-making | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
 | Deal structuring | Strategy and decision-making | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
