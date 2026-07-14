@@ -9,13 +9,13 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Building Creative Organizations](training/2025-02-11-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
 | 2025-02-11 | [Creativity Boot Camp 2: Creative Fuel](training/2025-02-11-creativity-boot-camp-2-creative-fuel.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-11 | [Creativity: Generate Ideas in Greater Quantity and Quality](training/2025-02-11-creativity-generate-ideas-in-greater-quantity-and-quality.md) | LinkedIn Learning | creativity | completed |
+| 2025-02-11 | [Enhancing Team Innovation](training/2025-02-11-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | 2025-02-11 | [Unlock Your Team's Creativity](training/2025-02-11-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | 2025-01-08 | [Improving Your Judgment for Better Decision-Making](training/2025-01-08-improving-your-judgment-for-better-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [The Six Biases of Decision-Making](training/2025-01-08-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | unknown | [Jeff Dyer on Innovation](training/undated-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
-| unknown | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | unknown | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | LinkedIn Learning | negotiation | completed |
