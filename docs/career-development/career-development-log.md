@@ -13,6 +13,7 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Jeff Dyer on Innovation](training/2025-02-11-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | 2025-02-11 | [Unlock Your Team's Creativity](training/2025-02-11-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
+| 2025-01-28 | [Business Benefits Realization Foundations](training/2025-01-28-business-benefits-realization-foundations.md) | LinkedIn Learning | benefits realization | completed |
 | 2025-01-28 | [How to Be Both Assertive and Likable](training/2025-01-28-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-28 | [Negotiating with Agility](training/2025-01-28-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-27 | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | LinkedIn Learning | agile business analysis | completed |
