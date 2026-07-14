@@ -4,6 +4,15 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Agile requirements analysis | Business analysis | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| Backlog refinement | Product development | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| User story development | Product development | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| Acceptance-criteria development | Quality assurance | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| Story slicing | Product development | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| Lightweight requirements modeling | Business analysis | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| MVP definition | Product strategy | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| Experiment design | Product strategy | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
+| Value-stream analysis | Process improvement | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | Strengthened through completed training | 2025-01-27 |
 | Personal brand strategy | Career management | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | Strengthened through completed training | 2025-11-19 |
 | LinkedIn profile positioning | Career management | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | Strengthened through completed training | 2025-11-19 |
 | Sustainable content planning | Communication and influence | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | Strengthened through completed training | 2025-11-19 |

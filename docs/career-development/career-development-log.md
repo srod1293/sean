@@ -15,6 +15,7 @@ A chronological index of approved career-development records.
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | 2025-01-28 | [How to Be Both Assertive and Likable](training/2025-01-28-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-28 | [Negotiating with Agility](training/2025-01-28-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
+| 2025-01-27 | [Agile Requirements Foundations](training/2025-01-27-agile-requirements-foundations.md) | LinkedIn Learning | agile business analysis | completed |
 | 2025-01-27 | [How to Prepare for Your Negotiations](training/2025-01-27-how-to-prepare-for-your-negotiations.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-23 | [Negotiation Foundations](training/2025-01-23-negotiation-foundations.md) | LinkedIn Learning | communication | completed |
 | 2025-01-23 | [When Negotiation's about More than Money: How to Negotiate (Almost) Anything](training/2025-01-23-when-negotiations-about-more-than-money.md) | LinkedIn Learning | negotiation | completed |
