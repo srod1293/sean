@@ -4,6 +4,10 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| AI prompting for business analysis | Prompt engineering | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
+| AI-assisted stakeholder analysis | Business analysis | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
+| AI-assisted requirements and test planning | Business analysis | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
+| Privacy-aware generative AI use | Security and governance | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
 | Microsoft 365 data management | Data and analytics | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
 | Microsoft Forms | Data collection | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
 | Power Automate workflow development | AI and automation | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | Strengthened through completed training | 2025-01-31 |
