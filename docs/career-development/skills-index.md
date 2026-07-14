@@ -4,6 +4,13 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Strategic negotiation planning | Communication and influence | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
+| Stakeholder analysis | Strategy and decision-making | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
+| Deal structuring | Strategy and decision-making | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
+| BATNA analysis | Strategy and decision-making | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
+| Anchoring and counter-anchoring | Communication and influence | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
+| Concession sequencing | Communication and influence | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
+| Negotiation review | Strategy and decision-making | [Strategic Negotiation](training/undated-strategic-negotiation.md) | Strengthened through completed training | unknown |
 | Interest-based negotiation | Communication and influence | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
 | Negotiation preparation | Communication and influence | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
 | Tactical empathy | Communication and influence | [Negotiation Foundations](training/undated-negotiation-foundations.md) | Strengthened through completed training | unknown |
