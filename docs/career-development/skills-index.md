@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Rapport building | Communication and influence | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
+| Assertive negotiation | Communication and influence | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
+| Negotiation resilience | Leadership and self-management | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
+| Strategic information management | Strategy and decision-making | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
+| Negotiation posturing | Communication and influence | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
+| BATNA development | Strategy and decision-making | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | Strengthened through completed training | unknown |
 | Adaptive negotiation | Communication and influence | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
 | Deep listening | Communication and influence | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
 | Negotiation improvisation | Communication and influence | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | Strengthened through completed training | unknown |
