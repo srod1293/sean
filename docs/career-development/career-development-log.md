@@ -15,10 +15,10 @@ A chronological index of approved career-development records.
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | 2025-01-28 | [How to Be Both Assertive and Likable](training/2025-01-28-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-28 | [Negotiating with Agility](training/2025-01-28-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
+| 2025-01-27 | [How to Prepare for Your Negotiations](training/2025-01-27-how-to-prepare-for-your-negotiations.md) | LinkedIn Learning | negotiation | completed |
 | 2025-01-08 | [Improving Your Judgment for Better Decision-Making](training/2025-01-08-improving-your-judgment-for-better-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [The Six Biases of Decision-Making](training/2025-01-08-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
-| unknown | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiation Skills](training/undated-negotiation-skills.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Strategic Negotiation](training/undated-strategic-negotiation.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiation Foundations](training/undated-negotiation-foundations.md) | LinkedIn Learning | communication | completed |
