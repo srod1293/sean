@@ -14,6 +14,7 @@ A chronological index of approved career-development records.
 | 2025-02-11 | [Unlock Your Team's Creativity](training/2025-02-11-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | 2025-01-31 | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | LinkedIn Learning | data management | completed |
+| 2025-01-30 | [Learning Data Science: Understanding the Basics](training/2025-01-30-learning-data-science-understanding-the-basics.md) | LinkedIn Learning | data science | completed |
 | 2025-01-30 | [Managing Projects with Microsoft 365](training/2025-01-30-managing-projects-with-microsoft-365.md) | LinkedIn Learning | project management | completed |
 | 2025-01-30 | [Project Management Foundations: Requirements](training/2025-01-30-project-management-foundations-requirements.md) | LinkedIn Learning | requirements management | completed |
 | 2025-01-29 | [Business Analyst and Project Manager Collaboration (2018)](training/2025-01-29-business-analyst-and-project-manager-collaboration-2018.md) | LinkedIn Learning | cross-team collaboration | completed |
