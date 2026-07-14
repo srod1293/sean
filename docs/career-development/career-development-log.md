@@ -5,6 +5,7 @@ A chronological index of approved career-development records.
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
 | 2025-11-19 | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
+| 2025-09-26 | [Strengthen Your Decision-Making with Generative AI](training/2025-09-26-strengthen-decision-making-with-generative-ai.md) | LinkedIn Learning | decision-making | completed |
 | 2025-02-11 | [Creativity Boot Camp 2: Creative Fuel](training/2025-02-11-creativity-boot-camp-2-creative-fuel.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-11 | [Creativity: Generate Ideas in Greater Quantity and Quality](training/2025-02-11-creativity-generate-ideas-in-greater-quantity-and-quality.md) | LinkedIn Learning | creativity | completed |
 | 2025-02-10 | [Thinking Creatively](training/2025-02-10-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
@@ -14,7 +15,6 @@ A chronological index of approved career-development records.
 | unknown | [Building Creative Organizations](training/undated-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
 | unknown | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | LinkedIn Learning | decision-making | needs-review |
 | unknown | [The Six Biases of Decision-Making](training/undated-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
-| unknown | [Strengthen Your Decision-Making with Generative AI](training/undated-strengthen-decision-making-with-generative-ai.md) | LinkedIn Learning | decision-making | completed |
 | unknown | [How to Be Both Assertive and Likable](training/undated-how-to-be-both-assertive-and-likable.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Negotiating with Agility](training/undated-negotiating-with-agility.md) | LinkedIn Learning | negotiation | completed |
 | unknown | [Prepare for Negotiations](training/undated-prepare-for-negotiations.md) | LinkedIn Learning | negotiation | completed |
