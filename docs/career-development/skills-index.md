@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Innovation role mapping | Leadership | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | Strengthened through completed training | unknown |
+| Psychological flexibility | Leadership and self-management | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | Strengthened through completed training | unknown |
+| Strengths-based collaboration | Leadership | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | Strengthened through completed training | unknown |
+| Inclusive idea evaluation | Creativity and innovation | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | Strengthened through completed training | unknown |
+| Innovation charter development | Facilitation | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | Strengthened through completed training | unknown |
+| Experimentation and reflection | Creativity and innovation | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | Strengthened through completed training | unknown |
 | Creative meeting design | Facilitation | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
 | Forced-connections facilitation | Creativity and innovation | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
 | Provocative questioning | Communication and influence | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | Strengthened through completed training | unknown |
