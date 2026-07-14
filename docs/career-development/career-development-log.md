@@ -5,11 +5,11 @@ A chronological index of approved career-development records.
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
 | 2025-11-19 | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
+| 2025-02-11 | [Creativity Boot Camp 2: Creative Fuel](training/2025-02-11-creativity-boot-camp-2-creative-fuel.md) | LinkedIn Learning | creativity | completed |
 | unknown | [Jeff Dyer on Innovation](training/undated-jeff-dyer-on-innovation.md) | LinkedIn Learning | innovation | completed |
 | unknown | [Enhancing Team Innovation](training/undated-enhancing-team-innovation.md) | LinkedIn Learning | team innovation | completed |
 | unknown | [Unlock Your Team's Creativity](training/undated-unlock-your-teams-creativity.md) | LinkedIn Learning | team creativity | completed |
 | unknown | [Building Creative Organizations](training/undated-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
-| unknown | [Creativity Boot Camp](training/undated-creativity-boot-camp.md) | LinkedIn Learning | creativity | completed |
 | unknown | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | LinkedIn Learning | creativity | completed |
 | unknown | [Thinking Creatively](training/undated-thinking-creatively.md) | LinkedIn Learning | creativity | completed |
 | unknown | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | LinkedIn Learning | decision-making | needs-review |
