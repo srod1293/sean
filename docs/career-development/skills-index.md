@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Systematic inventive thinking | Creativity and innovation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
+| Creative problem-solving | Creativity and innovation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
+| Fixedness reduction | Creativity and innovation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
+| Ideation facilitation | Facilitation | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
+| Idea evaluation | Strategy and decision-making | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
+| Team creativity | Leadership | [Thinking Creatively](training/undated-thinking-creatively.md) | Strengthened through completed training | unknown |
 | Judgment calibration | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
 | Root-cause analysis | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
 | Urgency assessment | Strategy and decision-making | [Judgment and Quick Decisions (Combined Notes)](training/undated-judgment-and-quick-decisions-combined-notes.md) | Strengthened through notes pending course verification | unknown |
