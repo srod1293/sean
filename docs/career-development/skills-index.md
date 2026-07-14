@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Creative climate development | Leadership | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
+| Psychological safety | Leadership | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
+| SBI feedback delivery | Communication and influence | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
+| Organizational barrier analysis | Strategy and decision-making | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
+| Gracious accountability | Leadership | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
+| Breakdown-to-breakthrough facilitation | Facilitation | [Building Creative Organizations](training/undated-building-creative-organizations.md) | Strengthened through completed training | unknown |
 | High-volume ideation | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
 | Relevance and novelty balancing | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
 | Constraint-based creativity | Creativity and innovation | [Creativity: Generate Ideas in Greater Quantity and Quality](training/undated-creativity-generate-ideas-in-greater-quantity-and-quality.md) | Strengthened through completed training | unknown |
