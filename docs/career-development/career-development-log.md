@@ -27,6 +27,7 @@ A chronological index of approved career-development records.
 | 2025-02-05 | [Developing a Feedback Mindset to Accelerate Your Career](training/2025-02-05-developing-a-feedback-mindset-to-accelerate-your-career.md) | LinkedIn Learning | career development | completed |
 | 2025-02-04 | [Communicating with Confidence](training/2025-02-04-communicating-with-confidence.md) | LinkedIn Learning | communication | completed |
 | 2025-02-04 | [Effective Listening (2019)](training/2025-02-04-effective-listening-2019.md) | LinkedIn Learning | active listening | completed |
+| 2025-02-03 | [Prompting ChatGPT with Multimodal Techniques](training/2025-02-03-prompting-chatgpt-with-multimodal-techniques.md) | LinkedIn Learning | multimodal AI | completed |
 | 2025-02-03 | [Introduction to Prompt Engineering for Generative AI](training/2025-02-03-introduction-to-prompt-engineering-for-generative-ai.md) | LinkedIn Learning | prompt engineering | completed |
 | 2025-01-31 | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | LinkedIn Learning | data management | completed |
 | 2025-01-30 | [Learning Data Science: Understanding the Basics](training/2025-01-30-learning-data-science-understanding-the-basics.md) | LinkedIn Learning | data science | completed |
