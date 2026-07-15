@@ -30,6 +30,7 @@ A chronological index of approved career-development records.
 | 2025-02-03 | [Prompting ChatGPT with Multimodal Techniques](training/2025-02-03-prompting-chatgpt-with-multimodal-techniques.md) | LinkedIn Learning | multimodal AI | completed |
 | 2025-02-03 | [Multimodal Prompting with Google's Project Gemini](training/2025-02-03-multimodal-prompting-with-googles-project-gemini.md) | LinkedIn Learning | multimodal AI | completed |
 | 2025-02-03 | [Mitigating Prompt Injection and Prompt Hacking](training/2025-02-03-mitigating-prompt-injection-and-prompt-hacking.md) | LinkedIn Learning | AI security | completed |
+| 2025-02-03 | [Advanced Prompt Engineering Techniques](training/2025-02-03-advanced-prompt-engineering-techniques.md) | LinkedIn Learning | prompt engineering | completed |
 | 2025-02-03 | [Introduction to Prompt Engineering for Generative AI](training/2025-02-03-introduction-to-prompt-engineering-for-generative-ai.md) | LinkedIn Learning | prompt engineering | completed |
 | 2025-01-31 | [Managing Data with Microsoft 365](training/2025-01-31-managing-data-with-microsoft-365.md) | LinkedIn Learning | data management | completed |
 | 2025-01-30 | [Learning Data Science: Understanding the Basics](training/2025-01-30-learning-data-science-understanding-the-basics.md) | LinkedIn Learning | data science | completed |
