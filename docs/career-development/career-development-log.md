@@ -47,6 +47,7 @@ A chronological index of approved career-development records.
 | 2025-01-08 | [Improving Your Judgment for Better Decision-Making](training/2025-01-08-improving-your-judgment-for-better-decision-making.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [Making Quick Decisions](training/2025-01-08-making-quick-decisions.md) | LinkedIn Learning | decision-making | completed |
 | 2025-01-08 | [The Six Biases of Decision-Making](training/2025-01-08-six-biases-of-decision-making.md) | LinkedIn Learning | decision-making | completed |
+| 2025-01-02 | [Prompt Engineering: How to Talk to the AIs](training/2025-01-02-prompt-engineering-how-to-talk-to-the-ais.md) | LinkedIn Learning | prompt engineering | completed |
 | unknown | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Self-directed project with OpenAI ChatGPT assistance | AI product development | applied |
 
 <!-- Add newest approved records at the top. -->
