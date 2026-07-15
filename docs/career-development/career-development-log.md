@@ -7,6 +7,7 @@ A chronological index of approved career-development records.
 | 2025-11-19 | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
 | 2025-09-26 | [Strengthen Your Decision-Making with Generative AI](training/2025-09-26-strengthen-decision-making-with-generative-ai.md) | LinkedIn Learning | decision-making | completed |
 | 2025-07-22 | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | LinkedIn Learning | AI for business analysis | completed |
+| 2025-02-12 | [Mastering Self-Leadership](training/2025-02-12-mastering-self-leadership.md) | LinkedIn Learning | self-leadership | completed |
 | 2025-02-12 | [Leading without Formal Authority (2021)](training/2025-02-12-leading-without-formal-authority-2021.md) | LinkedIn Learning | informal leadership | completed |
 | 2025-02-11 | [Building Creative Organizations](training/2025-02-11-building-creative-organizations.md) | LinkedIn Learning | organizational leadership | completed |
 | 2025-02-11 | [Creativity Boot Camp 2: Creative Fuel](training/2025-02-11-creativity-boot-camp-2-creative-fuel.md) | LinkedIn Learning | creativity | completed |
