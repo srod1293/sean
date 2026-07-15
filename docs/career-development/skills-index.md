@@ -4,6 +4,14 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Reflective skepticism | Critical thinking | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Intuition reliability assessment | Strategy and decision-making | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Counterfactual analysis | Strategy and decision-making | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Decision-process evaluation | Strategy and decision-making | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Logical-fallacy detection | Critical thinking | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Reference-class forecasting | Project management | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Critical inquiry question design | Communication and influence | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
+| Critical-thinking workshop facilitation | Facilitation | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
 | AI prompting for business analysis | Prompt engineering | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
 | AI-assisted stakeholder analysis | Business analysis | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
 | AI-assisted requirements and test planning | Business analysis | [AI Chat Prompts for Business Analysis](training/2025-07-22-ai-chat-prompts-for-business-analysis.md) | Strengthened through completed training | 2025-07-22 |
