@@ -27,6 +27,7 @@ A chronological index of approved career-development records.
 | 2025-02-05 | [Developing a Feedback Mindset to Accelerate Your Career](training/2025-02-05-developing-a-feedback-mindset-to-accelerate-your-career.md) | LinkedIn Learning | career development | completed |
 | 2025-02-04 | [Communicating with Confidence](training/2025-02-04-communicating-with-confidence.md) | LinkedIn Learning | communication | completed |
 | 2025-02-04 | [Effective Listening (2019)](training/2025-02-04-effective-listening-2019.md) | LinkedIn Learning | active listening | completed |
+| 2025-02-03 | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | LinkedIn Learning | AI-assisted data analysis | completed |
 | 2025-02-03 | [Prompting ChatGPT with Multimodal Techniques](training/2025-02-03-prompting-chatgpt-with-multimodal-techniques.md) | LinkedIn Learning | multimodal AI | completed |
 | 2025-02-03 | [Multimodal Prompting with Google's Project Gemini](training/2025-02-03-multimodal-prompting-with-googles-project-gemini.md) | LinkedIn Learning | multimodal AI | completed |
 | 2025-02-03 | [Mitigating Prompt Injection and Prompt Hacking](training/2025-02-03-mitigating-prompt-injection-and-prompt-hacking.md) | LinkedIn Learning | AI security | completed |

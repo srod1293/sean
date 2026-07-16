@@ -4,6 +4,13 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| AI-assisted Excel formula generation | Data and analytics | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
+| AI-assisted Excel troubleshooting | Data and analytics | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
+| AI-assisted DAX measure generation | Business intelligence | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
+| AI-assisted Power Query M code generation | Data and analytics | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
+| AI-assisted VBA automation | AI and automation | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
+| AI-generated Excel formula and code validation | Quality assurance | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
+| AI-assisted data preparation and EDA | Data and analytics | [Excel and ChatGPT: Data Analysis Power Tips](training/2025/2025-02-03-excel-and-chatgpt-data-analysis-power-tips.md) | Strengthened through completed training | 2025-02-03 |
 | Reflective skepticism | Critical thinking | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
 | Intuition reliability assessment | Strategy and decision-making | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
 | Counterfactual analysis | Strategy and decision-making | [Critical Thinking for Better Judgment and Decision-Making](training/2025-02-12-critical-thinking-for-better-judgment-and-decision-making.md) | Strengthened through completed training | 2025-02-12 |
