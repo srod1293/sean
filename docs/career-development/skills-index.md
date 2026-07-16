@@ -4,6 +4,13 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| AI task allocation | AI and automation | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
+| CREATE prompt framework | Prompt engineering | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
+| Reusable prompt variable design | Prompt engineering | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
+| Prompt-library governance | Workflow governance | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
+| AI-assisted project-plan drafting | Project management | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
+| AI-assisted argument analysis | Critical thinking | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
+| Decision-maker motivation analysis | Communication and influence | [How to Boost Your Productivity with AI Tools (2023)](training/2025/2025-08-27-how-to-boost-your-productivity-with-ai-tools-2023.md) | Strengthened through completed training | 2025-08-27 |
 | AI engineering adaptability | AI architecture | [AI Engineering Essentials: Navigating the Tech Revolution](training/2025/2025-03-14-ai-engineering-essentials-navigating-the-tech-revolution.md) | Strengthened through completed training | 2025-03-14 |
 | Semantic Kernel orchestration | Software and APIs | [AI Engineering Essentials: Navigating the Tech Revolution](training/2025/2025-03-14-ai-engineering-essentials-navigating-the-tech-revolution.md) | Strengthened through completed training | 2025-03-14 |
 | Embedding-based context grounding | AI architecture | [AI Engineering Essentials: Navigating the Tech Revolution](training/2025/2025-03-14-ai-engineering-essentials-navigating-the-tech-revolution.md) | Strengthened through completed training | 2025-03-14 |
