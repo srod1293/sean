@@ -4,6 +4,14 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Contextual prompt design | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| Persona-based prompt design | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| Prompt refactoring and iterative refinement | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| Complex-task decomposition for AI workflows | AI and automation | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| Socratic prompt design | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| AI output-format specification | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| ChatGPT custom-instruction design | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
+| AI response evaluation | Quality assurance | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
 | AI-assisted professional communication | Communication and influence | [Amplify Your Communication Skills with Generative AI](training/2025/2025-09-03-amplify-your-communication-skills-with-generative-ai.md) | Strengthened through completed training | 2025-09-03 |
 | Audience-aware prompt design | Prompt engineering | [Amplify Your Communication Skills with Generative AI](training/2025/2025-09-03-amplify-your-communication-skills-with-generative-ai.md) | Strengthened through completed training | 2025-09-03 |
 | AI-assisted email drafting and refinement | Communication and influence | [Amplify Your Communication Skills with Generative AI](training/2025/2025-09-03-amplify-your-communication-skills-with-generative-ai.md) | Strengthened through completed training | 2025-09-03 |
