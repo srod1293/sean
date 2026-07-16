@@ -197,6 +197,9 @@ This index links demonstrated or strengthened skills to supporting career-develo
 | Render cloud deployment | Deployment | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Practiced and validated | 2026-07-13 |
 | Technical QA and validation | Quality assurance | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | In progress through staged testing | 2026-07-13 |
 | Technical documentation | Documentation | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Demonstrated through implementation and handoff records | 2026-07-13 |
+| Human review of AI-generated business content | Quality assurance | [Nano Tips for Using ChatGPT for Business with Rachel Woods](training/2025/2025-09-04-nano-tips-for-using-chatgpt-for-business.md) | Strengthened through completed training | 2025-09-04 |
+| Generative AI use-case identification | AI and automation | [Nano Tips for Using ChatGPT for Business with Rachel Woods](training/2025/2025-09-04-nano-tips-for-using-chatgpt-for-business.md) | Strengthened through completed training | 2025-09-04 |
+| AI output ownership and licensing awareness | Security and governance | [Nano Tips for Using ChatGPT for Business with Rachel Woods](training/2025/2025-09-04-nano-tips-for-using-chatgpt-for-business.md) | Strengthened through completed training | 2025-09-04 |
 
 ## Usage Rules
 
