@@ -4,6 +4,9 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| AI product prototyping | Product development | [AI Product Development: Technical Feasibility and Prototyping](training/2026/2026-07-20-ai-product-development-technical-feasibility-and-prototyping.md) | Strengthened through completed training; certificate scope only | 2026-07-20 |
+| AI software development | Software and APIs | [AI Product Development: Technical Feasibility and Prototyping](training/2026/2026-07-20-ai-product-development-technical-feasibility-and-prototyping.md) | Strengthened through completed training; certificate scope only | 2026-07-20 |
+| AI product technical-feasibility awareness | Product strategy | [AI Product Development: Technical Feasibility and Prototyping](training/2026/2026-07-20-ai-product-development-technical-feasibility-and-prototyping.md) | Strengthened through completed training; certificate scope only | 2026-07-20 |
 | Adaptive mindset development | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
 | Change self-reflection | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
 | Intentional agency | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |

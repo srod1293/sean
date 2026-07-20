@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| 2026-07-20 | [AI Product Development: Technical Feasibility and Prototyping](training/2026/2026-07-20-ai-product-development-technical-feasibility-and-prototyping.md) | LinkedIn Learning | AI product development | completed |
 | 2026-06-25 | [15 Claude Tips for Everyday Data Analysis](training/2026/2026-06-25-15-claude-tips-for-everyday-data-analysis.md) | LinkedIn Learning | AI-assisted data analysis | completed |
 | 2026-06-24 | [Claude Cowork 7-Day Challenge: Find Practical AI Use Cases That Deliver](training/2026/2026-06-24-claude-cowork-7-day-challenge-find-practical-ai-use-cases-that-deliver.md) | LinkedIn Learning | AI use-case discovery | completed |
 | 2026-06-24 | [Nano Tips for Using Anthropic's Claude AI with Lachezar Arabadzhiev](training/2026/2026-06-24-nano-tips-for-using-anthropics-claude-ai.md) | LinkedIn Learning | AI-enabled productivity | completed |
