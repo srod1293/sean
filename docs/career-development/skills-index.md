@@ -4,6 +4,12 @@ This index links demonstrated or strengthened skills to supporting career-develo
 
 | Skill | Category | Evidence | Status | Last Updated |
 |---|---|---|---|---|
+| Adaptive mindset development | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
+| Change self-reflection | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
+| Intentional agency | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
+| Learning-to-unlearn | Learning and development | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
+| Uncertainty tolerance | Leadership and self-management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
+| Adaptive action planning | Career management | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | Strengthened through completed training | 2025-09-26 |
 | Contextual prompt design | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
 | Persona-based prompt design | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |
 | Prompt refactoring and iterative refinement | Prompt engineering | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | Strengthened through completed training | 2025-09-08 |

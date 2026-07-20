@@ -5,6 +5,7 @@ A chronological index of approved career-development records.
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
 | 2025-11-19 | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
+| 2025-09-26 | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | LinkedIn Learning | adaptability | completed |
 | 2025-09-26 | [Strengthen Your Decision-Making with Generative AI](training/2025-09-26-strengthen-decision-making-with-generative-ai.md) | LinkedIn Learning | decision-making | completed |
 | 2025-09-08 | [Prompt Engineering with ChatGPT](training/2025/2025-09-08-prompt-engineering-with-chatgpt.md) | LinkedIn Learning | prompt engineering | completed |
 | 2025-09-04 | [Amplify Your Critical Thinking with Generative AI](training/2025/2025-09-04-amplify-your-critical-thinking-with-generative-ai.md) | LinkedIn Learning | critical thinking | completed |
