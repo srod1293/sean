@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| 2026-06-24 | [Claude Cowork 7-Day Challenge: Find Practical AI Use Cases That Deliver](training/2026/2026-06-24-claude-cowork-7-day-challenge-find-practical-ai-use-cases-that-deliver.md) | LinkedIn Learning | AI use-case discovery | completed |
 | 2026-06-24 | [Nano Tips for Using Anthropic's Claude AI with Lachezar Arabadzhiev](training/2026/2026-06-24-nano-tips-for-using-anthropics-claude-ai.md) | LinkedIn Learning | AI-enabled productivity | completed |
 | 2025-11-19 | [Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan](training/2025-11-19-personal-branding-strategies-for-people-who-hate-the-spotlight.md) | LinkedIn Learning | personal branding | completed |
 | 2025-09-26 | [Building an Adaptability Mindset in the Age of AI](training/2025-09-26-building-an-adaptability-mindset-in-the-age-of-ai.md) | LinkedIn Learning | adaptability | completed |
