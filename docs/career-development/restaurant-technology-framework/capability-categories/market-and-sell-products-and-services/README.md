@@ -20,7 +20,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 6. [Traditional Marketing](traditional-marketing.md)
 7. [Digital Marketing](digital-marketing.md)
 8. [Digital Signage](digital-signage.md)
-9. Loyalty & Rewards
+9. [Loyalty & Rewards Programs](loyalty-and-rewards-programs.md)
 10. Manage Customers/Accts
 11. Packaging
 12. Taking Customer Orders
