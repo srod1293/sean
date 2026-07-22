@@ -18,7 +18,7 @@ Manage the information-technology capabilities required to support customer rela
 4. [Application Development](application-development.md)
 5. [Payment Services](payment-services.md)
 6. [IT Management](it-management.md)
-7. Franchise Support
+7. [Franchise Support](franchise-support.md)
 8. Cybersecurity/Compliance Ops
 9. Provisioning, Lifecycle Mgmt.
 10. Service Management/Help Desk
