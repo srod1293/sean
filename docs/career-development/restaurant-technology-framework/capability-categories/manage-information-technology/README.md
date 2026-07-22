@@ -26,7 +26,7 @@ Manage the information-technology capabilities required to support customer rela
 12. [Technology Roadmap](technology-roadmap.md)
 13. [Disaster Recovery](disaster-recovery.md)
 14. [Data Center Services](data-center-services.md)
-15. End-User Computing & Collaboration
+15. [End-User Computing & Collaboration](end-user-computing-and-collaboration.md)
 16. Restaurant Tech Strategy
 17. Network Infrastructure
 
