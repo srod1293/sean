@@ -14,6 +14,4 @@ Develop and manage customer-service practices before and after service delivery,
 
 1. [Contact Center](contact-center.md)
 2. [Guest Satisfaction & Customer Care](guest-satisfaction-and-customer-care.md)
-3. Manage Product Recalls and Regulatory Audits
-
-Links will be added as capability materials are processed.
+3. [Manage Product Recalls and Regulatory Audits](manage-product-recalls-and-regulatory-audits.md)
