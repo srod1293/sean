@@ -13,7 +13,7 @@ Oversee the back-office financial processes required for planning and management
 ## Capabilities
 
 1. [Accounting, Audit, Tax & Finance](accounting-audit-tax-and-finance.md)
-2. Tax Management
+2. [Tax Management](tax-management.md)
 3. Cash Control
 4. Gift Card Programs
 
