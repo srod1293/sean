@@ -13,7 +13,7 @@ Design, construct, acquire, and manage productive and non-productive assets thro
 ## Capabilities
 
 1. [Construction Management](construction-management.md)
-2. LEED/Green Buildings
+2. [LEED/Green Buildings](leed-green-buildings.md)
 3. Real Estate Management
 4. Site Selection
 
