@@ -16,7 +16,7 @@ Manage the information-technology capabilities required to support customer rela
 2. [Application Maintenance](application-maintenance.md)
 3. [Guest Engagement](guest-engagement.md)
 4. [Application Development](application-development.md)
-5. Payment Services
+5. [Payment Services](payment-services.md)
 6. IT Management
 7. Franchise Support
 8. Cybersecurity/Compliance Ops
