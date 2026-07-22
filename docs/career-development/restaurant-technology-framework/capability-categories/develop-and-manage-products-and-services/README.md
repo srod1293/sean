@@ -16,6 +16,4 @@ Define and manage the practices, procedures, governance, and data needed to deve
 2. [Develop Products and Services](develop-products-and-services.md)
 3. [Manage Patents, Copyrights, and Regulatory Requirements](manage-patents-copyrights-and-regulatory-requirements.md)
 4. [Manage Product and Service Master Data](manage-product-and-service-master-data.md)
-5. Research and Development
-
-Links will be added as capability materials are processed.
+5. [Research and Development](research-and-development.md)
