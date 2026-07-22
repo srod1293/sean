@@ -24,6 +24,4 @@ Understand markets, customers, and organizational capabilities; develop and exec
 10. [Manage Customers and Accounts](manage-customers-and-accounts.md)
 11. [Packaging](packaging.md)
 12. [Taking Customer Orders](taking-customer-orders.md)
-13. Payment Processing
-
-Links will be added as capability materials are processed.
+13. [Payment Processing](payment-processing.md)
