@@ -23,7 +23,7 @@ Develop and manage the human-resources processes that support workforce strategy
 9. [Diversity & Inclusion](diversity-and-inclusion.md)
 10. [Labor Management](labor-management.md)
 11. [Workforce Communications](workforce-communications.md)
-12. HR Services & Inquiries
+12. [Standard HR Services & Inquiries](standard-hr-services-and-inquiries.md)
 13. Employee Relations
 14. Information & Analytics
 
