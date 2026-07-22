@@ -16,7 +16,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 2. [Agency Management](agency-management.md)
 3. [Ad Funding](ad-funding.md)
 4. [Customer Engagement / Personalized Marketing](customer-engagement-personalized-marketing.md)
-5. Promotional Activities
+5. [Develop and Manage Promotional Activities](develop-and-manage-promotional-activities.md)
 6. Traditional Marketing
 7. Digital Marketing
 8. Digital Signage
