@@ -9,7 +9,7 @@ This knowledge base preserves the source framework's category and capability org
 3. [Develop and Manage Human Capital](capability-categories/develop-and-manage-human-capital/README.md)
 4. [Deliver Physical Products](capability-categories/deliver-physical-products/README.md)
 5. [Manage Customer Service](capability-categories/manage-customer-service/README.md)
-6. Deliver Services
+6. [Deliver Services](capability-categories/deliver-services/README.md)
 7. Manage External Relationships
 8. Manage Info Technology
 9. Manage Financial Resources
