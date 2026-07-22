@@ -1,0 +1,29 @@
+# Market and Sell Products and Services
+
+[Restaurant Technology Framework](../../README.md)
+
+## Faithful Source Description
+
+Outlining process groups related to understanding markets, customers, and capabilities; developing marketing strategies; executing marketing plans; developing sales strategies; developing and managing marketing plans; and managing sales partners and alliances.
+
+## Cleaned Category Summary
+
+Understand markets, customers, and organizational capabilities; develop and execute marketing and sales strategies and plans; and manage sales partners and alliances.
+
+## Capabilities
+
+1. [Management of Marketing Funnel](management-of-marketing-funnel.md)
+2. Agency Management
+3. Ad Funding
+4. Customer Engagement
+5. Promotional Activities
+6. Traditional Marketing
+7. Digital Marketing
+8. Digital Signage
+9. Loyalty & Rewards
+10. Manage Customers/Accts
+11. Packaging
+12. Taking Customer Orders
+13. Payment Processing
+
+Links will be added as capability materials are processed.
