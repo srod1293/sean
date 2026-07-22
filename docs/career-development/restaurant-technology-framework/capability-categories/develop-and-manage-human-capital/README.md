@@ -1,0 +1,30 @@
+# Develop and Manage Human Capital
+
+[Restaurant Technology Framework](../../README.md)
+
+## Faithful Source Description
+
+Delivering processes traditionally defined as “human resources”. Process groups include those related to developing and maintaining workforce strategy, recruiting employees, developing and counseling employees, managing employee relations, rewarding and retaining employees, redeploying and retiring employees, managing employee information, and managing employee communications.
+
+## Cleaned Category Summary
+
+Develop and manage the human-resources processes that support workforce strategy and the employee lifecycle, including recruiting, development, counseling, employee relations, rewards, retention, redeployment, retirement, employee information, and workforce communications.
+
+## Capabilities
+
+1. [HR Management](hr-management.md)
+2. Workforce Management
+3. Recruiting
+4. Onboarding
+5. Compensation
+6. Training & Learning
+7. Development & Performance
+8. Time & Attendance
+9. Diversity & Inclusion
+10. Labor Management
+11. Workforce Communication
+12. HR Services & Inquiries
+13. Employee Relations
+14. Information & Analytics
+
+Links will be added as capability materials are processed.
