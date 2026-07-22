@@ -19,7 +19,7 @@ Develop and manage the human-resources processes that support workforce strategy
 5. Compensation
 6. [Training & Learning Management](training-and-learning-management.md)
 7. [Development & Performance](development-and-performance.md)
-8. Time & Attendance
+8. [Time & Attendance](time-and-attendance.md)
 9. Diversity & Inclusion
 10. Labor Management
 11. Workforce Communication
