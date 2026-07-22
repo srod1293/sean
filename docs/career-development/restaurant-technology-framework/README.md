@@ -15,7 +15,7 @@ This knowledge base preserves the source framework's category and capability org
 9. [Manage Financial Resources](capability-categories/manage-financial-resources/README.md)
 10. [Market and Sell Products & Services](capability-categories/market-and-sell-products-and-services/README.md)
 11. [Manage Enterprise Risk, Compliance, Remediation & Resiliency](capability-categories/manage-enterprise-risk-compliance-remediation-and-resiliency/README.md)
-12. Acquire Assets
+12. [Acquire, Construct & Manage Assets](capability-categories/acquire-construct-and-manage-assets/README.md)
 13. Develop & Manage Business Capabilities
 
 Links will be added as capability-category materials are processed.
