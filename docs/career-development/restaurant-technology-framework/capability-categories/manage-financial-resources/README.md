@@ -14,7 +14,7 @@ Oversee the back-office financial processes required for planning and management
 
 1. [Accounting, Audit, Tax & Finance](accounting-audit-tax-and-finance.md)
 2. [Tax Management](tax-management.md)
-3. Cash Control
+3. [Cash Control](cash-control.md)
 4. Gift Card Programs
 
 Links will be added as capability materials are processed.
