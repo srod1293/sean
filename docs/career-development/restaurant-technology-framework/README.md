@@ -12,7 +12,7 @@ This knowledge base preserves the source framework's category and capability org
 6. [Deliver Services](capability-categories/deliver-services/README.md)
 7. [Manage External Relationships](capability-categories/manage-external-relationships/README.md)
 8. [Manage Info Technology](capability-categories/manage-information-technology/README.md)
-9. Manage Financial Resources
+9. [Manage Financial Resources](capability-categories/manage-financial-resources/README.md)
 10. Market and Sell Products & Services
 11. Manage Risk & Compliance
 12. Acquire Assets
