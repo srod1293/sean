@@ -16,6 +16,4 @@ Establish the organization's direction by defining its business concept, long-te
 2. [Customer Analysis](customer-analysis.md)
 3. [Define Organizational Goals](define-organizational-goals.md)
 4. [Execute and Measure Strategic Initiatives](execute-and-measure-strategic-initiatives.md)
-5. Menu Strategy & Pricing
-
-Links will be added as capability materials are processed.
+5. [Menu Strategy & Pricing](menu-strategy-and-pricing.md)
