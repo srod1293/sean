@@ -28,6 +28,6 @@ Manage the information-technology capabilities required to support customer rela
 14. [Data Center Services](data-center-services.md)
 15. [End-User Computing & Collaboration](end-user-computing-and-collaboration.md)
 16. [Restaurant Technology Strategy](restaurant-technology-strategy.md)
-17. Network Infrastructure
+17. [Network Infrastructure](network-infrastructure.md)
 
 Links will be added as capability materials are processed.
