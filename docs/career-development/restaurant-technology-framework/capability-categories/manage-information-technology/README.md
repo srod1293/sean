@@ -22,7 +22,7 @@ Manage the information-technology capabilities required to support customer rela
 8. [Cybersecurity/Compliance Operations and Training](cybersecurity-compliance-operations-and-training.md)
 9. [Provision & Lifecycle Management](provision-and-lifecycle-management.md)
 10. Service Management/Help Desk
-11. Architecture Services
+11. [Architecture Services](architecture-services.md)
 12. Technology Roadmap
 13. Disaster Recovery
 14. Data Center Services
