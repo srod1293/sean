@@ -24,7 +24,7 @@ Manage the information-technology capabilities required to support customer rela
 10. Service Management/Help Desk
 11. [Architecture Services](architecture-services.md)
 12. [Technology Roadmap](technology-roadmap.md)
-13. Disaster Recovery
+13. [Disaster Recovery](disaster-recovery.md)
 14. Data Center Services
 15. End-User Computing & Collaboration
 16. Restaurant Tech Strategy
