@@ -17,7 +17,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 3. [Ad Funding](ad-funding.md)
 4. [Customer Engagement / Personalized Marketing](customer-engagement-personalized-marketing.md)
 5. [Develop and Manage Promotional Activities](develop-and-manage-promotional-activities.md)
-6. Traditional Marketing
+6. [Traditional Marketing](traditional-marketing.md)
 7. Digital Marketing
 8. Digital Signage
 9. Loyalty & Rewards
