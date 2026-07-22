@@ -13,7 +13,7 @@ Define and manage the practices, procedures, governance, and data needed to deve
 ## Capabilities
 
 1. [Culinary](culinary.md)
-2. Develop Products and Services
+2. [Develop Products and Services](develop-products-and-services.md)
 3. Manage Patents, Copyrights, and Regulatory Requirements
 4. Manage Product and Service Master Data
 5. Research and Development
