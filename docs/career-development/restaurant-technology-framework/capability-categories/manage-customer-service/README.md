@@ -13,7 +13,7 @@ Develop and manage customer-service practices before and after service delivery,
 ## Capabilities
 
 1. [Contact Center](contact-center.md)
-2. Guest Satisfaction & Customer Care
+2. [Guest Satisfaction & Customer Care](guest-satisfaction-and-customer-care.md)
 3. Manage Product Recalls and Regulatory Audits
 
 Links will be added as capability materials are processed.
