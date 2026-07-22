@@ -23,7 +23,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 9. [Loyalty & Rewards Programs](loyalty-and-rewards-programs.md)
 10. [Manage Customers and Accounts](manage-customers-and-accounts.md)
 11. [Packaging](packaging.md)
-12. Taking Customer Orders
+12. [Taking Customer Orders](taking-customer-orders.md)
 13. Payment Processing
 
 Links will be added as capability materials are processed.
