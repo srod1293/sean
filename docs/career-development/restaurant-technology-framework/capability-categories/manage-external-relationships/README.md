@@ -14,7 +14,7 @@ Develop and manage the organization's relationships with external stakeholders, 
 
 1. [Board of Directors Relations](board-of-directors-relations.md)
 2. [Franchisee Development](franchisee-development.md)
-3. Franchisee Royalty Management
+3. [Franchisee Royalty Management](franchisee-royalty-management.md)
 4. Investor Relations
 5. Legal & Contract Management
 
