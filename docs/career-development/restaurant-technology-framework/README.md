@@ -7,7 +7,7 @@ This knowledge base preserves the source framework's category and capability org
 1. [Develop Vision & Strategy](capability-categories/develop-vision-and-strategy/README.md)
 2. [Develop and Manage Products & Services](capability-categories/develop-and-manage-products-and-services/README.md)
 3. [Develop and Manage Human Capital](capability-categories/develop-and-manage-human-capital/README.md)
-4. Deliver Physical Products
+4. [Deliver Physical Products](capability-categories/deliver-physical-products/README.md)
 5. Manage Customer Service
 6. Deliver Services
 7. Manage External Relationships
