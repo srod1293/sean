@@ -21,7 +21,7 @@ Manage the information-technology capabilities required to support customer rela
 7. [Franchise Support](franchise-support.md)
 8. [Cybersecurity/Compliance Operations and Training](cybersecurity-compliance-operations-and-training.md)
 9. [Provision & Lifecycle Management](provision-and-lifecycle-management.md)
-10. Service Management/Help Desk
+10. [Service Management & Help Desk](service-management-help-desk.md)
 11. [Architecture Services](architecture-services.md)
 12. [Technology Roadmap](technology-roadmap.md)
 13. [Disaster Recovery](disaster-recovery.md)
@@ -29,5 +29,3 @@ Manage the information-technology capabilities required to support customer rela
 15. [End-User Computing & Collaboration](end-user-computing-and-collaboration.md)
 16. [Restaurant Technology Strategy](restaurant-technology-strategy.md)
 17. [Network Infrastructure](network-infrastructure.md)
-
-Links will be added as capability materials are processed.
