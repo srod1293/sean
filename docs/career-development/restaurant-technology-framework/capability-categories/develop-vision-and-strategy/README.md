@@ -13,7 +13,7 @@ Establish the organization's direction by defining its business concept, long-te
 ## Capabilities
 
 1. [Competitive Analysis](competitive-analysis.md)
-2. Customer Analysis
+2. [Customer Analysis](customer-analysis.md)
 3. Define Organizational Goals
 4. Execute and Measure Strategic Initiatives
 5. Menu Strategy & Pricing
