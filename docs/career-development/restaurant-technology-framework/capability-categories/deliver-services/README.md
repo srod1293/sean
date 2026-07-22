@@ -14,6 +14,4 @@ Define and manage the strategies, resources, technologies, and operating practic
 
 1. [Supply Chain Management](supply-chain-management.md)
 2. [Drive Thru Technologies](drive-thru-technologies.md)
-3. Enable Service Delivery Resources
-
-Links will be added as capability materials are processed.
+3. [Enable Service Delivery Resources](enable-service-delivery-resources.md)
