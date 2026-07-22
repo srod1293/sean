@@ -1,0 +1,33 @@
+# Manage Information Technology
+
+[Restaurant Technology Framework](../../README.md)
+
+## Faithful Source Description
+
+Managing process groups relevant to the business of information technology within an organization. The process groups include “Develop and manage IT customer relationships”, “Develop and manage IT business strategy”, “Develop and manage IT resilience and risk”, “Manage information”, “Develop and manage services/solutions”, “Deploy services/solutions”, and “Create and manage support services/solutions”.
+
+## Cleaned Category Summary
+
+Manage the information-technology capabilities required to support customer relationships, business strategy, resilience and risk, information management, service and solution development, deployment, and ongoing support.
+
+## Capabilities
+
+1. [Data Management & Analysis](data-management-and-analysis.md)
+2. Application Maintenance/Support
+3. Guest Engagement
+4. Application Development
+5. Payment Services
+6. IT Management
+7. Franchise Support
+8. Cybersecurity/Compliance Ops
+9. Provisioning, Lifecycle Mgmt.
+10. Service Management/Help Desk
+11. Architecture Services
+12. Technology Roadmap
+13. Disaster Recovery
+14. Data Center Services
+15. End-User Computing & Collaboration
+16. Restaurant Tech Strategy
+17. Network Infrastructure
+
+Links will be added as capability materials are processed.

@@ -11,7 +11,7 @@ This knowledge base preserves the source framework's category and capability org
 5. [Manage Customer Service](capability-categories/manage-customer-service/README.md)
 6. [Deliver Services](capability-categories/deliver-services/README.md)
 7. [Manage External Relationships](capability-categories/manage-external-relationships/README.md)
-8. Manage Info Technology
+8. [Manage Info Technology](capability-categories/manage-information-technology/README.md)
 9. Manage Financial Resources
 10. Market and Sell Products & Services
 11. Manage Risk & Compliance
