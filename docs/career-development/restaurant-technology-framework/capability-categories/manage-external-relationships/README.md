@@ -13,7 +13,7 @@ Develop and manage the organization's relationships with external stakeholders, 
 ## Capabilities
 
 1. [Board of Directors Relations](board-of-directors-relations.md)
-2. Franchisee Development
+2. [Franchisee Development](franchisee-development.md)
 3. Franchisee Royalty Management
 4. Investor Relations
 5. Legal & Contract Management
