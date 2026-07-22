@@ -14,7 +14,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 
 1. [Management of Marketing Funnel](management-of-marketing-funnel.md)
 2. [Agency Management](agency-management.md)
-3. Ad Funding
+3. [Ad Funding](ad-funding.md)
 4. Customer Engagement
 5. Promotional Activities
 6. Traditional Marketing
