@@ -25,6 +25,6 @@ Develop and manage the human-resources processes that support workforce strategy
 11. [Workforce Communications](workforce-communications.md)
 12. [Standard HR Services & Inquiries](standard-hr-services-and-inquiries.md)
 13. [Employee Relations, Grievance Management, Policy Management, and Compliance](employee-relations-grievance-management-policy-management-and-compliance.md)
-14. Information & Analytics
+14. [Employee Information & Analytics](employee-information-and-analytics.md)
 
 Links will be added as capability materials are processed.
