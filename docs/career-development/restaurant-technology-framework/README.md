@@ -1,0 +1,29 @@
+# Restaurant Technology Framework
+
+This knowledge base preserves the source framework's category and capability organization. Each capability is stored in its own Markdown file and contains both a faithful source transcription and a cleaned operational summary.
+
+## Capability Categories
+
+1. [Develop Vision & Strategy](capability-categories/develop-vision-and-strategy/README.md)
+2. Develop and Manage Products & Services
+3. Develop and Manage Human Capital
+4. Deliver Physical Products
+5. Manage Customer Service
+6. Deliver Services
+7. Manage External Relationships
+8. Manage Info Technology
+9. Manage Financial Resources
+10. Market and Sell Products & Services
+11. Manage Risk & Compliance
+12. Acquire Assets
+13. Develop & Manage Business Capabilities
+
+Links will be added as capability-category materials are processed.
+
+## Content Standards
+
+- Use one Markdown file per capability.
+- Retain source wording in the faithful transcription.
+- Expand abbreviations and normalize grammar in the cleaned operational summary.
+- Keep the complete Capability Categories navigation in this central index only.
+- Preserve the source order of categories and capabilities.
