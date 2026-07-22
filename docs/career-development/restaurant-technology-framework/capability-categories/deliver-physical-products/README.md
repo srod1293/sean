@@ -15,7 +15,7 @@ Plan and execute the supply-chain and production activities required to procure 
 1. [Kitchen Production](kitchen-production.md)
 2. [Ordering, Inventory & Production](ordering-inventory-and-production.md)
 3. [Supply Chain - Sourcing](supply-chain-sourcing.md)
-4. Supply Chain Management - Ordering
+4. [Supply Chain Management - Ordering](supply-chain-management-ordering.md)
 5. Supply Chain Management - Tracking
 
 Links will be added as capability materials are processed.
