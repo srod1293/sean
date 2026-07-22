@@ -21,7 +21,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 7. [Digital Marketing](digital-marketing.md)
 8. [Digital Signage](digital-signage.md)
 9. [Loyalty & Rewards Programs](loyalty-and-rewards-programs.md)
-10. Manage Customers/Accts
+10. [Manage Customers and Accounts](manage-customers-and-accounts.md)
 11. Packaging
 12. Taking Customer Orders
 13. Payment Processing
