@@ -18,7 +18,7 @@ Understand markets, customers, and organizational capabilities; develop and exec
 4. [Customer Engagement / Personalized Marketing](customer-engagement-personalized-marketing.md)
 5. [Develop and Manage Promotional Activities](develop-and-manage-promotional-activities.md)
 6. [Traditional Marketing](traditional-marketing.md)
-7. Digital Marketing
+7. [Digital Marketing](digital-marketing.md)
 8. Digital Signage
 9. Loyalty & Rewards
 10. Manage Customers/Accts
