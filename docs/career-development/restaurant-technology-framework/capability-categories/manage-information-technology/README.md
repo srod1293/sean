@@ -13,7 +13,7 @@ Manage the information-technology capabilities required to support customer rela
 ## Capabilities
 
 1. [Data Management & Analysis](data-management-and-analysis.md)
-2. Application Maintenance/Support
+2. [Application Maintenance](application-maintenance.md)
 3. Guest Engagement
 4. Application Development
 5. Payment Services
