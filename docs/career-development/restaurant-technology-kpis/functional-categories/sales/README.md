@@ -21,7 +21,7 @@ Sales
 5. [Sales By Day Part](sales-by-day-part.md)
 6. [Sales By Menu Items](sales-by-menu-item.md)
 7. [Sales Actual vs Forecast Ratio](sales-actual-vs-forecast-ratio.md)
-8. Sales Per Labor Hour (SPLH)
+8. [Sales Per Labor Hour (SPLH)](sales-per-labor-hour.md)
 9. Store Sales By Sq Ft
 
 ## Enterprise — From Growth to Greater Growth
