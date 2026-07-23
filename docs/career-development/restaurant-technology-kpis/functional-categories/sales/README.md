@@ -9,7 +9,7 @@ Sales
 ## Independent — From Survival to Stability
 
 1. [Gross Sales](gross-sales.md)
-2. Net Sales
+2. [Net Sales](net-sales.md)
 3. Average Order Value (AOV)
 
 ## Multi-Unit — From Plateau to Growth
