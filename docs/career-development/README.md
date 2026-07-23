@@ -8,6 +8,7 @@ This directory contains Sean Rogers's structured career-development records.
 - [Skills Index](skills-index.md)
 - [Goals and Development Plan](goals-and-development-plan.md)
 - [Restaurant Technology Framework](restaurant-technology-framework/README.md)
+- [The Off-Prem Customer Journey](off-prem-customer-journey/README.md)
 
 ## Records
 
