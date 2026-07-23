@@ -14,7 +14,7 @@ Marketing
 
 1. [Recency](recency.md)
 2. [Average Rating](average-rating.md)
-3. Social Media Audience
+3. [Social Media Audience](social-media-audience.md)
 4. Social Media Engagement
 5. Customer Acquisition Cost (CAC)
 6. Customer Frequency
