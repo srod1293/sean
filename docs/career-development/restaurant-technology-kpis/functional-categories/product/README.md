@@ -1,0 +1,30 @@
+# Product KPIs
+
+[Restaurant Technology KPIs](../../README.md)
+
+## Functional Category
+
+Product
+
+## Independent — From Survival to Stability
+
+1. [Contribution Margin](contribution-margin.md)
+2. Item Popularity
+
+## Multi-Unit — From Plateau to Growth
+
+1. Item Average Prep Time
+2. Item Relative Profitability
+3. Items Sales Velocity
+4. Customization Frequency
+5. Item Deliverability
+6. Item Quality
+7. Item Price Variance
+
+## Enterprise — From Growth to Greater Growth
+
+1. Basket Margin
+2. Basket Popularity
+3. Food Cost Variance
+
+Links will be added as KPI materials are processed.
