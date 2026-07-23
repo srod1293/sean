@@ -1,0 +1,35 @@
+# Marketing KPIs
+
+[Restaurant Technology KPIs](../../README.md)
+
+## Functional Category
+
+Marketing
+
+## Independent — From Survival to Stability
+
+1. [Traffic](traffic.md)
+
+## Multi-Unit — From Plateau to Growth
+
+1. Recency
+2. Average Rating
+3. Social Media Audience
+4. Social Media Engagement
+5. Customer Acquisition Cost (CAC)
+6. Customer Frequency
+7. Loyalty Participation
+8. LTO Conversions
+9. Mobile Engagement
+10. New Customers
+11. Marketing ROI
+12. Delivery Service Provider (DSP) % of Sales
+
+## Enterprise — From Growth to Greater Growth
+
+1. Customer Return Rate (CRR)
+2. Data Subject Request (DSR)
+3. DSR Response Time
+4. Customer Lifetime Value
+
+Links will be added as KPI materials are processed.
