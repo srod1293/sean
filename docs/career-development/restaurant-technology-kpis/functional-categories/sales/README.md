@@ -18,7 +18,7 @@ Sales
 2. [Check Average](check-average.md)
 3. [Per Person Average](per-person-average.md)
 4. [Revenue Per Cover](revenue-per-cover.md)
-5. Sales By Day Part
+5. [Sales By Day Part](sales-by-day-part.md)
 6. Sales By Menu Items
 7. Sales Actual vs Forecast Ratio
 8. Sales Per Labor Hour (SPLH)
