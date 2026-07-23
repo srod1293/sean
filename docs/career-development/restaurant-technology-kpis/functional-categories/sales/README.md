@@ -10,7 +10,7 @@ Sales
 
 1. [Gross Sales](gross-sales.md)
 2. [Net Sales](net-sales.md)
-3. Average Order Value (AOV)
+3. [Average Order Value (AOV)](average-order-value.md)
 
 ## Multi-Unit — From Plateau to Growth
 
