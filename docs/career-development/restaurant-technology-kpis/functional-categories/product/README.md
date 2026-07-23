@@ -23,7 +23,7 @@ Product
 
 ## Enterprise — From Growth to Greater Growth
 
-1. Basket Margin
+1. [Basket Margin](basket-margin.md)
 2. Basket Popularity
 3. Food Cost Variance
 
