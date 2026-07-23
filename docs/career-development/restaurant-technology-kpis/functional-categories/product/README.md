@@ -9,7 +9,7 @@ Product
 ## Independent — From Survival to Stability
 
 1. [Contribution Margin](contribution-margin.md)
-2. Item Popularity
+2. [Item Popularity](item-popularity.md)
 
 ## Multi-Unit — From Plateau to Growth
 
