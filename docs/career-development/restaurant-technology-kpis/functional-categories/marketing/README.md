@@ -30,6 +30,6 @@ Marketing
 1. [Customer Return Rate (CRR)](customer-return-rate.md)
 2. [Data Subject Request (DSR)](data-subject-request.md)
 3. DSR Response Time
-4. Customer Lifetime Value
+4. [Customer Lifetime Value](customer-lifetime-value.md)
 
 Links will be added as KPI materials are processed.
