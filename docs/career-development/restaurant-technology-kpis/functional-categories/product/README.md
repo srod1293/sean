@@ -19,7 +19,7 @@ Product
 4. [Customization Frequency](customization-frequency.md)
 5. [Item Deliverability](item-deliverability.md)
 6. [Item Quality](item-quality.md)
-7. Item Price Variance
+7. [Item Price Variance](item-price-variance.md)
 
 ## Enterprise — From Growth to Greater Growth
 
