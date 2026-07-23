@@ -13,7 +13,7 @@ Product
 
 ## Multi-Unit — From Plateau to Growth
 
-1. Item Average Prep Time
+1. [Item Average Prep Time](item-average-prep-time.md)
 2. Item Relative Profitability
 3. Items Sales Velocity
 4. Customization Frequency
