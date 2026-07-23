@@ -27,6 +27,4 @@ Sales
 ## Enterprise — From Growth to Greater Growth
 
 1. [Regional Market Sales Comp](regional-market-sales-comp.md)
-2. REVPASH - Revenue Per Available Seat Hour
-
-Links will be added as KPI materials are processed.
+2. [REVPASH - Revenue Per Available Seat Hour](revpash-revenue-per-available-seat-hour.md)
