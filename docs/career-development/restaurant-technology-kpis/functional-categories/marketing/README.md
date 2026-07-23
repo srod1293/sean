@@ -23,7 +23,7 @@ Marketing
 9. [Mobile Engagement](mobile-engagement.md)
 10. [New Customers](new-customers.md)
 11. [Marketing ROI](marketing-roi.md)
-12. Delivery Service Provider (DSP) % of Sales
+12. [Delivery Service Provider (DSP) % of Sales](delivery-service-provider-dsp-percent-of-sales.md)
 
 ## Enterprise — From Growth to Greater Growth
 
