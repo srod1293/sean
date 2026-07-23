@@ -15,7 +15,7 @@ Sales
 ## Multi-Unit — From Plateau to Growth
 
 1. [Average Unit Volume (AUV)](average-unit-volume.md)
-2. Check Average
+2. [Check Average](check-average.md)
 3. Per Person Average
 4. Revenue Per Cover
 5. Sales By Day Part
