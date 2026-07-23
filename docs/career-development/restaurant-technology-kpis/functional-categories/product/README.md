@@ -17,7 +17,7 @@ Product
 2. [Item Relative Profitability](item-relative-profitability.md)
 3. [Item Sales Velocity](item-sales-velocity.md)
 4. [Customization Frequency](customization-frequency.md)
-5. Item Deliverability
+5. [Item Deliverability](item-deliverability.md)
 6. Item Quality
 7. Item Price Variance
 
