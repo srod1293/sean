@@ -18,6 +18,6 @@ Perform cross-functional activities fundamental to successful organizational ope
 2. [Clean Water](clean-water.md)
 3. [Cooking Waste & Composting](cooking-waste-and-composting.md)
 4. [Energy](energy.md)
-5. Recycling
+5. [Recycling](recycling.md)
 
 Links will be added as capability materials are processed.
