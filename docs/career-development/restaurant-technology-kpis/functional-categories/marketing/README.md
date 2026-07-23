@@ -17,7 +17,7 @@ Marketing
 3. [Social Media Audience](social-media-audience.md)
 4. [Social Media Engagement](social-media-engagement.md)
 5. [Customer Acquisition Cost (CAC)](customer-acquisition-cost.md)
-6. Customer Frequency
+6. [Customer Frequency](customer-frequency.md)
 7. Loyalty Participation
 8. LTO Conversions
 9. Mobile Engagement
