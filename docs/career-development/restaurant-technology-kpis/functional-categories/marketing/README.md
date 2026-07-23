@@ -19,7 +19,7 @@ Marketing
 5. [Customer Acquisition Cost (CAC)](customer-acquisition-cost.md)
 6. [Customer Frequency](customer-frequency.md)
 7. [Loyalty Participation](loyalty-participation.md)
-8. LTO Conversions
+8. [LTO Conversions](lto-conversions.md)
 9. Mobile Engagement
 10. New Customers
 11. Marketing ROI
