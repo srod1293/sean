@@ -17,7 +17,7 @@ Sales
 1. [Average Unit Volume (AUV)](average-unit-volume.md)
 2. [Check Average](check-average.md)
 3. [Per Person Average](per-person-average.md)
-4. Revenue Per Cover
+4. [Revenue Per Cover](revenue-per-cover.md)
 5. Sales By Day Part
 6. Sales By Menu Items
 7. Sales Actual vs Forecast Ratio
