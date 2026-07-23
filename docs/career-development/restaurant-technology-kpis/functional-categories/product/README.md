@@ -16,7 +16,7 @@ Product
 1. [Item Average Prep Time](item-average-prep-time.md)
 2. [Item Relative Profitability](item-relative-profitability.md)
 3. [Item Sales Velocity](item-sales-velocity.md)
-4. Customization Frequency
+4. [Customization Frequency](customization-frequency.md)
 5. Item Deliverability
 6. Item Quality
 7. Item Price Variance
