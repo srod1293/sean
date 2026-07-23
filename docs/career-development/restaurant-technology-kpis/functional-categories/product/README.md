@@ -25,6 +25,6 @@ Product
 
 1. [Basket Margin](basket-margin.md)
 2. [Basket Popularity](basket-popularity.md)
-3. Food Cost Variance
+3. [Food Cost Variance](food-cost-variance.md)
 
 Links will be added as KPI materials are processed.
