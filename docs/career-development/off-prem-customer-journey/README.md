@@ -14,9 +14,7 @@ This knowledge base preserves the source guide's journey stages, definitions, be
 
 1. [Discovery & Decision](journey-stages/discovery-and-decision/README.md)
 2. [Production](journey-stages/production/README.md)
-3. Fulfillment
-
-Links will be added as journey-stage materials are processed.
+3. [Fulfillment](journey-stages/fulfillment/README.md)
 
 ## Content Standards
 
