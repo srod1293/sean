@@ -24,7 +24,7 @@ Product
 ## Enterprise — From Growth to Greater Growth
 
 1. [Basket Margin](basket-margin.md)
-2. Basket Popularity
+2. [Basket Popularity](basket-popularity.md)
 3. Food Cost Variance
 
 Links will be added as KPI materials are processed.
