@@ -13,7 +13,7 @@ Marketing
 ## Multi-Unit — From Plateau to Growth
 
 1. [Recency](recency.md)
-2. Average Rating
+2. [Average Rating](average-rating.md)
 3. Social Media Audience
 4. Social Media Engagement
 5. Customer Acquisition Cost (CAC)
