@@ -1,0 +1,32 @@
+# Sales KPIs
+
+[Restaurant Technology KPIs](../../README.md)
+
+## Functional Category
+
+Sales
+
+## Independent — From Survival to Stability
+
+1. [Gross Sales](gross-sales.md)
+2. Net Sales
+3. Average Order Value (AOV)
+
+## Multi-Unit — From Plateau to Growth
+
+1. Average Unit Volume (AUV)
+2. Check Average
+3. Per Person Average
+4. Revenue Per Cover
+5. Sales By Day Part
+6. Sales By Menu Items
+7. Sales Actual vs Forecast Ratio
+8. Sales Per Labor Hour (SPLH)
+9. Store Sales By Sq Ft
+
+## Enterprise — From Growth to Greater Growth
+
+1. Regional Market Sales Comp
+2. REVPASH - Revenue Per Available Seat Hour
+
+Links will be added as KPI materials are processed.

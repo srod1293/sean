@@ -10,6 +10,7 @@ This directory contains Sean Rogers's structured career-development records.
 - [Restaurant Technology Framework](restaurant-technology-framework/README.md)
 - [The Off-Prem Customer Journey](off-prem-customer-journey/README.md)
 - [Open API Framework](open-api-framework/README.md)
+- [Restaurant Technology KPIs](restaurant-technology-kpis/README.md)
 
 ## Records
 
