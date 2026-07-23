@@ -27,7 +27,7 @@ Marketing
 
 ## Enterprise — From Growth to Greater Growth
 
-1. Customer Return Rate (CRR)
+1. [Customer Return Rate (CRR)](customer-return-rate.md)
 2. Data Subject Request (DSR)
 3. DSR Response Time
 4. Customer Lifetime Value
