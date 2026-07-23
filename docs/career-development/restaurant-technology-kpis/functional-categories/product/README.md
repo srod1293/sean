@@ -18,7 +18,7 @@ Product
 3. [Item Sales Velocity](item-sales-velocity.md)
 4. [Customization Frequency](customization-frequency.md)
 5. [Item Deliverability](item-deliverability.md)
-6. Item Quality
+6. [Item Quality](item-quality.md)
 7. Item Price Variance
 
 ## Enterprise — From Growth to Greater Growth
