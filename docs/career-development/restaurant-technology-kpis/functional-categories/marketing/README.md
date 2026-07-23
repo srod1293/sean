@@ -12,7 +12,7 @@ Marketing
 
 ## Multi-Unit — From Plateau to Growth
 
-1. Recency
+1. [Recency](recency.md)
 2. Average Rating
 3. Social Media Audience
 4. Social Media Engagement
