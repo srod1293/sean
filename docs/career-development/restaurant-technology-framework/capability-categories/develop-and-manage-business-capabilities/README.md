@@ -16,7 +16,7 @@ Perform cross-functional activities fundamental to successful organizational ope
 
 1. Business Process & Services
 2. [Clean Water](clean-water.md)
-3. Cooking Waste & Composting
+3. [Cooking Waste & Composting](cooking-waste-and-composting.md)
 4. Energy
 5. Recycling
 
