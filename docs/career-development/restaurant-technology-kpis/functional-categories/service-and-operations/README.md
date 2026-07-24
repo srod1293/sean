@@ -25,7 +25,7 @@ Service & Operations
 8. [Equipment Reliability](equipment-reliability.md)
 9. [Open/Close Compliance](open-close-compliance.md)
 10. [Table Turnover Rate](table-turnover-rate.md)
-11. Table Turnover Rate by Server
+11. [Table Turnover Rate by Server](table-turnover-rate-by-server.md)
 12. Occupancy By Day Part
 13. Time to Prepare
 14. Waste
