@@ -21,7 +21,7 @@ Service & Operations
 4. [Customer Satisfaction](customer-satisfaction.md)
 5. [Inventory Runouts](inventory-runouts.md)
 6. Inventory to Sales
-7. Inventory Usage Variance
+7. [Inventory Usage Variance](inventory-usage-variance.md)
 8. Equipment Reliability
 9. Open/Close Compliance
 10. Table Turnover Rate
