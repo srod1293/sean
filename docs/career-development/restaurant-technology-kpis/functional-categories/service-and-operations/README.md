@@ -24,7 +24,7 @@ Service & Operations
 7. [Inventory Usage Variance](inventory-usage-variance.md)
 8. [Equipment Reliability](equipment-reliability.md)
 9. [Open/Close Compliance](open-close-compliance.md)
-10. Table Turnover Rate
+10. [Table Turnover Rate](table-turnover-rate.md)
 11. Table Turnover Rate by Server
 12. Occupancy By Day Part
 13. Time to Prepare
