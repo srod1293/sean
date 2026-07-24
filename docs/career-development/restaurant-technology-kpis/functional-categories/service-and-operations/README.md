@@ -11,7 +11,7 @@ Service & Operations
 1. [Inventory Turnover Rate](inventory-turnover-rate.md)
 2. [Server Errors Per Guest](server-errors-per-guest.md)
 3. [Tips %](tips-percentage.md)
-4. Training Compliance
+4. [Training Compliance](training-compliance.md)
 
 ## Multi-Unit — From Plateau to Growth
 
