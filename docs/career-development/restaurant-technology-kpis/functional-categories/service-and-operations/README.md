@@ -1,0 +1,39 @@
+# Service & Operations KPIs
+
+[Restaurant Technology KPIs](../../README.md)
+
+## Functional Category
+
+Service & Operations
+
+## Independent — From Survival to Stability
+
+1. [Inventory Turnover Rate](inventory-turnover-rate.md)
+2. Server Errors Per Guest
+3. Tips %
+4. Training Compliance
+
+## Multi-Unit — From Plateau to Growth
+
+1. Average Customer Dwell Time
+2. Customer Retention
+3. Order Accuracy by Channel
+4. Customer Satisfaction
+5. Inventory Runouts
+6. Inventory to Sales
+7. Inventory Usage Variance
+8. Equipment Reliability
+9. Open/Close Compliance
+10. Table Turnover Rate
+11. Table Turnover Rate by Server
+12. Occupancy By Day Part
+13. Time to Prepare
+14. Waste
+
+## Enterprise — From Growth to Greater Growth
+
+1. Average Ticket Time
+2. Recipe Compliance
+3. Average Production Time Per Dish
+
+Links will be added as KPI materials are processed.

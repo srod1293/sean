@@ -15,7 +15,7 @@ This knowledge base preserves the source guide's functional categories, business
 1. [Sales](functional-categories/sales/README.md)
 2. [Marketing](functional-categories/marketing/README.md)
 3. [Product](functional-categories/product/README.md)
-4. Service & Operations
+4. [Service & Operations](functional-categories/service-and-operations/README.md)
 5. Labor Management
 6. Financials
 
