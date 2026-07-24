@@ -15,7 +15,7 @@ Service & Operations
 
 ## Multi-Unit — From Plateau to Growth
 
-1. Average Customer Dwell Time
+1. [Average Customer Dwell Time](average-customer-dwell-time.md)
 2. Customer Retention
 3. Order Accuracy by Channel
 4. Customer Satisfaction
