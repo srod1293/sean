@@ -19,7 +19,7 @@ Service & Operations
 2. [Customer Retention](customer-retention.md)
 3. [Order Accuracy by Channel](order-accuracy-by-channel.md)
 4. [Customer Satisfaction](customer-satisfaction.md)
-5. Inventory Runouts
+5. [Inventory Runouts](inventory-runouts.md)
 6. Inventory to Sales
 7. Inventory Usage Variance
 8. Equipment Reliability
