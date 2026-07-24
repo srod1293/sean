@@ -9,7 +9,7 @@ Service & Operations
 ## Independent — From Survival to Stability
 
 1. [Inventory Turnover Rate](inventory-turnover-rate.md)
-2. Server Errors Per Guest
+2. [Server Errors Per Guest](server-errors-per-guest.md)
 3. Tips %
 4. Training Compliance
 
