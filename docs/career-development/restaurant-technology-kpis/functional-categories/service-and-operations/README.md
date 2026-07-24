@@ -22,7 +22,7 @@ Service & Operations
 5. [Inventory Runouts](inventory-runouts.md)
 6. Inventory to Sales
 7. [Inventory Usage Variance](inventory-usage-variance.md)
-8. Equipment Reliability
+8. [Equipment Reliability](equipment-reliability.md)
 9. Open/Close Compliance
 10. Table Turnover Rate
 11. Table Turnover Rate by Server
