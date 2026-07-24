@@ -17,7 +17,7 @@ Service & Operations
 
 1. [Average Customer Dwell Time](average-customer-dwell-time.md)
 2. [Customer Retention](customer-retention.md)
-3. Order Accuracy by Channel
+3. [Order Accuracy by Channel](order-accuracy-by-channel.md)
 4. Customer Satisfaction
 5. Inventory Runouts
 6. Inventory to Sales
