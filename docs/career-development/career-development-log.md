@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| 2026-07-25 | [Claude Fable 5 Review: Model Evaluation, Task Fit, and Long-Horizon Work](training/2026/2026-07-25-claude-fable-5-model-evaluation-and-task-fit.md) | How I AI | AI model evaluation | completed |
 | 2026-07-25 | [Computer and Browser Use in Codex: Hands-Free AI Workflows](training/2026/2026-07-25-codex-browser-and-computer-use-hands-free-workflows.md) | How I AI | AI workflow automation | completed |
 | 2026-07-25 | [A Complete Beginner's Guide to Coding with AI: From PRD to First Lines of Code](training/2026/2026-07-25-beginners-guide-to-ai-assisted-coding-from-prd-to-code.md) | How I AI | AI-assisted prototyping | completed |
 | 2026-07-23 | [Claude Skills Explained: How to Create Reusable AI Workflows](training/2026/2026-07-23-claude-skills-explained-reusable-ai-workflows.md) | How I AI | AI workflow design | completed |
