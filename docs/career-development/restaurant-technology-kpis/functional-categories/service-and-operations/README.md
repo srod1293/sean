@@ -28,7 +28,7 @@ Service & Operations
 11. [Table Turnover Rate by Server](table-turnover-rate-by-server.md)
 12. Occupancy By Day Part
 13. [Time to Prepare](time-to-prepare.md)
-14. Waste
+14. [Waste](waste.md)
 
 ## Enterprise — From Growth to Greater Growth
 
