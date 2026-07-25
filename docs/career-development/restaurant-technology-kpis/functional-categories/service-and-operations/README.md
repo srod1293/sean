@@ -32,7 +32,7 @@ Service & Operations
 
 ## Enterprise — From Growth to Greater Growth
 
-1. Average Ticket Time
+1. [Average Ticket Time](average-ticket-time.md)
 2. Recipe Compliance
 3. Average Production Time Per Dish
 
