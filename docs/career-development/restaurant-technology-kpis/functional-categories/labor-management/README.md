@@ -15,7 +15,7 @@ Labor Management
 
 ## Multi-Unit — From Plateau to Growth
 
-1. Number of Disciplinary Issues
+1. [Number of Disciplinary Issues](number-of-disciplinary-issues.md)
 2. Number of Employee Issues
 3. Available Labor Hours
 4. Used Labor Hours
