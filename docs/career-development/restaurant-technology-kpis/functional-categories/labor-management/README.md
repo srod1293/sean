@@ -1,0 +1,37 @@
+# Labor Management KPIs
+
+[Restaurant Technology KPIs](../../README.md)
+
+## Functional Category
+
+Labor Management
+
+## Independent — From Survival to Stability
+
+1. [Cost of Overtime/Net Sales Ratio](cost-of-overtime-net-sales-ratio.md)
+2. Overtime Hours/Total Hours
+3. Overtime/Employee
+4. Turnover Rate
+
+## Multi-Unit — From Plateau to Growth
+
+1. Number of Disciplinary Issues
+2. Number of Employee Issues
+3. Available Labor Hours
+4. Used Labor Hours
+5. Actual to Planned Labor Ratio
+6. Avg. Weekly Working Hrs/Employee
+7. Average Length of Employment
+8. Benefits to Payroll Ratio
+9. Net Revenue Per Labor Hour
+10. Net Revenue Per Server
+11. Employee Retention
+12. Employee Satisfaction (NPS)
+
+## Enterprise — From Growth to Greater Growth
+
+1. Referral Bonus Awards Redemption
+2. Time to Hire
+3. Time to On-Board
+
+Links will be added as KPI materials are processed.
