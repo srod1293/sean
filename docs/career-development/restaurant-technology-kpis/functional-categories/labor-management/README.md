@@ -17,7 +17,7 @@ Labor Management
 
 1. [Number of Disciplinary Issues](number-of-disciplinary-issues.md)
 2. [Number of Employee Issues](number-of-employee-issues.md)
-3. Available Labor Hours
+3. [Available Labor Hours](available-labor-hours.md)
 4. Used Labor Hours
 5. Actual to Planned Labor Ratio
 6. Avg. Weekly Working Hrs/Employee
