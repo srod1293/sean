@@ -24,7 +24,7 @@ Labor Management
 7. [Average Length of Employment](average-length-of-employment.md)
 8. [Benefits to Payroll Ratio](benefits-to-payroll-ratio.md)
 9. [Net Revenue Per Labor Hour](net-revenue-per-labor-hour.md)
-10. Net Revenue Per Server
+10. [Net Revenue Per Server](net-revenue-per-server.md)
 11. Employee Retention
 12. Employee Satisfaction (NPS)
 
