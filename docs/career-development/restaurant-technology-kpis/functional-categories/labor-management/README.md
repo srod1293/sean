@@ -20,7 +20,7 @@ Labor Management
 3. [Available Labor Hours](available-labor-hours.md)
 4. [Used Labor Hours](used-labor-hours.md)
 5. [Actual to Planned Labor Ratio](actual-to-planned-labor-ratio.md)
-6. Avg. Weekly Working Hrs/Employee
+6. [Average Weekly Working Hours Per Employee](average-weekly-working-hours-per-employee.md)
 7. Average Length of Employment
 8. Benefits to Payroll Ratio
 9. Net Revenue Per Labor Hour
