@@ -4,6 +4,7 @@ A chronological index of approved career-development records.
 
 | Date Completed | Lesson or Record | Provider | Primary Career Domain | Status |
 |---|---|---|---|---|
+| 2026-07-25 | [Computer and Browser Use in Codex: Hands-Free AI Workflows](training/2026/2026-07-25-codex-browser-and-computer-use-hands-free-workflows.md) | How I AI | AI workflow automation | completed |
 | 2026-07-25 | [A Complete Beginner's Guide to Coding with AI: From PRD to First Lines of Code](training/2026/2026-07-25-beginners-guide-to-ai-assisted-coding-from-prd-to-code.md) | How I AI | AI-assisted prototyping | completed |
 | 2026-07-23 | [Claude Skills Explained: How to Create Reusable AI Workflows](training/2026/2026-07-23-claude-skills-explained-reusable-ai-workflows.md) | How I AI | AI workflow design | completed |
 | 2026-07-20 | [AI Product Development: Technical Feasibility and Prototyping](training/2026/2026-07-20-ai-product-development-technical-feasibility-and-prototyping.md) | LinkedIn Learning | AI product development | completed |
