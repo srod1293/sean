@@ -9,7 +9,7 @@ Labor Management
 ## Independent — From Survival to Stability
 
 1. [Cost of Overtime/Net Sales Ratio](cost-of-overtime-net-sales-ratio.md)
-2. Overtime Hours/Total Hours
+2. [Overtime Hours/Total Hours](overtime-hours-total-hours.md)
 3. Overtime/Employee
 4. Turnover Rate
 
