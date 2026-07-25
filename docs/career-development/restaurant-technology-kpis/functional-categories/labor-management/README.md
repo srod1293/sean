@@ -11,7 +11,7 @@ Labor Management
 1. [Cost of Overtime/Net Sales Ratio](cost-of-overtime-net-sales-ratio.md)
 2. [Overtime Hours/Total Hours](overtime-hours-total-hours.md)
 3. [Overtime/Employee](overtime-per-employee.md)
-4. Turnover Rate
+4. [Turnover Rate](turnover-rate.md)
 
 ## Multi-Unit — From Plateau to Growth
 
