@@ -34,6 +34,6 @@ Service & Operations
 
 1. [Average Ticket Time](average-ticket-time.md)
 2. Recipe Compliance
-3. Average Production Time Per Dish
+3. [Average Production Time Per Dish](average-production-time-per-dish.md)
 
 Links will be added as KPI materials are processed.
