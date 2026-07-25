@@ -19,7 +19,7 @@ Labor Management
 2. [Number of Employee Issues](number-of-employee-issues.md)
 3. [Available Labor Hours](available-labor-hours.md)
 4. [Used Labor Hours](used-labor-hours.md)
-5. Actual to Planned Labor Ratio
+5. [Actual to Planned Labor Ratio](actual-to-planned-labor-ratio.md)
 6. Avg. Weekly Working Hrs/Employee
 7. Average Length of Employment
 8. Benefits to Payroll Ratio
