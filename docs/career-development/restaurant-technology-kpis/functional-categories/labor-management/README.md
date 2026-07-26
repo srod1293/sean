@@ -30,7 +30,7 @@ Labor Management
 
 ## Enterprise — From Growth to Greater Growth
 
-1. Referral Bonus Awards Redemption
+1. [Referral Bonus Awards Redemption](referral-bonus-awards-redemption.md)
 2. Time to Hire
 3. Time to On-Board
 
