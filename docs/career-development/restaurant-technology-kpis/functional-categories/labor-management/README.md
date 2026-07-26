@@ -32,6 +32,6 @@ Labor Management
 
 1. [Referral Bonus Awards Redemption](referral-bonus-awards-redemption.md)
 2. [Time to Hire](time-to-hire.md)
-3. Time to On-Board
+3. [Time to On-Board](time-to-on-board.md)
 
 Links will be added as KPI materials are processed.
