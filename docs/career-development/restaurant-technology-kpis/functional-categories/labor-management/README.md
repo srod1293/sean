@@ -26,7 +26,7 @@ Labor Management
 9. [Net Revenue Per Labor Hour](net-revenue-per-labor-hour.md)
 10. [Net Revenue Per Server](net-revenue-per-server.md)
 11. [Employee Retention](employee-retention.md)
-12. Employee Satisfaction (NPS)
+12. [Employee Satisfaction (NPS)](employee-satisfaction-nps.md)
 
 ## Enterprise — From Growth to Greater Growth
 
