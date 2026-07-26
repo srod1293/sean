@@ -31,7 +31,7 @@ Labor Management
 ## Enterprise — From Growth to Greater Growth
 
 1. [Referral Bonus Awards Redemption](referral-bonus-awards-redemption.md)
-2. Time to Hire
+2. [Time to Hire](time-to-hire.md)
 3. Time to On-Board
 
 Links will be added as KPI materials are processed.
