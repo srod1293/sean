@@ -30,6 +30,6 @@ Financials
 1. [Friendly Fraud](friendly-fraud.md)
 2. [Gift Card Fraud](gift-card-fraud.md)
 3. [Card Not Present Fraud (CNP)](card-not-present-fraud-cnp.md)
-4. Total Chargebacks Fraud
+4. [Total Chargebacks Fraud](total-chargebacks-fraud.md)
 
 Links will be added as KPI materials are processed.
