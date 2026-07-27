@@ -1,0 +1,35 @@
+# Financials KPIs
+
+[Restaurant Technology KPIs](../../README.md)
+
+## Functional Category
+
+Financials
+
+## Independent — From Survival to Stability
+
+1. [Break Even](break-even.md)
+2. Cost of Good (COGS)
+3. Gross Profit
+4. Labor Cost
+5. Prime Cost
+6. Cash Flow
+
+## Multi-Unit — From Plateau to Growth
+
+1. COGS Sales Ratio
+2. Cost of Labor Sales Ratio
+3. Direct Operating Expenses
+4. Net Revenue Per Labor Hour
+5. Operating Cash Flow
+6. Profit Margin
+7. Working Capital
+
+## Enterprise — From Growth to Greater Growth
+
+1. Friendly Fraud
+2. Gift Card Fraud
+3. Card Not Present Fraud (CNP)
+4. Total Chargebacks Fraud
+
+Links will be added as KPI materials are processed.
