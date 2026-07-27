@@ -13,7 +13,7 @@ Financials
 3. [Gross Profit](gross-profit.md)
 4. [Labor Cost](labor-cost.md)
 5. [Prime Cost](prime-cost.md)
-6. Cash Flow
+6. [Cash Flow](cash-flow.md)
 
 ## Multi-Unit — From Plateau to Growth
 
