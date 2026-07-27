@@ -19,7 +19,7 @@ Financials
 
 1. [COGS Sales Ratio](cogs-sales-ratio.md)
 2. [Cost of Labor Sales Ratio](cost-of-labor-sales-ratio.md)
-3. Direct Operating Expenses
+3. [Direct Operating Expenses](direct-operating-expenses.md)
 4. Net Revenue Per Labor Hour
 5. Operating Cash Flow
 6. Profit Margin
