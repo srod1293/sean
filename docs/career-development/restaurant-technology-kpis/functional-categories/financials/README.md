@@ -17,7 +17,7 @@ Financials
 
 ## Multi-Unit — From Plateau to Growth
 
-1. COGS Sales Ratio
+1. [COGS Sales Ratio](cogs-sales-ratio.md)
 2. Cost of Labor Sales Ratio
 3. Direct Operating Expenses
 4. Net Revenue Per Labor Hour
