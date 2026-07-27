@@ -23,7 +23,7 @@ Financials
 4. [Net Revenue Per Labor Hour](net-revenue-per-labor-hour.md)
 5. [Operating Cash Flow](operating-cash-flow.md)
 6. [Profit Margin](profit-margin.md)
-7. Working Capital
+7. [Working Capital](working-capital.md)
 
 ## Enterprise — From Growth to Greater Growth
 
