@@ -10,7 +10,7 @@ Financials
 
 1. [Break Even](break-even.md)
 2. [Cost of Good (COGS)](cost-of-goods-sold-cogs.md)
-3. Gross Profit
+3. [Gross Profit](gross-profit.md)
 4. Labor Cost
 5. Prime Cost
 6. Cash Flow
