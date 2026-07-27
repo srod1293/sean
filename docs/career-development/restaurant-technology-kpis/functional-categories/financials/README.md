@@ -9,7 +9,7 @@ Financials
 ## Independent — From Survival to Stability
 
 1. [Break Even](break-even.md)
-2. Cost of Good (COGS)
+2. [Cost of Good (COGS)](cost-of-goods-sold-cogs.md)
 3. Gross Profit
 4. Labor Cost
 5. Prime Cost
