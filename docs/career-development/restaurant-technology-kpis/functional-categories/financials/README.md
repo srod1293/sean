@@ -12,7 +12,7 @@ Financials
 2. [Cost of Good (COGS)](cost-of-goods-sold-cogs.md)
 3. [Gross Profit](gross-profit.md)
 4. [Labor Cost](labor-cost.md)
-5. Prime Cost
+5. [Prime Cost](prime-cost.md)
 6. Cash Flow
 
 ## Multi-Unit — From Plateau to Growth
