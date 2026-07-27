@@ -22,7 +22,7 @@ Financials
 3. [Direct Operating Expenses](direct-operating-expenses.md)
 4. [Net Revenue Per Labor Hour](net-revenue-per-labor-hour.md)
 5. [Operating Cash Flow](operating-cash-flow.md)
-6. Profit Margin
+6. [Profit Margin](profit-margin.md)
 7. Working Capital
 
 ## Enterprise — From Growth to Greater Growth
