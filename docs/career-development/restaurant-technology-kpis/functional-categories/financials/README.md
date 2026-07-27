@@ -28,7 +28,7 @@ Financials
 ## Enterprise — From Growth to Greater Growth
 
 1. [Friendly Fraud](friendly-fraud.md)
-2. Gift Card Fraud
+2. [Gift Card Fraud](gift-card-fraud.md)
 3. Card Not Present Fraud (CNP)
 4. Total Chargebacks Fraud
 
