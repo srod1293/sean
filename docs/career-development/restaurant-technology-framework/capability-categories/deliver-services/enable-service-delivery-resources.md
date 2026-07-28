@@ -48,3 +48,41 @@ Plan and coordinate the labor, staffing, training, scheduling, communication, an
 - Monitor and manage labor costs.
 - Map role-based job assignments to staffing and operational requirements.
 - Use electronic fulfillment scheduling to coordinate service-delivery work.
+
+## Enterprise Product Mapping: PAR OPS
+
+### Faithful Source Transcription
+
+Source: [PAR OPS™ Back Office](https://partech.com/solutions/back-office-solutions/) (PAR Technology), retrieved 2026-07-27.
+
+#### Labor Management
+
+"PAR OPS Workforce restaurant scheduling software makes it easy to align staffing levels with your business needs, enhancing productivity, retention, and labor cost performance.
+
+- Minimize labor downtime with team forecasting by shift and job duties
+- Easily manage employees across locations, concepts, and shifts
+- Simplify time-off requests and shift changes with employee-facing app"
+
+#### Premium Add-Ons
+
+- "Checklists — Create lists to help staff consistently serve guests."
+- "Manager's Log — Create and monitor shift notes from any device."
+
+The source capitalizes "PAR OPS™" and "Workforce." Those forms are preserved above.
+
+### Cleaned Product-to-Capability Mapping
+
+| Capability Operational Activity | PAR OPS Coverage |
+| --- | --- |
+| Use labor-forecasting modules in BOH systems | PAR OPS Workforce — team forecasting by shift and job duties |
+| Manage employee schedule availability / Administer time-off requests / Shift management and trading | PAR OPS Workforce — employee-facing app for time-off requests and shift changes |
+| Monitor and manage labor costs | PAR OPS Workforce — labor cost performance tracking |
+| Map role-based job assignments to staffing requirements | PAR OPS Workforce — staffing aligned to job duties across locations and concepts |
+| Use employee-communication technologies | Manager's Log add-on — shift notes created and monitored from any device |
+| Use learning management systems to assign, deliver, and track training | Checklists add-on — supports consistent service execution at the shift level, but is not documented as a full Learning Management System |
+
+### Capability Gaps & Solution Opportunities
+
+- **Learning Management Systems**: the capability calls for LMS-based training assignment, delivery, and tracking. PAR OPS's Checklists add-on supports consistent task execution but the source page does not describe it as an LMS — potential integration or build opportunity.
+- **Temp/gig staff management and catering/large-order fulfillment logistics**: not evidenced on the PAR OPS Back Office page. Confirm whether these are addressed elsewhere in the PAR ecosystem (e.g., Insights & Delivery) or represent whitespace for PAR OPS.
+- **Automated Fulfillment Management Systems / Electronic Fulfillment Scheduling**: not directly referenced on this page; likely intersects with PAR's Insights & Delivery solution rather than Back Office — worth confirming rather than assuming coverage.
