@@ -30,8 +30,8 @@ It explains:
 
 | Section                                                                       | Purpose                                                                                                                                  |
 | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| [AI Platforms](ai-platforms/README.md)                                        | Reference material for comparing AI platforms, agents, coding tools, workflow tools, MCP patterns, and enterprise AI platform decisions. |
-| [MCP Integration and Public API Context Strategy](ai-platforms/mcp/README.md) | Documentation for designing AI-accessible tools, API integrations, public data context, and MCP-style business capabilities.             |
+| [AI Platforms](docs/ai-platforms/README.md)                                        | Reference material for comparing AI platforms, agents, coding tools, workflow tools, MCP patterns, and enterprise AI platform decisions. |
+| [MCP Integration and Public API Context Strategy](docs/ai-platforms/mcp/README.md) | Documentation for designing AI-accessible tools, API integrations, public data context, and MCP-style business capabilities.             |
 | UI Product Design                                                             | Guidance for designing user-facing AI workflows, interfaces, prototypes, review queues, and approval experiences.                        |
 | Governance                                                                    | AI risk, readiness, human review, source quality, auditability, and enterprise control patterns.                                         |
 | Portfolio Positioning                                                         | Documentation explaining how the repository demonstrates marketable AI product and solution architecture skills.                         |
@@ -42,26 +42,26 @@ It explains:
 
 | Document                                                                                                                                     | Description                                                                                                                 |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| [AI Platforms Documentation](ai-platforms/README.md)                                                                                         | Index for AI platform comparison and architecture documentation.                                                            |
-| [Enterprise AI Product Solution Architecture Capability Model](ai-platforms/enterprise-ai-product-solution-architecture-capability-model.md) | Defines the end-to-end enterprise AI architecture model from business strategy through measurement and scaling.             |
-| [AI Platform Feature Comparison & Usage Guide](ai-platforms/ai-platform-feature-comparison-and-usage-guide.md)                               | Compares AI platforms, coding tools, workflow assistants, and best-fit use cases.                                           |
-| [MCP Integration and Public API Context Strategy](ai-platforms/mcp/README.md)                                                                | Index for MCP tool design, public API context strategy, and AI-accessible business capabilities.                            |
-| [Public API Catalog for MCP Context Strategy](ai-platforms/mcp/public-api-catalog.md)                                                        | Catalog of public APIs and open data sources that can support AI MCP workflows, monitoring, analysis, and decision support. |
-| [UI Tools for AI Tool Product Development](ai-platforms/ui-tools-for-ai-tool-product-development.md)                                         | Explains UI, design, diagramming, and prototyping tools for AI product workflow development.                                |
+| [AI Platforms Documentation](docs/ai-platforms/README.md)                                                                                         | Index for AI platform comparison and architecture documentation.                                                            |
+| [Enterprise AI Product Solution Architecture Capability Model](docs/ai-platforms/enterprise-ai-product-solution-architecture-capability-model.md) | Defines the end-to-end enterprise AI architecture model from business strategy through measurement and scaling.             |
+| [AI Platform Feature Comparison & Usage Guide](docs/ai-platforms/ai-platform-feature-comparison-and-usage-guide.md)                               | Compares AI platforms, coding tools, workflow assistants, and best-fit use cases.                                           |
+| [MCP Integration and Public API Context Strategy](docs/ai-platforms/mcp/README.md)                                                                | Index for MCP tool design, public API context strategy, and AI-accessible business capabilities.                            |
+| [Public API Catalog for MCP Context Strategy](docs/ai-platforms/mcp/public-api-catalog.md)                                                        | Catalog of public APIs and open data sources that can support AI MCP workflows, monitoring, analysis, and decision support. |
+| [UI Tools for AI Tool Product Development](docs/ai-platforms/ui-tools-for-ai-tool-product-development.md)                                         | Explains UI, design, diagramming, and prototyping tools for AI product workflow development.                                |
 
 ---
 
 ## Related Template Library
 
-Reusable templates are stored in the root-level [`templates/`](../templates/README.md) folder.
+Reusable templates are stored in the root-level [`templates/`](templates/README.md) folder.
 
 Key templates include:
 
 | Template                                                                     | Purpose                                                                                                      |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| [AI Use Case Intake Template](../templates/ai-use-case-intake-template.md)   | Captures business need, workflow, value, data needs, platform fit, governance concerns, and success metrics. |
-| [MCP Tool Contract Template](../templates/mcp-tool-contract-template.md)     | Defines the business and technical contract for an AI-accessible tool.                                       |
-| [UI Tool Evaluation Checklist](../templates/ui-tool-evaluation-checklist.md) | Helps select the right UI, design, diagramming, or prototyping tool for AI product development.              |
+| [AI Use Case Intake Template](templates/ai-use-case-intake-template.md)   | Captures business need, workflow, value, data needs, platform fit, governance concerns, and success metrics. |
+| [MCP Tool Contract Template](templates/mcp-tool-contract-template.md)     | Defines the business and technical contract for an AI-accessible tool.                                       |
+| [UI Tool Evaluation Checklist](templates/ui-tool-evaluation-checklist.md) | Helps select the right UI, design, diagramming, or prototyping tool for AI product development.              |
 
 ---
 
@@ -121,9 +121,9 @@ Use these templates to:
 
 | Template | Purpose |
 | --- | --- |
-| [AI Use Case Intake Template](ai-use-case-intake-template.md) | Captures business need, workflow, value, data needs, platform fit, governance concerns, and success metrics. |
-| [MCP Tool Contract Template](mcp-tool-contract-template.md) | Defines the business and technical contract for an AI-accessible tool. |
-| [UI Tool Evaluation Checklist](ui-tool-evaluation-checklist.md) | Helps select the right UI, design, diagramming, or prototyping tool for AI product development. |
+| [AI Use Case Intake Template](templates/ai-use-case-intake-template.md) | Captures business need, workflow, value, data needs, platform fit, governance concerns, and success metrics. |
+| [MCP Tool Contract Template](templates/mcp-tool-contract-template.md) | Defines the business and technical contract for an AI-accessible tool. |
+| [UI Tool Evaluation Checklist](templates/ui-tool-evaluation-checklist.md) | Helps select the right UI, design, diagramming, or prototyping tool for AI product development. |
 
 ---
 
@@ -255,13 +255,13 @@ This directory contains Sean Rogers's structured career-development records.
 
 ## Indexes
 
-- [Career Development Log](career-development-log.md)
-- [Skills Index](skills-index.md)
-- [Goals and Development Plan](goals-and-development-plan.md)
-- [Restaurant Technology Framework](restaurant-technology-framework/README.md)
-- [The Off-Prem Customer Journey](off-prem-customer-journey/README.md)
-- [Open API Framework](open-api-framework/README.md)
-- [Restaurant Technology KPIs](restaurant-technology-kpis/README.md)
+- [Career Development Log](docs/career-development/career-development-log.md)
+- [Skills Index](docs/career-development/skills-index.md)
+- [Goals and Development Plan](docs/career-development/goals-and-development-plan.md)
+- [Restaurant Technology Framework](docs/career-development/restaurant-technology-framework/README.md)
+- [The Off-Prem Customer Journey](docs/career-development/off-prem-customer-journey/README.md)
+- [Open API Framework](docs/career-development/open-api-framework/README.md)
+- [Restaurant Technology KPIs](docs/career-development/restaurant-technology-kpis/README.md)
 
 ## Records
 
@@ -302,11 +302,11 @@ The goal is to help answer questions such as:
 
 | Document | Description |
 | --- | --- |
-| [AI Platform Feature Comparison & Usage Guide](ai-platform-feature-comparison-and-usage-guide.md) | Compares AI platforms, coding tools, workflow assistants, and best-fit use cases. |
-| [Enterprise AI Product Solution Architecture Capability Model](enterprise-ai-product-solution-architecture-capability-model.md) | Defines the end-to-end enterprise AI architecture model from business strategy through measurement and scaling. |
-| [MCP Integration and Public API Context Strategy](mcp/README.md) | Index for MCP tool design, public API context strategy, and AI-accessible business capabilities. |
-| [Public API Catalog for MCP Context Strategy](mcp/public-api-catalog.md) | Catalog of public APIs and open data sources for AI MCP workflows, monitoring, analysis, and decision support. |
-| [UI Tools for AI Tool Product Development](ui-tools-for-ai-tool-product-development.md) | Explains UI, product design, diagramming, and prototyping tools for AI-enabled workflows. |
+| [AI Platform Feature Comparison & Usage Guide](docs/ai-platforms/ai-platform-feature-comparison-and-usage-guide.md) | Compares AI platforms, coding tools, workflow assistants, and best-fit use cases. |
+| [Enterprise AI Product Solution Architecture Capability Model](docs/ai-platforms/enterprise-ai-product-solution-architecture-capability-model.md) | Defines the end-to-end enterprise AI architecture model from business strategy through measurement and scaling. |
+| [MCP Integration and Public API Context Strategy](docs/ai-platforms/mcp/README.md) | Index for MCP tool design, public API context strategy, and AI-accessible business capabilities. |
+| [Public API Catalog for MCP Context Strategy](docs/ai-platforms/mcp/public-api-catalog.md) | Catalog of public APIs and open data sources for AI MCP workflows, monitoring, analysis, and decision support. |
+| [UI Tools for AI Tool Product Development](docs/ai-platforms/ui-tools-for-ai-tool-product-development.md) | Explains UI, product design, diagramming, and prototyping tools for AI-enabled workflows. |
 ```
 
 
