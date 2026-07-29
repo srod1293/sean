@@ -1,4 +1,4 @@
-# Career Log Wrapper API
+﻿# Career Log Wrapper API
 
 A narrow FastAPI service that connects the Career Development Log Custom GPT to `seanrpar/sean/main`.
 
@@ -95,3 +95,6 @@ Once deployed:
 - Do not log request bodies in production because they may contain career records.
 - Restrict application logs to paths, hashes, result codes, and commit SHAs.
 - Use one application instance or an external lock if concurrent publishing becomes possible.
+
+---
+
