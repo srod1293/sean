@@ -1,4 +1,4 @@
-# Documentation
+﻿# Documentation
 
 This folder contains supporting documentation for the Enterprise AI Product Solution Architecture Framework.
 
@@ -63,13 +63,13 @@ Key templates include:
 
 As the repository grows, this folder may include:
 
-* `overview.md` — high-level explanation of the project
-* `setup.md` — setup and configuration instructions
-* `decisions/` — important decisions and reasoning
-* `troubleshooting.md` — common issues and resolutions
-* `references.md` — useful links, tools, or supporting material
-* `governance/` — AI risk, readiness, and review documentation
-* `portfolio/` — career positioning and interview explanation material
+* `overview.md` â€” high-level explanation of the project
+* `setup.md` â€” setup and configuration instructions
+* `decisions/` â€” important decisions and reasoning
+* `troubleshooting.md` â€” common issues and resolutions
+* `references.md` â€” useful links, tools, or supporting material
+* `governance/` â€” AI risk, readiness, and review documentation
+* `portfolio/` â€” career positioning and interview explanation material
 
 ---
 
@@ -81,4 +81,8 @@ As the repository grows, this folder may include:
 * Document why important decisions were made.
 * Avoid storing passwords, API keys, credentials, or sensitive information.
 * Prefer reusable templates and repeatable patterns over one-time notes.
+
+
+---
+
 
