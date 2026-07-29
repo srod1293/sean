@@ -1,4 +1,4 @@
-# Templates
+﻿# Templates
 
 This folder contains reusable templates, checklists, prompts, and workflow artifacts for the Enterprise AI Product Solution Architecture Framework.
 
@@ -47,3 +47,6 @@ Use these templates to:
 - Avoid storing confidential, customer-specific, or credential-related information.
 - Link new templates from this README.
 - Prefer clear business language over overly technical wording.
+
+---
+
