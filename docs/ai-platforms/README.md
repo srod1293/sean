@@ -1,10 +1,10 @@
-# AI Platforms Documentation
+﻿# AI Platforms Documentation
 
 This folder contains reference material for comparing AI platforms, selecting the right tool for specific workflows, and maintaining AI platform decision guidance over time.
 
 ## Purpose
 
-Use this section as the repository’s source of truth for understanding how different AI platforms, agents, coding tools, workflow tools, and enterprise assistants compare.
+Use this section as the repositoryâ€™s source of truth for understanding how different AI platforms, agents, coding tools, workflow tools, and enterprise assistants compare.
 
 The goal is to help answer questions such as:
 
@@ -62,7 +62,8 @@ When updating this folder:
 
 ## Related Repository Areas
 
-* [`../../README.md`](../../README.md) — repository-level overview
-* [`../../templates/`](../../templates/) — reusable checklists, prompts, and workflow templates
-* [`../../assets/`](../../assets/) — supporting visuals and screenshots
-* [`../../.github/`](../../.github/) — GitHub-specific repository configuration
+* [`../../README.md`](../../README.md) â€” repository-level overview
+* [`../../templates/`](../../templates/) â€” reusable checklists, prompts, and workflow templates
+* [`../../assets/`](../../assets/) â€” supporting visuals and screenshots
+* [`../../.github/`](../../.github/) â€” GitHub-specific repository configuration
+
