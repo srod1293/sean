@@ -1,4 +1,4 @@
-# Career Development
+﻿# Career Development
 
 This directory contains Sean Rogers's structured career-development records.
 
@@ -14,10 +14,10 @@ This directory contains Sean Rogers's structured career-development records.
 
 ## Records
 
-- `training/` — processed training lessons
-- `certifications/` — confirmed certification records
-- `applied-learning/` — examples of learning used in real projects
-- `source-notes/` — original transcripts or source notes only when explicitly requested
+- `training/` â€” processed training lessons
+- `certifications/` â€” confirmed certification records
+- `applied-learning/` â€” examples of learning used in real projects
+- `source-notes/` â€” original transcripts or source notes only when explicitly requested
 
 ## Record standards
 
@@ -26,3 +26,6 @@ This directory contains Sean Rogers's structured career-development records.
 - Source-supported content is separated from interpretation and suggested application.
 - Sensitive or confidential information must be sanitized before repository storage.
 - The original transcript is not stored unless explicitly requested.
+
+---
+
