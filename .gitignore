@@ -29,3 +29,7 @@ npm-debug.log
 # Editor files
 .vscode/
 .idea/
+
+# Generated repository review outputs
+reports/
+repository-index.txt
