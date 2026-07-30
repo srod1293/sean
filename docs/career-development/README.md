@@ -1,4 +1,4 @@
-﻿# Career Development
+# Career Development
 
 This directory contains Sean Rogers's structured career-development records.
 
@@ -14,10 +14,10 @@ This directory contains Sean Rogers's structured career-development records.
 
 ## Records
 
-- `training/` â€” processed training lessons
-- `certifications/` â€” confirmed certification records
-- `applied-learning/` â€” examples of learning used in real projects
-- `source-notes/` â€” original transcripts or source notes only when explicitly requested
+- `training/` Ã¢â‚¬â€ processed training lessons
+- `certifications/` Ã¢â‚¬â€ confirmed certification records
+- `applied-learning/` Ã¢â‚¬â€ examples of learning used in real projects
+- `source-notes/` Ã¢â‚¬â€ original transcripts or source notes only when explicitly requested
 
 ## Record standards
 
@@ -29,3 +29,38 @@ This directory contains Sean Rogers's structured career-development records.
 
 ---
 
+<!-- CAREER-DEVELOPMENT-NAVIGATION:START -->
+## Repository Navigation
+
+| Path | Purpose |
+|---|---|
+| `knowledge/` | Reusable standards, schemas, mappings, templates, and reference knowledge |
+| `behavior/` | Versioned assistant behavior, workflow rules, and operating policies |
+| `training/` | Individual training and learning records |
+| `certifications/` | Certification records |
+| `applied-learning/` | Confirmed professional application of learning |
+| `source-notes/` | Approved supporting source material and transcripts |
+| `career-development-log.md` | Chronological index of approved records |
+| `skills-index.md` | Index of skills supported by repository evidence |
+| `goals-and-development-plan.md` | Development goals, progress, and opportunities |
+
+The `knowledge/` and `behavior/` directories support the Career Development Log GPT but do not replace the existing training, certification, applied-learning, source-note, or index structures.
+<!-- CAREER-DEVELOPMENT-NAVIGATION:END -->
+
+<!-- CAREER-DEVELOPMENT-NAVIGATION:START -->
+## Repository Navigation
+
+| Path | Purpose |
+|---|---|
+| `knowledge/` | Reusable standards, schemas, mappings, templates, and reference knowledge |
+| `behavior/` | Versioned assistant behavior, workflow rules, and operating policies |
+| `training/` | Individual training and learning records |
+| `certifications/` | Certification records |
+| `applied-learning/` | Confirmed professional application of learning |
+| `source-notes/` | Approved supporting source material and transcripts |
+| `career-development-log.md` | Chronological index of approved records |
+| `skills-index.md` | Index of skills supported by repository evidence |
+| `goals-and-development-plan.md` | Development goals, progress, and opportunities |
+
+The `knowledge/` and `behavior/` directories support the Career Development Log GPT but do not replace the existing training, certification, applied-learning, source-note, or index structures.
+<!-- CAREER-DEVELOPMENT-NAVIGATION:END -->
