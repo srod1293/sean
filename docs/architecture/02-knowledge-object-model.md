@@ -1,8 +1,8 @@
-﻿---
+---
 id: ARC-KOM-001
 object_type: architecture-standard
 title: Knowledge Object Model
-status: Draft
+status: draft
 owner: Repository Architecture
 version: 1.0
 canonical_path: docs/architecture/02-knowledge-object-model.md

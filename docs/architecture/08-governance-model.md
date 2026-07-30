@@ -1,4 +1,4 @@
-﻿---
+---
 id: ARC-GOV-001
 object_type: architecture-standard
 title: Governance Model
@@ -16,9 +16,7 @@ relationships:
     - ARC-RET-001
     - ARC-ADP-001
   governs:
-    - repository-content
-    - knowledge-lifecycle
-    - architecture-maintenance
+    - ARCH-README-NAVIGATION-STANDARD
 ---
 
 # Governance Model

@@ -8,12 +8,10 @@ version: "0.1"
 canonical_path: docs/architecture/09-readme-navigation-standard.md
 relationships:
   extends:
-    - ARCH-REPOSITORY-STANDARDS
+    - ARC-REP-001
   supports:
-    - ARCH-RETRIEVAL-STRATEGY
-    - ARCH-PLATFORM-ADAPTER-MODEL
-  governed_by:
-    - ARCH-GOVERNANCE-MODEL
+    - ARC-RET-001
+    - ARC-ADP-001
 ---
 
 # Repository README Navigation Standard

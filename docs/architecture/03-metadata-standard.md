@@ -1,4 +1,4 @@
-﻿---
+---
 id: ARC-MET-001
 object_type: architecture-standard
 title: Metadata Standard
@@ -132,6 +132,28 @@ status: draft
 These requirements apply only to managed Knowledge Objects.
 
 Supporting repository files are not required to use all four fields.
+### Architecture Handbook Requirements
+
+Architecture Handbook documents located under docs/architecture/ require the
+four universal metadata fields plus:
+
+```yaml
+owner:
+version:
+canonical_path:
+```
+
+These additional fields support:
+
+- clear maintenance responsibility
+- meaningful version tracking
+- canonical repository routing
+- architecture governance
+- reliable human and AI navigation
+
+These fields remain recommended rather than universally required for other
+managed Knowledge Objects unless an object-specific standard makes them
+mandatory.
 
 ---
 
@@ -414,7 +436,33 @@ relationships:
     - ARC-KOM-001
 ```
 
-Relationship values should use stable IDs rather than file paths whenever possible.
+Relationship targets must use stable Knowledge Object IDs.
+
+Do not use conceptual slugs, titles, filenames, or file paths as relationship
+targets when the target is a managed Knowledge Object.
+
+Concepts that do not exist as managed Knowledge Objects should be represented
+through the document body, domain, or 	ags rather than through
+elationships.
+
+Relationship keys must use the controlled vocabulary defined by the
+Relationship Model:
+
+```yaml
+relationships:
+  references:
+  governs:
+  depends_on:
+  extends:
+  supports:
+```
+
+Inverse descriptions such as "is governed by" describe how a canonical
+relationship may be read from the opposite direction. They are not separate
+metadata keys.
+
+Use governs in the authoritative source object rather than introducing an
+unsupported governed_by field.
 
 The relationship model is defined in:
 
