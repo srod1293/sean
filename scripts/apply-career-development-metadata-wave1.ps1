@@ -240,7 +240,7 @@ function Get-MarkdownFiles {
 }
 
 function Get-CurrentRepositoryIds {
-    $records = New-Object System.Collections.Generic.List[object]
+    $records = @()
 
     $markdownFiles = @(
         Get-ChildItem `
@@ -274,7 +274,7 @@ function Get-CurrentRepositoryIds {
         )
     }
 
-    return @($records)
+    return $records
 }
 
 function Get-InventoryIds {
@@ -282,7 +282,7 @@ function Get-InventoryIds {
         return @()
     }
 
-    $records = New-Object System.Collections.Generic.List[object]
+    $records = @()
 
     $inventory = Import-Csv -LiteralPath $inventoryPath
 
@@ -299,7 +299,7 @@ function Get-InventoryIds {
         )
     }
 
-    return @($records)
+    return $records
 }
 
 function Test-IdCollision {
@@ -425,7 +425,7 @@ if ($sourceNoteFiles.Count -ne $expectedSourceNoteCount) {
 # Build deterministic assignments
 # ---------------------------------------------------------------------------
 
-$assignments = New-Object System.Collections.Generic.List[object]
+$assignments = @()
 
 for ($index = 0; $index -lt $trainingFiles.Count; $index++) {
     $assignments.Add(
@@ -505,7 +505,7 @@ if ($Apply) {
 # Review and optionally apply assignments
 # ---------------------------------------------------------------------------
 
-$results = New-Object System.Collections.Generic.List[object]
+$results = @()
 $blockingIssues = 0
 $changedFiles = 0
 $alreadyCorrectFiles = 0
