@@ -1,5 +1,7 @@
 ---
 title: "Prompt Engineering: How to Talk to the AIs"
+id: LRN-011
+object_type: learning-record
 date_completed: 2025-01-02
 training_provider: LinkedIn Learning
 instructor: unknown

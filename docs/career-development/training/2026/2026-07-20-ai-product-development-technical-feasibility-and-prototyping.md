@@ -1,5 +1,7 @@
 ---
 title: "AI Product Development: Technical Feasibility and Prototyping"
+id: LRN-065
+object_type: learning-record
 date_completed: 2026-07-20
 training_provider: "LinkedIn Learning"
 instructor: "unknown"

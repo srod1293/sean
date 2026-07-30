@@ -1,5 +1,7 @@
 ---
 title: How to Prepare for Your Negotiations
+id: LRN-085
+object_type: learning-record
 date_completed: 2025-01-27
 status: relocated
 redirect_to: 2025-01-27-how-to-prepare-for-your-negotiations.md

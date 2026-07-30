@@ -1,5 +1,7 @@
 ---
 title: Influencing Others (2019)
+id: LRN-041
+object_type: learning-record
 date_completed: 2025-02-07
 training_provider: LinkedIn Learning
 instructor: unknown

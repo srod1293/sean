@@ -1,5 +1,7 @@
 ---
 title: "A Complete Beginner's Guide to Coding with AI: From PRD to First Lines of Code"
+id: LRN-067
+object_type: learning-record
 date_completed: 2026-07-25
 training_provider: "How I AI"
 instructor: "Claire Vo"

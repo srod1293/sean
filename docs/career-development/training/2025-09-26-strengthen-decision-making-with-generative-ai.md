@@ -1,5 +1,7 @@
 ---
 title: Strengthen Your Decision-Making with Generative AI
+id: LRN-058
+object_type: learning-record
 date_completed: 2025-09-26
 training_provider: LinkedIn Learning
 instructor: Cheryl Einhorn

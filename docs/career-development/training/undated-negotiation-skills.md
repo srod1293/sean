@@ -1,5 +1,7 @@
 ---
 title: "When Negotiation's about More than Money: How to Negotiate (Almost) Anything"
+id: LRN-083
+object_type: learning-record
 date_completed: 2025-01-23
 status: relocated
 redirect_to: 2025-01-23-when-negotiations-about-more-than-money.md

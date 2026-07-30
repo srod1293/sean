@@ -1,5 +1,7 @@
 ---
 title: "Claude Skills Explained: How to Create Reusable AI Workflows"
+id: LRN-066
+object_type: learning-record
 date_completed: 2026-07-23
 training_provider: "How I AI"
 instructor: "Claire Vo"

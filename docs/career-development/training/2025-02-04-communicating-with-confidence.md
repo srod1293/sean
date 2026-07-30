@@ -1,5 +1,7 @@
 ---
 title: Communicating with Confidence
+id: LRN-036
+object_type: learning-record
 date_completed: 2025-02-04
 training_provider: LinkedIn Learning
 instructor: unknown

@@ -1,5 +1,7 @@
 ---
 title: Building Creative Organizations
+id: LRN-045
+object_type: learning-record
 date_completed: 2025-02-11
 training_provider: LinkedIn Learning
 instructor: Thea Polancic

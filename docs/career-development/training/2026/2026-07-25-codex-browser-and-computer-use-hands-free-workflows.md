@@ -1,5 +1,7 @@
 ---
 title: "Computer and Browser Use in Codex: Hands-Free AI Workflows"
+id: LRN-069
+object_type: learning-record
 date_completed: 2026-07-25
 training_provider: "How I AI"
 instructor: "Claire Vo"

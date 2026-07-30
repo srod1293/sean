@@ -1,5 +1,7 @@
 ---
 title: Personal Branding Strategies for People Who Hate the Spotlight with Goldie Chan
+id: LRN-059
+object_type: learning-record
 date_completed: 2025-11-19
 training_provider: LinkedIn Learning
 instructor: Goldie Chan

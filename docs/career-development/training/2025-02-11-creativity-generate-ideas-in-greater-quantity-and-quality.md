@@ -1,5 +1,7 @@
 ---
 title: Creativity: Generate Ideas in Greater Quantity and Quality
+id: LRN-047
+object_type: learning-record
 date_completed: 2025-02-11
 training_provider: LinkedIn Learning
 instructor: Stefan Mumaw

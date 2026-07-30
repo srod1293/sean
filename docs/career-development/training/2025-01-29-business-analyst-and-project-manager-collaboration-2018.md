@@ -1,5 +1,7 @@
 ---
 title: Business Analyst and Project Manager Collaboration (2018)
+id: LRN-025
+object_type: learning-record
 date_completed: 2025-01-29
 training_provider: LinkedIn Learning
 instructor: unknown

@@ -1,5 +1,7 @@
 ---
 title: "15 Claude Tips for Everyday Data Analysis"
+id: LRN-063
+object_type: learning-record
 date_completed: 2026-06-25
 training_provider: "LinkedIn Learning"
 instructor: "unknown"

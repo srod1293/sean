@@ -1,5 +1,7 @@
 ---
 title: "Claude Cowork 7-Day Challenge: Find Practical AI Use Cases That Deliver"
+id: LRN-060
+object_type: learning-record
 date_completed: 2026-06-24
 training_provider: "LinkedIn Learning"
 instructor: "unknown"

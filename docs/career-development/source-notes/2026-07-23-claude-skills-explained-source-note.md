@@ -1,5 +1,7 @@
 ---
 title: "Source Note: Claude Skills Explained: How to Create Reusable AI Workflows"
+id: SRC-001
+object_type: source-note
 date_reviewed: 2026-07-23
 source_title: "Claude Skills explained: How to create reusable AI workflows"
 presenter: "Claire Vo"

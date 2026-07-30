@@ -1,5 +1,7 @@
 ---
 title: "Responsible AI Framework for Your Enterprise AI Product"
+id: LRN-010
+object_type: learning-record
 date_completed: 2025-09-29
 training_provider: "LinkedIn Learning"
 instructor: unknown

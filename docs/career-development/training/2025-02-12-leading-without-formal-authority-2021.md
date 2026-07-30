@@ -1,5 +1,7 @@
 ---
 title: Leading without Formal Authority (2021)
+id: LRN-053
+object_type: learning-record
 date_completed: 2025-02-12
 training_provider: LinkedIn Learning
 instructor: unknown

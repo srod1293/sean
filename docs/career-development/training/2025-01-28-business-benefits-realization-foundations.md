@@ -1,5 +1,7 @@
 ---
 title: Business Benefits Realization Foundations
+id: LRN-021
+object_type: learning-record
 date_completed: 2025-01-28
 training_provider: LinkedIn Learning
 instructor: unknown

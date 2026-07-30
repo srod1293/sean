@@ -1,5 +1,7 @@
 ---
 title: Negotiation Foundations
+id: LRN-017
+object_type: learning-record
 date_completed: 2025-01-23
 training_provider: LinkedIn Learning
 instructor: Lisa Gates

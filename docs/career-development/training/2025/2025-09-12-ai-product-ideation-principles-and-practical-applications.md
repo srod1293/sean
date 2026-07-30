@@ -1,5 +1,7 @@
 ---
 title: "AI Product Ideation: Principles and Practical Applications"
+id: LRN-009
+object_type: learning-record
 date_completed: 2025-09-12
 training_provider: "LinkedIn Learning"
 instructor: unknown

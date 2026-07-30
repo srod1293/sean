@@ -1,5 +1,7 @@
 ---
 title: "Nano Tips for Using ChatGPT for Business with Rachel Woods"
+id: LRN-007
+object_type: learning-record
 date_completed: 2025-09-04
 training_provider: "LinkedIn Learning"
 instructor: "Rachel Woods"

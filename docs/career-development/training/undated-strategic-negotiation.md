@@ -1,5 +1,7 @@
 ---
 title: Strategic Negotiation
+id: LRN-091
+object_type: learning-record
 date_completed: 2025-01-13
 status: relocated
 redirect_to: 2025-01-13-strategic-negotiation.md

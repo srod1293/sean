@@ -1,5 +1,7 @@
 ---
 title: Strategic Negotiation
+id: LRN-015
+object_type: learning-record
 date_completed: 2025-01-13
 training_provider: LinkedIn Learning
 instructor: Mike Figliuolo

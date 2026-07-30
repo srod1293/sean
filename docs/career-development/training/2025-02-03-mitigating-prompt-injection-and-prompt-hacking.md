@@ -1,5 +1,7 @@
 ---
 title: Mitigating Prompt Injection and Prompt Hacking
+id: LRN-033
+object_type: learning-record
 date_completed: 2025-02-03
 training_provider: LinkedIn Learning
 instructor: unknown

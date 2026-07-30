@@ -1,5 +1,7 @@
 ---
 title: Multimodal Prompting with Google's Project Gemini
+id: LRN-034
+object_type: learning-record
 date_completed: 2025-02-03
 training_provider: LinkedIn Learning
 instructor: unknown

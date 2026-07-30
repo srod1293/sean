@@ -1,5 +1,7 @@
 ---
 title: "Source Note: A Complete Beginner's Guide to Coding with AI"
+id: SRC-002
+object_type: source-note
 date_reviewed: 2026-07-25
 source_title: "The complete beginner's guide to coding with AI: from PRD to generating your very first lines of code"
 presenter: "Claire Vo"

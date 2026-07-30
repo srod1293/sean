@@ -1,5 +1,7 @@
 ---
 title: Logical Fallacies and Constructive Responses
+id: LRN-080
+object_type: learning-record
 date_completed:
 training_provider: unknown
 instructor: unknown

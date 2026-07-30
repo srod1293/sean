@@ -1,5 +1,7 @@
 ---
 title: AI Engineering Essentials: Navigating the Tech Revolution
+id: LRN-002
+object_type: learning-record
 date_completed: 2025-03-14
 training_provider: LinkedIn Learning
 instructor: unknown

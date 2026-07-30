@@ -1,5 +1,7 @@
 ---
 title: "When Negotiation's about More than Money: How to Negotiate (Almost) Anything"
+id: LRN-018
+object_type: learning-record
 date_completed: 2025-01-23
 training_provider: LinkedIn Learning
 instructor: Chris Croft

@@ -1,5 +1,7 @@
 ---
 title: Developing Business Acumen (2016)
+id: LRN-052
+object_type: learning-record
 date_completed: 2025-02-12
 training_provider: LinkedIn Learning
 instructor: unknown

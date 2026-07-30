@@ -1,5 +1,7 @@
 ---
 title: "Automating Your Work with Custom GPTs (No Code Required) (2025)"
+id: LRN-004
+object_type: learning-record
 date_completed: 2025-08-28
 training_provider: "LinkedIn Learning"
 instructor: unknown

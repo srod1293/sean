@@ -1,5 +1,7 @@
 ---
 title: How to Be Both Assertive and Likable
+id: LRN-022
+object_type: learning-record
 date_completed: 2025-01-28
 training_provider: LinkedIn Learning
 instructor:

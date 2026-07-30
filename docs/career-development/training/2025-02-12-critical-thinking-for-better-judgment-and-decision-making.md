@@ -1,5 +1,7 @@
 ---
 title: Critical Thinking for Better Judgment and Decision-Making
+id: LRN-051
+object_type: learning-record
 date_completed: 2025-02-12
 training_provider: LinkedIn Learning
 instructor: unknown

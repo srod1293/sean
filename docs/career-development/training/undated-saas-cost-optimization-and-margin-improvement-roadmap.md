@@ -1,5 +1,7 @@
 ---
 title: SaaS Cost Optimization and Margin Improvement Roadmap
+id: LRN-088
+object_type: learning-record
 date_completed:
 training_provider: unknown
 instructor: unknown

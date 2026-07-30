@@ -1,5 +1,7 @@
 ---
 title: Creativity Boot Camp 2: Creative Fuel
+id: LRN-046
+object_type: learning-record
 date_completed: 2025-02-11
 training_provider: LinkedIn Learning
 instructor: Stefan Mumaw

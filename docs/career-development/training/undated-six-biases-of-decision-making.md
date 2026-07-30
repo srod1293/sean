@@ -1,5 +1,7 @@
 ---
 title: The Six Biases of Decision-Making
+id: LRN-090
+object_type: learning-record
 date_completed: 2025-01-08
 status: relocated
 redirect_to: 2025-01-08-six-biases-of-decision-making.md

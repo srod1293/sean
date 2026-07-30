@@ -1,5 +1,7 @@
 ---
 title: Improving Your Judgment for Better Decision-Making
+id: LRN-012
+object_type: learning-record
 date_completed: 2025-01-08
 training_provider: LinkedIn Learning
 instructor: unknown

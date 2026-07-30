@@ -1,5 +1,7 @@
 ---
 title: Amplify Your Communication Skills with Generative AI
+id: LRN-005
+object_type: learning-record
 date_completed: 2025-09-03
 training_provider: LinkedIn Learning
 instructor: unknown

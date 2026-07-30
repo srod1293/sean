@@ -1,5 +1,7 @@
 ---
 title: Project Management Foundations: Requirements
+id: LRN-029
+object_type: learning-record
 date_completed: 2025-01-30
 training_provider: LinkedIn Learning
 instructor: unknown

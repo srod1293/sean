@@ -1,5 +1,7 @@
 ---
 title: "Source Note: Claude Fable 5 Review"
+id: SRC-003
+object_type: source-note
 date_reviewed: 2026-07-25
 source_title: "Claude Fable 5 - is this Mythos model worth the wait?"
 alternate_titles:

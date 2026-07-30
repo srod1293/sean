@@ -266,12 +266,10 @@ function Get-CurrentRepositoryIds {
             continue
         }
 
-        $records.Add(
-            [PSCustomObject]@{
+        $records += [PSCustomObject]@{
                 File = Get-RepositoryRelativePath -Path $file.FullName
                 Id   = $id
             }
-        )
     }
 
     return $records
@@ -291,12 +289,10 @@ function Get-InventoryIds {
             continue
         }
 
-        $records.Add(
-            [PSCustomObject]@{
+        $records += [PSCustomObject]@{
                 File = $row.File
                 Id   = $row.Id
             }
-        )
     }
 
     return $records
@@ -428,27 +424,23 @@ if ($sourceNoteFiles.Count -ne $expectedSourceNoteCount) {
 $assignments = @()
 
 for ($index = 0; $index -lt $trainingFiles.Count; $index++) {
-    $assignments.Add(
-        [PSCustomObject]@{
+    $assignments += [PSCustomObject]@{
             FileObject         = $trainingFiles[$index]
             File               = Get-RepositoryRelativePath `
                 -Path $trainingFiles[$index].FullName
             ProposedId         = "LRN-{0:D3}" -f ($index + 1)
             ProposedObjectType = "learning-record"
         }
-    )
 }
 
 for ($index = 0; $index -lt $sourceNoteFiles.Count; $index++) {
-    $assignments.Add(
-        [PSCustomObject]@{
+    $assignments += [PSCustomObject]@{
             FileObject         = $sourceNoteFiles[$index]
             File               = Get-RepositoryRelativePath `
                 -Path $sourceNoteFiles[$index].FullName
             ProposedId         = "SRC-{0:D3}" -f ($index + 1)
             ProposedObjectType = "source-note"
         }
-    )
 }
 
 # ---------------------------------------------------------------------------
@@ -673,8 +665,7 @@ foreach ($assignment in $assignments) {
         }
     }
 
-    $results.Add(
-        [PSCustomObject]@{
+    $results += [PSCustomObject]@{
             File               = $relativePath
             ProposedId         = $proposedId
             ProposedObjectType = $proposedObjectType
@@ -685,7 +676,6 @@ foreach ($assignment in $assignments) {
             Action             = $action
             Result             = $result
         }
-    )
 }
 
 # ---------------------------------------------------------------------------

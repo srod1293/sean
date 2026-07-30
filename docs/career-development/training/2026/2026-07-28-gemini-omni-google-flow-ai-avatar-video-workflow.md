@@ -1,5 +1,7 @@
 ---
 title: "Gemini Omni and Google Flow: AI Avatar and Hype Video Workflow"
+id: LRN-070
+object_type: learning-record
 date_completed: 2026-07-28
 training_provider: "How I AI"
 instructor: "Claire Vo"

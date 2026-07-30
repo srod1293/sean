@@ -1,5 +1,7 @@
 ---
 title: Revenue Growth Strategy and Commercial Analysis
+id: LRN-087
+object_type: learning-record
 date_completed:
 training_provider: unknown
 instructor: unknown

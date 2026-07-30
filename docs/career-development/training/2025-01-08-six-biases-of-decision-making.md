@@ -1,5 +1,7 @@
 ---
 title: The Six Biases of Decision-Making
+id: LRN-014
+object_type: learning-record
 date_completed: 2025-01-08
 training_provider: LinkedIn Learning
 instructor: Drew Boyd

@@ -1,5 +1,7 @@
 ---
 title: Question Design for Leadership, Coaching, Research, and Problem-Solving
+id: LRN-086
+object_type: learning-record
 date_completed:
 training_provider: unknown
 instructor: unknown

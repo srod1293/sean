@@ -1,5 +1,7 @@
 ---
 title: Thinking Creatively
+id: LRN-044
+object_type: learning-record
 date_completed: 2025-02-10
 training_provider: LinkedIn Learning
 instructor: Drew Boyd

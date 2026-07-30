@@ -1,5 +1,7 @@
 ---
 title: Unlock Your Team's Creativity
+id: LRN-094
+object_type: learning-record
 date_completed: 2025-02-11
 status: relocated
 redirect_to: 2025-02-11-unlock-your-teams-creativity.md

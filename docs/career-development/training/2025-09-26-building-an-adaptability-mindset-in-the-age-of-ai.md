@@ -1,5 +1,7 @@
 ---
 title: Building an Adaptability Mindset in the Age of AI
+id: LRN-057
+object_type: learning-record
 date_completed: 2025-09-26
 training_provider: LinkedIn Learning
 instructor: Chris Shipley

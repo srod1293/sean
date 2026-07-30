@@ -1,5 +1,7 @@
 ---
 title: AI Chat Prompts for Business Analysis
+id: LRN-056
+object_type: learning-record
 date_completed: 2025-07-22
 training_provider: LinkedIn Learning
 instructor: unknown

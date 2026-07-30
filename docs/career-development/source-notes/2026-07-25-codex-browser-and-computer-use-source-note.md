@@ -1,5 +1,7 @@
 ---
 title: "Source Note: Computer and Browser Use in Codex"
+id: SRC-004
+object_type: source-note
 date_reviewed: 2026-07-25
 source_title: "I let Codex control my browser so I don't have to"
 alternate_titles:

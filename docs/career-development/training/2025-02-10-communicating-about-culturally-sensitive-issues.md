@@ -1,5 +1,7 @@
 ---
 title: Communicating about Culturally Sensitive Issues
+id: LRN-042
+object_type: learning-record
 date_completed: 2025-02-10
 training_provider: LinkedIn Learning
 instructor: unknown

@@ -1,5 +1,7 @@
 ---
 title: Cost Reduction Strategy and Operational Efficiency
+id: LRN-072
+object_type: learning-record
 date_completed:
 training_provider: unknown
 instructor: unknown

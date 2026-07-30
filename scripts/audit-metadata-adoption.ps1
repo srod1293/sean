@@ -206,13 +206,16 @@ Write-Host ""
 
 $markdownFiles = @(
     Get-ChildItem `
-        -Path $repositoryRoot `
-        -Recurse `
+        -LiteralPath $repositoryRoot `
+        -Filter "*.md" `
         -File `
-        -Filter "*.md" |
+        -Recurse |
     Where-Object {
-        $_.FullName -notmatch "\\\.git\\" -and
-        $_.FullName -notmatch "\\node_modules\\"
+        $relativePath = Get-RepositoryRelativePath `
+            -Path $_.FullName
+
+        $relativePath -notlike `
+            "reports\architecture-review\backups\*"
     }
 )
 

@@ -1,5 +1,7 @@
 ---
 title: Learning Data Science: Understanding the Basics
+id: LRN-027
+object_type: learning-record
 date_completed: 2025-01-30
 training_provider: LinkedIn Learning
 instructor: unknown

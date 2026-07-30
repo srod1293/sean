@@ -1,5 +1,7 @@
 ---
 title: Making Quick Decisions
+id: LRN-013
+object_type: learning-record
 date_completed: 2025-01-08
 training_provider: LinkedIn Learning
 instructor: unknown

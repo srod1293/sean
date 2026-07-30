@@ -1,5 +1,7 @@
 ---
 title: Judgment and Quick Decisions (Split Record)
+id: LRN-079
+object_type: learning-record
 date_completed: 2025-01-08
 status: split
 split_into:

@@ -1,5 +1,7 @@
 ---
 title: Conflict Resolution Foundations
+id: LRN-038
+object_type: learning-record
 date_completed: 2025-02-05
 training_provider: LinkedIn Learning
 instructor: unknown

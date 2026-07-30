@@ -1,5 +1,7 @@
 ---
 title: Negotiation Foundations
+id: LRN-082
+object_type: learning-record
 date_completed: 2025-01-23
 status: relocated
 redirect_to: 2025-01-23-negotiation-foundations.md

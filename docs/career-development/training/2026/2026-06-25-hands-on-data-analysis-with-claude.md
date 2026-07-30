@@ -1,5 +1,7 @@
 ---
 title: "Hands-On Data Analysis with Claude"
+id: LRN-064
+object_type: learning-record
 date_completed: 2026-06-25
 training_provider: "LinkedIn Learning"
 instructor: "unknown"

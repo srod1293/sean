@@ -1,5 +1,7 @@
 ---
 title: Amplify Your Critical Thinking with Generative AI
+id: LRN-006
+object_type: learning-record
 date_completed: 2025-09-04
 training_provider: LinkedIn Learning
 instructor: unknown

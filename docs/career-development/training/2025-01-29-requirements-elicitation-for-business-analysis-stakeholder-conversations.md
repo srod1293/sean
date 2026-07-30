@@ -1,5 +1,7 @@
 ---
 title: Requirements Elicitation for Business Analysis: Stakeholder Conversations
+id: LRN-026
+object_type: learning-record
 date_completed: 2025-01-29
 training_provider: LinkedIn Learning
 instructor: unknown

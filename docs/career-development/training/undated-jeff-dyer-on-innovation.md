@@ -1,5 +1,7 @@
 ---
 title: Jeff Dyer on Innovation
+id: LRN-078
+object_type: learning-record
 date_completed: 2025-02-11
 status: relocated
 redirect_to: 2025-02-11-jeff-dyer-on-innovation.md

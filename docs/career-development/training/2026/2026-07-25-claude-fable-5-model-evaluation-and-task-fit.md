@@ -1,5 +1,7 @@
 ---
 title: "Claude Fable 5 Review: Model Evaluation, Task Fit, and Long-Horizon Work"
+id: LRN-068
+object_type: learning-record
 date_completed: 2026-07-25
 training_provider: "How I AI"
 instructor: "Claire Vo"

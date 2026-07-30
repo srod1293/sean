@@ -1,5 +1,7 @@
 ---
 title: Prompting ChatGPT with Multimodal Techniques
+id: LRN-035
+object_type: learning-record
 date_completed: 2025-02-03
 training_provider: LinkedIn Learning
 instructor: unknown

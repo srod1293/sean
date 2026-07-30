@@ -1,5 +1,7 @@
 ---
 title: Strengthen Your Decision-Making with Generative AI
+id: LRN-092
+object_type: learning-record
 date_completed: 2025-09-26
 status: relocated
 redirect_to: 2025-09-26-strengthen-decision-making-with-generative-ai.md

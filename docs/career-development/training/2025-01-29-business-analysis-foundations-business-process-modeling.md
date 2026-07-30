@@ -1,5 +1,7 @@
 ---
 title: Business Analysis Foundations: Business Process Modeling
+id: LRN-024
+object_type: learning-record
 date_completed: 2025-01-29
 training_provider: LinkedIn Learning
 instructor: unknown

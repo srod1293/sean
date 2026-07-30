@@ -1,5 +1,7 @@
 ---
 title: "Everyday Productivity with Claude Cowork"
+id: LRN-061
+object_type: learning-record
 date_completed: 2026-06-24
 training_provider: "LinkedIn Learning"
 instructor: "unknown"

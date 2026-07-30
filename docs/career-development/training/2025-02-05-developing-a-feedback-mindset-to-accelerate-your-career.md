@@ -1,5 +1,7 @@
 ---
 title: Developing a Feedback Mindset to Accelerate Your Career
+id: LRN-039
+object_type: learning-record
 date_completed: 2025-02-05
 training_provider: LinkedIn Learning
 instructor: unknown

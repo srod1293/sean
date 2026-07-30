@@ -1,5 +1,7 @@
 ---
 title: "How to Boost Your Productivity with AI Tools (2023)"
+id: LRN-003
+object_type: learning-record
 date_completed: 2025-08-27
 training_provider: "LinkedIn Learning"
 instructor: unknown

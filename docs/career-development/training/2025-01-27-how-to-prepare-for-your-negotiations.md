@@ -1,5 +1,7 @@
 ---
 title: How to Prepare for Your Negotiations
+id: LRN-020
+object_type: learning-record
 date_completed: 2025-01-27
 training_provider: LinkedIn Learning
 instructor: unknown

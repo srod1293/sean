@@ -1,5 +1,7 @@
 ---
 title: Negotiating with Agility
+id: LRN-023
+object_type: learning-record
 date_completed: 2025-01-28
 training_provider: LinkedIn Learning
 instructor: Michael Wheeler

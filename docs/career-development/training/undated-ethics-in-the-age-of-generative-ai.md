@@ -1,5 +1,7 @@
 ---
 title: "Ethics in the Age of Generative AI"
+id: LRN-076
+object_type: learning-record
 date_completed: unknown
 training_provider: unknown
 instructor: unknown

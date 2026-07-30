@@ -1,5 +1,7 @@
 ---
 title: Managing Projects with Microsoft 365
+id: LRN-028
+object_type: learning-record
 date_completed: 2025-01-30
 training_provider: LinkedIn Learning
 instructor: unknown

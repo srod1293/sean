@@ -1,5 +1,7 @@
 ---
 title: "Prompt Engineering with ChatGPT"
+id: LRN-008
+object_type: learning-record
 date_completed: 2025-09-08
 training_provider: "LinkedIn Learning"
 instructor: unknown

@@ -1,5 +1,7 @@
 ---
 title: "Nano Tips for Using Anthropic's Claude AI with Lachezar Arabadzhiev"
+id: LRN-062
+object_type: learning-record
 date_completed: 2026-06-24
 training_provider: "LinkedIn Learning"
 instructor: "Lachezar Arabadzhiev"
