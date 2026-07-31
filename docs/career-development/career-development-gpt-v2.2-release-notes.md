@@ -2,7 +2,7 @@
 title: Career Development GPT v2.2 Release Notes
 id: career-development-gpt-v2-2-release-notes
 object_type: source-note
-status: needs-review
+status: completed
 ---
 
 # Career Development GPT v2.2 Release Notes
@@ -57,7 +57,7 @@ Validated:
 
 ### Raw Source Acceptance Test
 
-Status: Passed locally; publication pending.
+Status: Passed.
 
 Acceptance-test input:
 
@@ -84,9 +84,19 @@ Validation result:
 - `git diff --check` passed;
 - the Career Development v2.2 validator completed with zero failures.
 
+Confirmed publication:
+
+- commit SHA: `0c13e6f2c517c0c340e85442343b84fdf78dc7af`;
+- test branch: `test/career-development-v2.2-raw-source`;
+- published artifact: `docs/career-development/applied-learning/2026-07-28-customer-display-image-investigation-and-school-discount-follow-up.md`;
+- validator totals: 32 passed, 3 warnings, 0 failures;
+- `git diff --check`: passed;
+- remote test branch: synchronized; and
+- merge to `main`: not performed.
+
 Acceptance-test progress:
 
-Completed locally:
+Completed:
 
 1. raw source analysis and classification;
 2. applied-learning artifact generation;
@@ -95,32 +105,22 @@ Completed locally:
 5. filename, path, object-type, and ID selection;
 6. duplicate and related-artifact inspection;
 7. sensitive-information review and sanitization;
-8. Career Development v2.2 validation with zero failures; and
-9. `git diff --check` with no errors.
-
-Pending review and approval:
-
-1. review of the applied-learning artifact and release-note changes; and
-2. explicit approval of the unchanged acceptance-test files.
-
-Pending publication:
-
-1. Git commit of the approved acceptance-test files;
-2. push of the current test branch; and
-3. confirmation of the resulting commit and remote branch state.
+8. Career Development v2.2 validation with zero failures;
+9. `git diff --check` with no errors;
+10. review and approval of the applied-learning artifact and provisional release-note changes;
+11. commit of the approved acceptance-test files;
+12. push to `test/career-development-v2.2-raw-source`; and
+13. confirmation that the remote test branch is synchronized.
 
 ## Known Limitations
 
-- Final repository IDs require repository inspection and validation.
+- The release-note and acceptance-artifact IDs were validated through repository inspection before publication to the test branch.
 - Empty or uncertain metadata must remain blank, `unknown`, or `needs-review`.
 - The GPT Builder instructions remain configured in the Custom GPT Builder unless an approved behavior snapshot is separately committed.
 - Repository operations remain unavailable when the Career Development GitHub Wrapper Action cannot be invoked.
 
-## Release Completion Criteria
+## Release Completion
 
-Version 2.2 may be marked complete after:
+Career Development GPT v2.2 acceptance testing is complete on the `test/career-development-v2.2-raw-source` branch.
 
-- the locally passed raw-source acceptance-test changes are reviewed and approved;
-- the approved artifact and release-note changes are committed and pushed;
-- the resulting commit and remote branch state are confirmed; and
-- these release notes are updated from `needs-review` to `completed` when the end-to-end publication criteria are satisfied.
+The raw-source artifact and provisional release-note changes were reviewed, approved, committed, and pushed. The remote test branch was confirmed synchronized at commit `0c13e6f2c517c0c340e85442343b84fdf78dc7af`. No merge to `main` occurred as part of this acceptance-test release.
