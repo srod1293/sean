@@ -1,10 +1,10 @@
 ﻿---
-id: ARC-INDEX-001
-object_type: architecture-index
 title: Repository Architecture Guide
+id: ARC-INDEX-001
+object_type: index
 status: draft
 owner: Repository Architecture
-version: "1.0"
+version: "2.0.0"
 canonical_path: docs/architecture/README.md
 relationships:
   references:
@@ -64,7 +64,7 @@ The architecture consists of eight primary standards and this guide.
 |---:|---|---|---|
 | 1 | [Platform Vision](01-platform-vision.md) | `ARC-VIS-001` | Defines the long-term purpose, principles, and intended direction of the repository platform. |
 | 2 | [Knowledge Object Model](02-knowledge-object-model.md) | `ARC-KOM-001` | Defines what constitutes a Knowledge Object and how repository knowledge should be structured. |
-| 3 | [Metadata Standard](03-metadata-standard.md) | `ARC-MET-001` | Defines required and recommended metadata for managed Knowledge Objects. |
+| 3 | [Metadata Standard](03-metadata-standard.md) | `ARC-MET-001` | Version 2.0.0 defines canonical metadata, controlled values, family extensions, compatibility rules, and validation layers for managed artifacts. |
 | 4 | [Relationship Model](04-relationship-model.md) | `ARC-REL-001` | Defines how Knowledge Objects reference, govern, implement, extend, support, and supersede one another. |
 | 5 | [Repository Standards](05-repository-standards.md) | `ARC-REP-001` | Defines repository-wide rules for structure, naming, Markdown, Git, AI contributions, and maintenance. |
 | 6 | [Retrieval Strategy](06-retrieval-strategy.md) | `ARC-RET-001` | Defines how humans, AI systems, and search tools should locate and use repository knowledge. |
@@ -124,6 +124,8 @@ This document defines how Knowledge Objects identify themselves and communicate 
 - version
 - canonical path
 - relationships
+
+Version 2.0.0 retains `03-metadata-standard.md` and `ARC-MET-001` as the sole canonical metadata authority while introducing controlled migration compatibility for legacy metadata.
 
 ---
 

@@ -1,10 +1,10 @@
 ---
-id: ARC-GOV-001
-object_type: architecture-standard
 title: Governance Model
+id: ARC-GOV-001
+object_type: standard
 status: draft
 owner: Repository Architecture
-version: "1.0"
+version: "2.0.0"
 canonical_path: docs/architecture/08-governance-model.md
 relationships:
   references:
@@ -556,9 +556,9 @@ Governed objects should use metadata defined by the Metadata Standard.
 Important governance fields include:
 
 ```yaml
+title:
 id:
 object_type:
-title:
 status:
 owner:
 version:
@@ -627,12 +627,12 @@ Ownership transfer should not require changing the stable object ID.
 
 ## Version Governance
 
-Versions may be used when changes need to be communicated beyond Git history.
+Versions may be used when changes need to be communicated beyond Git history. Repository standards, architecture documents, AI System Specifications, validators, and governed templates use quoted three-part semantic versions when new or materially revised.
 
 Recommended format:
 
 ```yaml
-version: "1.0"
+version: "1.0.0"
 ```
 
 Version changes should be meaningful.
@@ -642,7 +642,7 @@ Version changes should be meaningful.
 Example:
 
 ```text
-1.0 → 1.0.1
+1.0.0 → 1.0.1
 ```
 
 May represent:
@@ -656,7 +656,7 @@ May represent:
 Example:
 
 ```text
-1.0 → 1.1
+1.0.0 → 1.1.0
 ```
 
 May represent:
@@ -671,7 +671,7 @@ May represent:
 Example:
 
 ```text
-1.0 → 2.0
+1.0.0 → 2.0.0
 ```
 
 May represent:
@@ -681,7 +681,7 @@ May represent:
 - significant governance changes
 - structural redesign
 
-The repository does not need complex semantic versioning for every file.
+Semantic versioning is not required for every supporting file. Other governed artifact families adopt it when materially revised or when their family standard requires it.
 
 ---
 
