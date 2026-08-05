@@ -4,7 +4,7 @@ id: ARC-REL-001
 object_type: standard
 status: draft
 owner: Repository Architecture
-version: "1.1.0"
+version: "1.2.0"
 canonical_path: docs/architecture/04-relationship-model.md
 relationships:
   references:
@@ -145,6 +145,21 @@ Requirements:
 During the metadata migration compatibility period, this nested representation remains valid for existing architecture documents. An approved artifact-family standard may instead authorize flat relationship fields whose names and meanings match this model.
 
 Validators may support both representations during transition. A single artifact must not express the same relationship in both nested and flat form, and existing nested relationships must not be converted automatically merely to achieve flatness.
+
+### AI System Specification Family Fields
+
+The AI System Specification family may use these approved flat relationship fields under the controlled dual model:
+
+| Field | Direction | Expected target |
+|---|---|---|
+| `knowledge_dependencies` | From the AI System Specification to knowledge it depends on | Managed knowledge artifacts |
+| `behavior_dependencies` | From the AI System Specification to reusable behavior it depends on | Managed behavior artifacts |
+| `platform_adapters` | From the AI System Specification to adapters that implement it | Managed platform-adapter artifacts |
+| `related_systems` | From the AI System Specification to meaningfully associated systems | Managed AI System Specifications |
+
+Values must be stable managed-artifact IDs, not filenames or paths. Omit unresolved targets rather than inventing IDs. An artifact must not duplicate the same relationship through nested and flat representations. Platform adapters implement specifications but do not replace them.
+
+The existing `supersedes` and `superseded_by` semantics govern replacement relationships for AI System Specifications. Family-scoped flat use of those names retains the direction and meaning defined by this model.
 
 ---
 
@@ -881,3 +896,12 @@ Relationships should:
 The objective is not to build a complex knowledge graph.
 
 The objective is to make important relationships visible, stable, and useful.
+
+---
+
+## Revision History
+
+| Version | Status | Summary |
+|---|---|---|
+| `"1.1.0"` | `draft` | Established the controlled relationship vocabulary and transitional dual representation model. |
+| `"1.2.0"` | `draft` | Added family-scoped flat relationship fields for AI System Specifications without changing the foundational vocabulary or nested model. |

@@ -1,10 +1,10 @@
 ﻿---
-id: ARC-ADP-001
-object_type: architecture-standard
 title: Platform Adapter Model
+id: ARC-ADP-001
+object_type: standard
 status: draft
 owner: Repository Architecture
-version: "1.0"
+version: "1.1.0"
 canonical_path: docs/architecture/07-platform-adapter-model.md
 relationships:
   references:
@@ -105,6 +105,8 @@ Canonical knowledge should:
 ### Platform Adapter
 
 A process, script, configuration, template, workflow, or integration that transforms canonical knowledge for use by another platform.
+
+A platform adapter may implement one or more AI System Specifications. The specification defines authoritative system behavior and responsibilities; the adapter defines platform-specific implementation detail. An adapter does not replace its specifications and may not weaken specification-defined approval, safety, repository, privacy, or validation controls.
 
 An adapter may:
 
@@ -632,7 +634,7 @@ Or rule-based:
 
 ```yaml
 object_types:
-  - architecture-standard
+  - standard
 allowed_statuses:
   - approved
   - published
@@ -1038,7 +1040,7 @@ Adapters should use versions when transformation behavior may change.
 Example:
 
 ```yaml
-adapter_version: "1.0"
+adapter_version: "1.0.0"
 ```
 
 A version change may be appropriate when:
@@ -1324,3 +1326,12 @@ Adapters should be:
 The repository remains the authoritative source.
 
 Platform representations are controlled, traceable, and replaceable expressions of that source.
+
+---
+
+## Revision History
+
+| Version | Status | Summary |
+|---|---|---|
+| `"1.0"` | `draft` | Initial platform adapter architecture model. |
+| `"1.1.0"` | `draft` | Aligned managed metadata and established the authority boundary between AI System Specifications and platform-adapter implementations. |

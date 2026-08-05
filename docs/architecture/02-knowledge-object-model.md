@@ -4,7 +4,7 @@ id: ARC-KOM-001
 object_type: standard
 status: draft
 owner: Repository Architecture
-version: "2.0.0"
+version: "2.1.0"
 canonical_path: docs/architecture/02-knowledge-object-model.md
 relationships:
   references:
@@ -105,8 +105,11 @@ The Metadata Standard (`ARC-MET-001`) governs the permanent controlled values fo
 | `applied-learning-record` | Documents confirmed application of learning |
 | `reference` | Long-term reference material |
 | `index` | Navigation and discovery document |
+| `ai-system-specification` | A platform-independent specification defining an AI system's authoritative behavior, responsibilities, controls, dependencies, limitations, and implementation contract |
 
 Additional object types may be introduced only through the extension governance defined by `ARC-MET-001`. Legacy values are migration inputs rather than permanent aliases.
+
+The AI System Specification family standard extends the universal metadata contract for that family. It does not duplicate or replace the permanent registry authority of `ARC-MET-001`.
 
 ---
 
@@ -173,3 +176,12 @@ Published
   ↓
 Archived
 ```
+
+---
+
+## Revision History
+
+| Version | Status | Summary |
+|---|---|---|
+| `"2.0.0"` | `draft` | Established the coordinated canonical Knowledge Object model and delegated permanent metadata registries to ARC-MET-001. |
+| `"2.1.0"` | `draft` | Added the AI System Specification family to the descriptive object model while preserving ARC-MET-001 as registry authority. |

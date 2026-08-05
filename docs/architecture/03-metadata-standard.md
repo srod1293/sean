@@ -4,7 +4,7 @@ id: ARC-MET-001
 object_type: standard
 status: draft
 owner: Repository Architecture
-version: "2.0.0"
+version: "2.1.0"
 canonical_path: docs/architecture/03-metadata-standard.md
 relationships:
   references:
@@ -260,6 +260,7 @@ The permanent registry contains one value per classification:
 | `applied-learning-record` | Record of confirmed application of learning |
 | `reference` | Durable reference material |
 | `index` | Managed navigation and discovery artifact |
+| `ai-system-specification` | A platform-independent specification defining an AI system's authoritative behavior, responsibilities, controls, dependencies, limitations, and implementation contract |
 
 An artifact's subject, department, platform, or directory does not justify a new object type. New canonical values require governed extension under Section 22.
 
@@ -275,7 +276,7 @@ Temporary compatibility handling recognizes these legacy mappings:
 
 Legacy values remain readable during their approved migration waves and produce warnings. They are not permanent registry entries and must not be used by new artifacts.
 
-The canonical classification of AI System Specifications remains subject to artifact-family approval. This revision does not introduce an AI-system object type or identifier namespace.
+AI System Specifications use the canonical `ai-system-specification` object type. The AI System Specification family standard governs AIS namespace syntax, domain-token registration, family metadata, routing, family validation, and ID-assignment prerequisites. This standard remains the universal metadata, permanent object-type, lifecycle, and identifier-governance authority.
 
 ## 15. Universal Lifecycle
 
@@ -528,6 +529,7 @@ Supporting Markdown does not require managed-artifact metadata unless deliberate
 |---|---|---|
 | `"1.0"` | `draft` | Initial metadata standard defining managed Knowledge Object metadata. |
 | `"2.0.0"` | `draft` | Coordinated major revision establishing canonical core order, governed families, dual relationship compatibility, permanent registries, universal lifecycle, standards-first semantic versioning, layered validation, and controlled migration. |
+| `"2.1.0"` | `draft` | Additive registration of the AI System Specification family, its canonical object type, and its governed family-extension responsibilities. |
 
 ## 28. Canonical Authority Summary
 
