@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/repository-validator/validation-result-0.1.0.schema.json",
+  "title": "Repository Validator Foundation Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "validator_version",
+    "request",
+    "aggregate_state",
+    "exit_code",
+    "layers_requested",
+    "layers_completed",
+    "context",
+    "findings",
+    "counts",
+    "readiness_claims",
+    "publication_eligibility"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "validator_version": {"type": "string"},
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["targets", "layers", "output_format", "deterministic"],
+      "properties": {
+        "targets": {"type": "array", "items": {"type": "string"}},
+        "layers": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
+        "output_format": {"enum": ["console", "json"]},
+        "deterministic": {"type": "boolean"}
+      }
+    },
+    "aggregate_state": {
+      "enum": ["valid", "valid-with-warnings", "invalid", "blocked"]
+    },
+    "exit_code": {"enum": [0, 1, 2, 3, 64]},
+    "layers_requested": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
+    "layers_completed": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["foundation_only", "substantive_rules_installed", "capabilities"],
+      "properties": {
+        "foundation_only": {"const": true},
+        "substantive_rules_installed": {"const": false},
+        "capabilities": {"type": "array", "items": {"type": "string"}},
+        "runtime_metadata": {"type": "object"}
+      }
+    },
+    "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["INFO", "WARNING", "ERROR", "BLOCKING"],
+      "properties": {
+        "INFO": {"type": "integer", "minimum": 0},
+        "WARNING": {"type": "integer", "minimum": 0},
+        "ERROR": {"type": "integer", "minimum": 0},
+        "BLOCKING": {"type": "integer", "minimum": 0}
+      }
+    },
+    "readiness_claims": {"type": "array", "items": {"type": "string"}},
+    "publication_eligibility": {"type": "null"}
+  },
+  "$defs": {
+    "layer": {
+      "enum": ["structural", "registry", "repository", "family", "publication"]
+    },
+    "authority_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["governing_id", "path", "section", "expected_version", "owner"],
+      "properties": {
+        "governing_id": {"type": ["string", "null"]},
+        "path": {"type": "string"},
+        "section": {"type": ["string", "null"]},
+        "expected_version": {"type": ["string", "null"]},
+        "owner": {"type": ["string", "null"]}
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "severity", "layer", "path", "line", "column", "field", "message", "authority", "remediation"],
+      "properties": {
+        "code": {"type": "string"},
+        "severity": {"enum": ["INFO", "WARNING", "ERROR", "BLOCKING"]},
+        "layer": {"oneOf": [{"$ref": "#/$defs/layer"}, {"type": "null"}]},
+        "path": {"type": ["string", "null"]},
+        "line": {"type": ["integer", "null"], "minimum": 1},
+        "column": {"type": ["integer", "null"], "minimum": 1},
+        "field": {"type": ["string", "null"]},
+        "message": {"type": "string"},
+        "authority": {"oneOf": [{"$ref": "#/$defs/authority_reference"}, {"type": "null"}]},
+        "remediation": {"type": ["string", "null"]}
+      }
+    }
+  }
+}
