@@ -137,7 +137,7 @@ class RegistryProjectionMetadata:
     schema_version: str
     projection_version: str
     owner: str
-    authorities: tuple[AuthorityReference, ...]
+    authorities: tuple[ProjectionReference, ...]
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -147,6 +147,150 @@ class RegistryProjectionMetadata:
             "owner": self.owner,
             "authorities": [authority.to_dict() for authority in self.authorities],
         }
+
+
+@dataclass(frozen=True, slots=True)
+class ProjectionReference:
+    path: str
+    reference_type: str
+    section: str | None = None
+    governing_id: str | None = None
+    expected_version: str | None = None
+    owner: str | None = None
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "governing_id": self.governing_id,
+            "path": self.path,
+            "section": self.section,
+            "expected_version": self.expected_version,
+            "owner": self.owner,
+            "reference_type": self.reference_type,
+        }
+
+
+@dataclass(frozen=True, slots=True)
+class ProjectionEnvelope:
+    registry_name: str
+    schema_version: str
+    projection_version: str
+    owner: str
+    authorities: tuple[ProjectionReference, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class RuleDefinition:
+    rule_id: str
+    title: str
+    classification: str
+    layer: str
+    severity: str
+    authority: tuple[ProjectionReference, ...]
+    remediation: str
+    package_2a_treatment: str
+    release_status: str
+
+
+@dataclass(frozen=True, slots=True)
+class ControlledValue:
+    value: str
+    meaning: str
+    authority_section: str
+
+
+@dataclass(frozen=True, slots=True)
+class RulesProjection:
+    envelope: ProjectionEnvelope
+    rules: tuple[RuleDefinition, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class ControlledValuesProjection:
+    envelope: ProjectionEnvelope
+    core_field_order: tuple[str, ...]
+    semantic_version_pattern: str
+    object_types: tuple[ControlledValue, ...]
+    lifecycles: tuple[ControlledValue, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class FamilyScopeArtifact:
+    path: str
+    classification: str
+    authority_id: str | None = None
+    expected_version: str | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class ArtifactFamilyProjection:
+    envelope: ProjectionEnvelope
+    family_id: str
+    owner: str
+    scope_mode: str
+    artifacts: tuple[FamilyScopeArtifact, ...]
+    excluded_paths: tuple[str, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class CompatibilityEntry:
+    entry_id: str
+    kind: str
+    evidence_path: str
+    scope_paths: tuple[str, ...]
+    legacy_form: Any
+    canonical_treatment: Any
+    policy_authority: ProjectionReference
+    rule_id: str
+    severity: str
+    repository_compatible: str
+    repository_validated: str
+    owner: str
+    removal_authority: str
+    exit_criteria_section: str
+
+
+@dataclass(frozen=True, slots=True)
+class CompatibilityProjection:
+    envelope: ProjectionEnvelope
+    entries: tuple[CompatibilityEntry, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class ConfigurationDiagnostic:
+    code: str
+    message: str
+    projection_path: str | None = None
+    data_path: str | None = None
+    schema_keyword: str | None = None
+    authority: ProjectionReference | None = None
+    remediation: str | None = None
+
+    def sort_key(self) -> tuple[str, ...]:
+        return (
+            self.projection_path or "",
+            self.data_path or "",
+            self.schema_keyword or "",
+            self.code,
+            self.message,
+        )
+
+
+@dataclass(frozen=True, slots=True)
+class ProjectionSet:
+    rules: RulesProjection
+    controlled_values: ControlledValuesProjection
+    artifact_family: ArtifactFamilyProjection
+    compatibility: CompatibilityProjection
+
+
+@dataclass(frozen=True, slots=True)
+class ProjectionLoadResult:
+    projection_set: ProjectionSet | None
+    diagnostics: tuple[ConfigurationDiagnostic, ...] = ()
+
+    @property
+    def valid(self) -> bool:
+        return self.projection_set is not None and not self.diagnostics
 
 
 @dataclass(frozen=True, slots=True)

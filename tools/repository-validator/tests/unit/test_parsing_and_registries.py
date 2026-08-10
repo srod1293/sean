@@ -74,6 +74,7 @@ def valid_projection() -> dict[str, object]:
                 "path": "docs/architecture/03-metadata-standard.md",
                 "governing_id": "ARC-MET-001",
                 "expected_version": "2.0.0",
+                "reference_type": "policy-authority",
             }
         ],
     }
@@ -111,13 +112,13 @@ def test_registry_schema_contract_rejects_invalid_payloads() -> None:
         (lambda p: p.__setitem__("authorities", []), "authorities"),
         (lambda p: p.__setitem__("authorities", [{}]), "authorities"),
         (
-            lambda p: p.__setitem__("authorities", [{"path": "a", "extra": True}]),
+            lambda p: p.__setitem__("authorities", [{"path": "a", "reference_type": "policy-authority", "extra": True}]),
             "unexpected fields",
         ),
         (lambda p: p.__setitem__("owner", 1), "owner"),
         (lambda p: p.__setitem__("projection_version", ""), "projection_version"),
         (
-            lambda p: p.__setitem__("authorities", [{"path": "a", "owner": []}]),
+            lambda p: p.__setitem__("authorities", [{"path": "a", "reference_type": "policy-authority", "owner": []}]),
             "owner",
         ),
     ],

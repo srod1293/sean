@@ -1,9 +1,10 @@
 # Repository Validator
 
-Version 0.1.0 is the Phase 4 Workstream 3 Package 1 foundation. It is not a
-production validator and contains no substantive validation rules, governed
-registry data, family adapters, repository-aware checks, compatibility
-enforcement, or publication eligibility implementation.
+Version 0.1.0 contains the Phase 4 Workstream 3 Package 1 foundation and the
+Package 2A governed projection-data layer. It is not a production validator.
+Package 2A validates only its four explicit registry projections; it does not
+execute catalog rules against repository artifacts, discover artifacts, apply
+compatibility, or claim repository or publication readiness.
 
 Python is the sole executable rule-engine authority. The PowerShell script at
 scripts/validate-repository.ps1 is only a pass-through launcher: it supplies
@@ -62,3 +63,21 @@ Run tests with:
   but enforce no canonical metadata or governed registry values.
 - Later controlled packages may add governed projections, rules, family and
   repository adapters, publication eligibility, fixtures, and pilot evidence.
+
+## Package 2A projection validation
+
+Package 2A defines exactly `rules.yaml`, `controlled-values.yaml`,
+`artifact-families.yaml`, and `compatibility.yaml`. The loader accepts an
+explicit repository root and those exact paths; it performs no discovery,
+network, Git, process, or write operation. It validates strict local schemas,
+authority paths and headings, authority versions and ownership, deterministic
+ordering, the complete frozen released-rule contract, exact direct-authority
+tuples, and permitted cross-registry references. Compatibility entries record
+explicit severity plus `repository-compatible` and `repository-validated`
+warning permissions; those permissions are never inferred from severity.
+
+`VAL-CTX-004` is the blocking projection-context diagnostic for an unavailable
+cited authority. `VAL-CFG-001` identifies unusable projection or schema
+configuration and is an execution/configuration outcome rather than an artifact
+finding. Artifact rule execution remains deferred to a separately authorized
+package.

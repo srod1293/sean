@@ -2,12 +2,14 @@ import json
 from pathlib import Path
 
 import repository_validator
-from repository_validator import cli, engine, models, parsing, registries, reporting
+from repository_validator import (
+    cli, engine, models, parsing, registries, reporting, schema_validation,
+)
 
 
 def test_package_imports_and_version() -> None:
     assert repository_validator.__version__ == "0.1.0"
-    assert all((cli, engine, models, parsing, registries, reporting))
+    assert all((cli, engine, models, parsing, registries, reporting, schema_validation))
 
 
 def test_json_schemas_parse() -> None:

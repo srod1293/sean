@@ -13,6 +13,8 @@ from repository_validator.models import (
     ValidationLayer,
     ValidationRequest,
     ValidationResult,
+    ProjectionEnvelope,
+    ProjectionReference,
 )
 
 
@@ -222,6 +224,14 @@ def test_context_runtime_mapping_is_controlled() -> None:
     context = ValidationContext(runtime_metadata=source)
     source["runtime"] = "changed"
     assert context.runtime_metadata["runtime"] == "value"
+
+
+def test_projection_models_are_frozen_and_tuple_backed() -> None:
+    reference = ProjectionReference("docs/authority.md", "policy-authority")
+    envelope = ProjectionEnvelope("example", "1.0.0", "1.0.0", "Owner", (reference,))
+    assert isinstance(envelope.authorities, tuple)
+    with pytest.raises((AttributeError, TypeError)):
+        envelope.owner = "Changed"
 
 
 def test_request_output_format_contract() -> None:
