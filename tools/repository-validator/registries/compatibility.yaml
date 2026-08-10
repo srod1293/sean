@@ -1,0 +1,50 @@
+registry_name: compatibility
+schema_version: "1.0.0"
+projection_version: "1.0.0"
+owner: Repository Architecture
+authorities:
+  - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 9. Compatibility Period, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+  - {governing_id: null, path: docs/architecture/09-readme-navigation-standard.md, section: null, expected_version: null, owner: null, reference_type: compatibility-evidence}
+compatibility_entries:
+  - entry_id: architecture-readme-legacy-core-order
+    kind: core-field-order
+    evidence_path: docs/architecture/09-readme-navigation-standard.md
+    scope_paths: [docs/architecture/09-readme-navigation-standard.md]
+    legacy_form: [id, object_type, title, status]
+    canonical_treatment: [title, id, object_type, status]
+    policy_authority: {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 8. Canonical Core Field Order, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+    rule_id: VAL-COMPAT-001
+    severity: WARNING
+    repository-compatible: permitted
+    repository-validated: not permitted
+    owner: Repository Architecture
+    removal_authority: Repository Owner
+    exit_criteria_section: 9. Compatibility Period
+  - entry_id: architecture-readme-legacy-object-type
+    kind: object-type
+    evidence_path: docs/architecture/09-readme-navigation-standard.md
+    scope_paths: [docs/architecture/09-readme-navigation-standard.md]
+    legacy_form: architecture-standard
+    canonical_treatment: standard
+    policy_authority: {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 14. Object-Type Migration, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+    rule_id: VAL-REG-002
+    severity: WARNING
+    repository-compatible: permitted
+    repository-validated: not permitted
+    owner: Repository Architecture
+    removal_authority: Repository Owner
+    exit_criteria_section: 9. Compatibility Period
+  - entry_id: architecture-readme-legacy-version
+    kind: version
+    evidence_path: docs/architecture/09-readme-navigation-standard.md
+    scope_paths: [docs/architecture/09-readme-navigation-standard.md]
+    legacy_form: "0.1"
+    canonical_treatment: Migrate through a separately governed revision to quoted three-part SemVer; do not invent a replacement version.
+    policy_authority: {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 17. Semantic Versioning, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+    rule_id: VAL-VER-002
+    severity: WARNING
+    repository-compatible: permitted
+    repository-validated: not permitted
+    owner: Repository Architecture
+    removal_authority: Repository Owner
+    exit_criteria_section: 9. Compatibility Period

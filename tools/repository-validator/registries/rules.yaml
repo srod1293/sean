@@ -1,0 +1,214 @@
+registry_name: rules
+schema_version: "1.0.0"
+projection_version: "1.0.0"
+owner: Repository Architecture
+authorities:
+  - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+  - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+rules:
+  - rule_id: VAL-CFG-001
+    title: Registry or registry-schema configuration is malformed.
+    classification: internal-configuration-diagnostic
+    layer: Registry configuration
+    severity: not-applicable
+    authority:
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 14. Registry Projection Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 33. Error Handling and Internal Failures, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Correct the governed projection or schema and rerun projection validation.
+    package_2a_treatment: projection-validation
+    release_status: released
+  - rule_id: VAL-COMPAT-001
+    title: Legacy core order is readable during current compatibility.
+    classification: artifact-validation-rule
+    layer: Core metadata
+    severity: WARNING
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 9. Compatibility Period, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Migrate the core fields to canonical order through a governed revision.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-COMPAT-002
+    title: Strict mode rejects a warning-only legacy form.
+    classification: artifact-validation-rule
+    layer: Compatibility
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 24. Backward Compatibility and Migration, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 6 — Compatibility Configuration, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Migrate the legacy form to its canonical contract before strict validation.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-CTX-003
+    title: Canonical authority version drift is detected.
+    classification: projection-context-diagnostic
+    layer: Registry/projection context
+    severity: BLOCKING
+    authority: [{governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}]
+    remediation: Align the projection with the exact approved authority version through governed review.
+    package_2a_treatment: projection-validation
+    release_status: released
+  - rule_id: VAL-CTX-004
+    title: A registry's cited canonical authority is unavailable.
+    classification: projection-context-diagnostic
+    layer: Registry/projection context
+    severity: BLOCKING
+    authority:
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 14. Registry Projection Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Restore the exact cited authority or change the projection through separately approved governance.
+    package_2a_treatment: projection-validation
+    release_status: released
+  - rule_id: VAL-MD-001
+    title: Markdown fence is unbalanced.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority: [{governing_id: ARC-REP-001, path: docs/architecture/05-repository-standards.md, section: Code and Command Formatting, expected_version: "1.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Close the unmatched Markdown code fence.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-META-001
+    title: Universal core order is invalid.
+    classification: artifact-validation-rule
+    layer: Core metadata
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 8. Canonical Core Field Order, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Place title, id, object_type, and status first in canonical order.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-META-002
+    title: Required core field is missing.
+    classification: artifact-validation-rule
+    layer: Core metadata
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7. Universal Core Metadata, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Add the missing universal core field.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-META-003
+    title: Required field is blank without an approved draft exception.
+    classification: artifact-validation-rule
+    layer: Core metadata
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 19.1 Required Fields, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Supply the required value or use only an explicitly approved draft exception.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-META-005
+    title: A universal core field has an invalid YAML type.
+    classification: artifact-validation-rule
+    layer: Structural/core metadata
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 6. YAML Front Matter, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7. Universal Core Metadata, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7.1 `title`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7.2 `id`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7.3 `object_type`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7.4 `status`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Represent the affected universal core field as a scalar string conforming to its canonical field contract.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-REG-001
+    title: Object type is unsupported.
+    classification: artifact-validation-rule
+    layer: Registry
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 13. Canonical Object-Type Registry, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Use an approved canonical object type.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-REG-002
+    title: Legacy object type is accepted through compatibility.
+    classification: artifact-validation-rule
+    layer: Registry
+    severity: WARNING
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 14. Object-Type Migration, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Migrate the legacy object type to its canonical replacement.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-REG-003
+    title: Lifecycle value is unsupported.
+    classification: artifact-validation-rule
+    layer: Registry
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 15. Universal Lifecycle, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Use an approved universal lifecycle value.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-REG-004
+    title: Legacy lifecycle requires migration.
+    classification: artifact-validation-rule
+    layer: Registry
+    severity: WARNING
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 16. Domain Status Migration, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Determine actual governance state and migrate through separately approved family policy.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-VER-001
+    title: Semantic version is invalid.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 17. Semantic Versioning, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Use a quoted three-part semantic version.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-VER-002
+    title: Legacy two-part version is accepted through compatibility.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: WARNING
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 17. Semantic Versioning, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Migrate through a governed revision to quoted three-part SemVer without inventing a replacement version.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-YAML-001
+    title: YAML opening delimiter is not line 1.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 6. YAML Front Matter, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Place the opening YAML delimiter on the first line.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-YAML-002
+    title: YAML closing delimiter is missing.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 6. YAML Front Matter, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Add the required closing YAML delimiter.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-YAML-003
+    title: YAML is malformed.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 6. YAML Front Matter, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Correct the YAML syntax.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-YAML-004
+    title: YAML key is duplicated.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority: [{governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 6. YAML Front Matter, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}]
+    remediation: Keep exactly one occurrence of each YAML key.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-YAML-005
+    title: YAML front matter root is not a mapping.
+    classification: artifact-validation-rule
+    layer: Structural
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 6. YAML Front Matter, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7. Universal Core Metadata, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Replace the non-mapping root with a YAML mapping of named metadata fields conforming to the canonical metadata contract.
+    package_2a_treatment: catalog-only
+    release_status: released

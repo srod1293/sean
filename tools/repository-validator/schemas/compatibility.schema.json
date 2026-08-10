@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://example.invalid/repository-validator/compatibility-1.0.0.schema.json", "title": "Compatibility Projection",
+  "type": "object", "additionalProperties": false,
+  "required": ["registry_name", "schema_version", "projection_version", "owner", "authorities", "compatibility_entries"],
+  "properties": {
+    "registry_name": {"type": "string", "const": "compatibility"}, "schema_version": {"type": "string", "const": "1.0.0"}, "projection_version": {"type": "string", "const": "1.0.0"}, "owner": {"type": "string", "const": "Repository Architecture"},
+    "authorities": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["path", "reference_type"], "properties": {"governing_id": {"type": ["string", "null"]}, "path": {"type": "string", "minLength": 1}, "section": {"type": ["string", "null"]}, "expected_version": {"type": ["string", "null"]}, "owner": {"type": ["string", "null"]}, "reference_type": {"type": "string", "enum": ["policy-authority", "implementation-governance", "scope-evidence", "compatibility-evidence"]}}}},
+    "compatibility_entries": {"type": "array", "minItems": 3, "items": {"type": "object", "additionalProperties": false, "required": ["entry_id", "kind", "evidence_path", "scope_paths", "legacy_form", "canonical_treatment", "policy_authority", "rule_id", "severity", "repository-compatible", "repository-validated", "owner", "removal_authority", "exit_criteria_section"], "properties": {
+      "entry_id": {"type": "string", "minLength": 1}, "kind": {"type": "string", "enum": ["core-field-order", "object-type", "version"]},
+      "evidence_path": {"type": "string", "const": "docs/architecture/09-readme-navigation-standard.md"},
+      "scope_paths": {"type": "array", "minItems": 1, "items": {"type": "string", "const": "docs/architecture/09-readme-navigation-standard.md"}},
+      "legacy_form": {"type": ["string", "array"]}, "canonical_treatment": {"type": ["string", "array"]},
+      "policy_authority": {"type": "object", "additionalProperties": false, "required": ["governing_id", "path", "section", "expected_version", "owner", "reference_type"], "properties": {"governing_id": {"type": "string", "const": "ARC-MET-001"}, "path": {"type": "string", "const": "docs/architecture/03-metadata-standard.md"}, "section": {"type": "string", "minLength": 1}, "expected_version": {"type": "string", "const": "2.1.0"}, "owner": {"type": "string", "const": "Repository Architecture"}, "reference_type": {"type": "string", "const": "policy-authority"}}},
+      "rule_id": {"type": "string", "enum": ["VAL-COMPAT-001", "VAL-REG-002", "VAL-VER-002"]}, "severity": {"type": "string", "const": "WARNING"}, "repository-compatible": {"type": "string", "const": "permitted"}, "repository-validated": {"type": "string", "const": "not permitted"}, "owner": {"type": "string", "const": "Repository Architecture"}, "removal_authority": {"type": "string", "const": "Repository Owner"}, "exit_criteria_section": {"type": "string", "const": "9. Compatibility Period"}
+    }} }
+  }
+}
