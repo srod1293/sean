@@ -13,7 +13,7 @@ def test_cli_validates_one_file_json(capsys: pytest.CaptureFixture[str]) -> None
     assert main(["validate", str(FIXTURES / "valid-canonical.md"), "--format", "json"]) == 0
     payload = json.loads(capsys.readouterr().out)
     assert payload["schema_version"] == "0.2.0"
-    assert payload["validator_version"] == "0.3.0"
+    assert payload["validator_version"] == "0.4.0"
     assert payload["aggregate_state"] == "valid"
     assert payload["readiness"]["repository_validated_status"] == "not-evaluated"
 

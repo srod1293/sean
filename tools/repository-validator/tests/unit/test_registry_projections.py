@@ -74,14 +74,20 @@ def test_valid_complete_projection_set() -> None:
 def test_exact_released_catalog_and_clarified_contracts() -> None:
     projection = load_projection_set(REPO_ROOT).rules
     rules = {rule.rule_id: rule for rule in projection.rules}
-    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 24
+    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 25
+    assert rules["VAL-CTX-001"].title == "Repository context is unavailable."
+    assert rules["VAL-CTX-001"].severity == "BLOCKING"
+    assert rules["VAL-CTX-001"].classification == "repository-context diagnostic"
+    assert rules["VAL-CTX-001"].layer == "Repository/context"
+    assert rules["VAL-CTX-001"].package_2a_treatment == "catalog-only"
+    assert rules["VAL-CTX-001"].release_status == "released"
     assert rules["VAL-FAM-001"].title == "Artifact family cannot be resolved."
     assert rules["VAL-FAM-001"].severity == "BLOCKING"
     assert rules["VAL-FAM-002"].title == "Artifact matches multiple families."
     assert rules["VAL-FAM-002"].severity == "ERROR"
     assert rules["VAL-FAM-101"].title == "Architecture-family field is missing."
     assert rules["VAL-FAM-101"].severity == "ERROR"
-    assert all(rule_id not in rules for rule_id in ("VAL-FAM-201", "VAL-FAM-202", "VAL-FAM-203", "VAL-FAM-204"))
+    assert all(rule_id not in rules for rule_id in ("VAL-CTX-002", "VAL-FAM-201", "VAL-FAM-202", "VAL-FAM-203", "VAL-FAM-204"))
     assert rules["VAL-YAML-005"].title == "YAML front matter root is not a mapping."
     assert rules["VAL-YAML-005"].severity == "ERROR"
     assert tuple(ref.section for ref in rules["VAL-YAML-005"].authority) == (
@@ -421,6 +427,7 @@ def test_no_deferred_registry_or_later_scope_module_exists() -> None:
     package = PROJECT_ROOT / "src" / "repository_validator"
     for relative in (
         "compatibility.py",
+        "repository.py",
         "rules/__init__.py",
         "rules/family.py",
         "rules/structural.py",
@@ -428,7 +435,6 @@ def test_no_deferred_registry_or_later_scope_module_exists() -> None:
     ):
         assert (package / relative).exists()
     for relative in (
-        "repository.py",
         "publication.py",
         "families",
         "rules/core.py",

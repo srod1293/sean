@@ -1,9 +1,10 @@
 # Repository Validator
 
-Version 0.3.0 contains the Phase 4 Workstream 3 Package 2B validator plus
-Architecture Family Adapter 4A. It validates one explicitly requested artifact
-against the governed projection set, using the released structural, universal
-core metadata, controlled-value, semantic-version, scoped compatibility, and
+Version 0.4.0 contains the Phase 4 Workstream 3 Package 2B validator,
+Architecture Family Adapter 4A, and Phase 5A repository-context discovery
+foundation. It validates one explicitly requested artifact against the governed
+projection set, using the released structural, universal core metadata,
+controlled-value, semantic-version, scoped compatibility, and
 Architecture-family required-field rules.
 
 Python is the sole executable rule-engine authority. The PowerShell script at
@@ -47,7 +48,7 @@ Run tests with:
     $env:PYTHONDONTWRITEBYTECODE = '1'
     & "$validatorVenv\Scripts\python.exe" -m pytest -p no:cacheprovider tools/repository-validator/tests
 
-## Package 2B and Architecture 4A guarantees and limitations
+## Package 2B, Architecture 4A, and Phase 5A guarantees and limitations
 
 - Output goes to stdout by default; no report file is written.
 - Validation performs no network access and no implicit Git operation.
@@ -56,10 +57,14 @@ Run tests with:
   Architecture artifacts.
 - Architecture Family Adapter 4A validates `owner`, `version`, and
   `canonical_path` for allowlisted Architecture family members.
+- Phase 5A repository-context discovery is internal foundation behavior only.
+- Phase 5A consumes exact registered paths from `artifact-families.yaml` and
+  does not infer managed status from front matter, directory, or extension.
+- Phase 5A does not expose public repository-wide validation.
 - Current compatibility mode is the default; strict mode rejects approved
   warning-only legacy forms with `VAL-COMPAT-002`.
 - `repository-compatible` is evaluated only within completed Package 2B layers.
 - `repository-validated` is not evaluated.
 - `publication_eligibility` remains `null`.
-- AIS, repository, identity, relationship, link, path, ledger, publication,
+- AIS, identity, relationship, link, path, ledger, publication,
   migration, template, and CI behavior remain deferred.

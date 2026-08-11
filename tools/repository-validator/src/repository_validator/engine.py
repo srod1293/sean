@@ -40,6 +40,7 @@ VALIDATOR_CAPABILITIES = (
     "package-2b-registry-rules",
     "package-2b-compatibility-modes",
     "architecture-family-adapter-4a",
+    "repository-context-discovery-foundation-5a",
 )
 
 
@@ -51,6 +52,7 @@ def capabilities() -> dict[str, object]:
         "capabilities": list(VALIDATOR_CAPABILITIES),
         "limitations": [
             "Architecture Family Adapter 4A validates one explicitly requested file only.",
+            "Phase 5A provides internal explicit-root managed discovery only.",
             "Repository-validated readiness and publication eligibility are not evaluated.",
         ],
     }

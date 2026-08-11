@@ -330,6 +330,33 @@ class ProjectionLoadResult:
 
 
 @dataclass(frozen=True, slots=True)
+class RepositoryContext:
+    root: Path
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "root", self.root.resolve())
+
+
+@dataclass(frozen=True, slots=True)
+class ManagedArtifactReference:
+    path: str
+    family_id: str
+    classification: str
+    exists: bool
+
+
+@dataclass(frozen=True, slots=True)
+class RepositoryDiscoveryResult:
+    context: RepositoryContext | None
+    managed_artifacts: tuple[ManagedArtifactReference, ...] = ()
+    findings: tuple[Finding, ...] = ()
+
+    @property
+    def valid(self) -> bool:
+        return self.context is not None and not self.findings
+
+
+@dataclass(frozen=True, slots=True)
 class SourceLocation:
     line: int
     column: int = 1

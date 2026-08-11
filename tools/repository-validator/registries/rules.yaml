@@ -40,6 +40,24 @@ rules:
     remediation: Migrate the legacy form to its canonical contract before strict validation.
     package_2a_treatment: catalog-only
     release_status: released
+  - rule_id: VAL-CTX-001
+    title: Repository context is unavailable.
+    classification: repository-context diagnostic
+    layer: Repository/context
+    severity: BLOCKING
+    authority:
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 4 — Managed-Family Discovery", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 7 — Warnings and Repository-Validated Readiness", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 8 — Report-Output Policy", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "13. Rule Identifier Contract", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "16. Artifact-Family Registry", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "21. Readiness Claims", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "26. Repository Context Contract", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "34. Implementation Phases", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Supply an existing explicit repository root satisfying the governed repository-context contract and rerun repository-context discovery.
+    package_2a_treatment: catalog-only
+    release_status: released
   - rule_id: VAL-CTX-003
     title: Canonical authority version drift is detected.
     classification: projection-context-diagnostic

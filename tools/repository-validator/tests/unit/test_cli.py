@@ -16,7 +16,7 @@ def test_version_exits_zero(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as exc:
         main(["--version"])
     assert exc.value.code == 0
-    assert capsys.readouterr().out.strip() == "0.3.0"
+    assert capsys.readouterr().out.strip() == "0.4.0"
 
 
 def test_capabilities_identifies_architecture_4a(
@@ -25,11 +25,13 @@ def test_capabilities_identifies_architecture_4a(
     assert main(["capabilities"]) == 0
     output = capsys.readouterr().out
     assert "architecture-family-adapter-4a" in output
+    assert "repository-context-discovery-foundation-5a" in output
     assert "substantive-rules-installed: true" in output
     assert "repository-wide" not in output
     assert "AIS" not in output
     assert "ledger" not in output
     assert "publication-eligibility validation" not in output
+    assert "--scan" not in output
 
 
 def test_capabilities_json(capsys: pytest.CaptureFixture[str]) -> None:
@@ -68,6 +70,15 @@ def test_cli_misuse_exits_64(capsys: pytest.CaptureFixture[str]) -> None:
         main(["validate"])
     assert exc.value.code == 64
     assert "error:" in capsys.readouterr().err
+
+
+def test_public_repository_validation_command_is_not_exposed(
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    with pytest.raises(SystemExit) as exc:
+        main(["repository"])
+    assert exc.value.code == 64
+    assert "invalid choice" in capsys.readouterr().err
 
 
 def test_unexpected_internal_failure_is_safe(
