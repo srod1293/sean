@@ -408,9 +408,26 @@ def test_validation_does_not_mutate_repository_inputs() -> None:
     assert before == after
 
 
-def test_no_deferred_registry_or_package_2b_module_exists() -> None:
+def test_no_deferred_registry_or_later_scope_module_exists() -> None:
     for name in ("namespaces.yaml", "domain-tokens.yaml", "relationships.yaml", "id-allocations.yaml"):
         assert not (PROJECT_ROOT / "registries" / name).exists()
     package = PROJECT_ROOT / "src" / "repository_validator"
-    assert not (package / "compatibility.py").exists()
-    assert not (package / "rules").exists()
+    for relative in (
+        "compatibility.py",
+        "rules/__init__.py",
+        "rules/structural.py",
+        "rules/registry.py",
+    ):
+        assert (package / relative).exists()
+    for relative in (
+        "repository.py",
+        "publication.py",
+        "families",
+        "rules/core.py",
+        "rules/identity.py",
+        "rules/paths.py",
+        "rules/relationships.py",
+        "rules/links.py",
+        "rules/publication.py",
+    ):
+        assert not (package / relative).exists()

@@ -8,7 +8,7 @@ from repository_validator import (
 
 
 def test_package_imports_and_version() -> None:
-    assert repository_validator.__version__ == "0.1.0"
+    assert repository_validator.__version__ == "0.2.0"
     assert all((cli, engine, models, parsing, registries, reporting, schema_validation))
 
 

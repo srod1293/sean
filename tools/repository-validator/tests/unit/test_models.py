@@ -136,8 +136,8 @@ def test_result_serialization_and_finding_order() -> None:
         ),
     )
     result = ValidationResult(
-        schema_version="0.1.0",
-        validator_version="0.1.0",
+        schema_version="0.2.0",
+        validator_version="0.2.0",
         request=request,
         aggregate_state=AggregateState.INVALID,
         exit_code=1,
@@ -149,12 +149,13 @@ def test_result_serialization_and_finding_order() -> None:
     assert "runtime_metadata" not in payload["context"]
     assert payload["counts"]["ERROR"] == 1
     assert payload["counts"]["WARNING"] == 1
+    assert payload["readiness"]["repository_validated_status"] == "not-evaluated"
     _assert_validation_result_contract(payload)
 
 
 def test_complete_result_schema_contract_rejects_structural_errors() -> None:
     payload = ValidationResult(
-        "0.1.0", "0.1.0", ValidationRequest(("a.md",)), AggregateState.VALID, 0,
+        "0.2.0", "0.2.0", ValidationRequest(("a.md",)), AggregateState.VALID, 0,
         ValidationContext(),
     ).to_dict()
     _assert_validation_result_contract(payload)
@@ -183,7 +184,7 @@ def _result_with_finding() -> dict[str, object]:
         remediation="fix it",
     )
     return ValidationResult(
-        "0.1.0", "0.1.0", ValidationRequest(("a.md",)), AggregateState.INVALID, 1,
+        "0.2.0", "0.2.0", ValidationRequest(("a.md",)), AggregateState.INVALID, 1,
         ValidationContext(), findings=(finding,),
     ).to_dict()
 
@@ -196,6 +197,7 @@ def _result_with_finding() -> dict[str, object]:
         ("unexpected top-level", lambda p: p.__setitem__("extra", True), "unexpected fields"),
         ("aggregate enum", lambda p: p.__setitem__("aggregate_state", "unknown"), "aggregate_state"),
         ("readiness array", lambda p: p.__setitem__("readiness_claims", "bad"), "readiness_claims"),
+        ("readiness object", lambda p: p.__setitem__("readiness", "bad"), "readiness"),
         ("findings array", lambda p: p.__setitem__("findings", {}), "findings"),
         ("line string", lambda p: p["findings"][0].__setitem__("line", "1"), "line"),
         ("line boolean", lambda p: p["findings"][0].__setitem__("line", True), "line"),
@@ -239,6 +241,8 @@ def test_request_output_format_contract() -> None:
     assert ValidationRequest(("a.md",), output_format="json").output_format == "json"
     with pytest.raises(ValueError, match="output_format"):
         ValidationRequest(("a.md",), output_format="yaml")
+    with pytest.raises(ValueError, match="exactly one target"):
+        ValidationRequest(("a.md", "b.md"))
 
 
 @pytest.mark.parametrize(
@@ -252,7 +256,7 @@ def test_request_output_format_contract() -> None:
 )
 def test_result_state_exit_contract(state: AggregateState, exit_code: int) -> None:
     result = ValidationResult(
-        "0.1.0", "0.1.0", ValidationRequest(("a.md",)), state, exit_code,
+        "0.2.0", "0.2.0", ValidationRequest(("a.md",)), state, exit_code,
         ValidationContext(),
     )
     assert result.exit_code == exit_code
@@ -274,6 +278,6 @@ def test_result_rejects_incoherent_or_execution_exit_codes(
 ) -> None:
     with pytest.raises(ValueError, match="exit_code|execution-level|requires"):
         ValidationResult(
-            "0.1.0", "0.1.0", ValidationRequest(("a.md",)), state, exit_code,
+            "0.2.0", "0.2.0", ValidationRequest(("a.md",)), state, exit_code,
             ValidationContext(),
         )

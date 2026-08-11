@@ -1,4 +1,4 @@
-"""Command-line foundation for the repository validator."""
+"""Command-line interface for the repository validator."""
 
 from __future__ import annotations
 
@@ -31,25 +31,31 @@ def _add_format_option(parser: argparse.ArgumentParser) -> None:
 def build_parser() -> ValidatorArgumentParser:
     parser = ValidatorArgumentParser(
         prog="repository-validator",
-        description="Foundation-only governed repository validator.",
+        description="Governed repository validator.",
     )
     parser.add_argument("--version", action="version", version=__version__)
     subparsers = parser.add_subparsers(dest="command")
 
     capability_parser = subparsers.add_parser(
-        "capabilities", help="show installed foundation capabilities"
+        "capabilities", help="show installed validator capabilities"
     )
     _add_format_option(capability_parser)
 
     validate_parser = subparsers.add_parser(
-        "validate", help="return a blocked foundation validation result"
+        "validate", help="validate one explicitly requested artifact"
     )
-    validate_parser.add_argument("path", help="target label; contents are not read")
+    validate_parser.add_argument("path", help="target artifact path")
+    validate_parser.add_argument(
+        "--compatibility",
+        choices=("current", "strict"),
+        default="current",
+        help="compatibility mode (default: current)",
+    )
     validate_parser.add_argument(
         "--deterministic",
         action="store_true",
         default=True,
-        help="emit deterministic output (always enabled in Package 1)",
+        help="emit deterministic output (always enabled)",
     )
     _add_format_option(validate_parser)
     return parser
@@ -61,8 +67,8 @@ def _render_capabilities(output_format: str) -> str:
         return json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True)
     lines = [
         f"repository-validator {data['validator_version']}",
-        "status: foundation-only",
-        "substantive-rules-installed: false",
+        "status: package-2b",
+        f"substantive-rules-installed: {str(data['substantive_rules_installed']).lower()}",
         "capabilities:",
     ]
     lines.extend(f"- {item}" for item in data["capabilities"])
@@ -86,6 +92,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 targets=(args.path,),
                 output_format=args.format,
                 deterministic=args.deterministic,
+                compatibility_mode=args.compatibility,
             )
             result = validate(request)
             print(render_json(result) if args.format == "json" else render_console(result))

@@ -144,8 +144,8 @@ def test_source_has_no_network_or_git_process_calls() -> None:
 
     package_root = Path(__file__).resolve().parents[2] / "src" / "repository_validator"
     violations = {
-        path.name: _prohibited_behaviors(path.read_text(encoding="utf-8"))
-        for path in sorted(package_root.glob("*.py"))
+        str(path.relative_to(package_root)): _prohibited_behaviors(path.read_text(encoding="utf-8"))
+        for path in sorted(package_root.rglob("*.py"))
     }
     assert all(not file_violations for file_violations in violations.values()), violations
 

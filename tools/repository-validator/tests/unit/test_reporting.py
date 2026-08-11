@@ -8,7 +8,8 @@ from repository_validator.reporting import normalize_display_path, render_consol
 def test_console_reporting_is_deterministic() -> None:
     result = validate(ValidationRequest(targets=("README.md",)))
     assert render_console(result) == render_console(result)
-    assert "state: blocked" in render_console(result)
+    assert "state: invalid" in render_console(result)
+    assert "repository-validated: not-evaluated" in render_console(result)
 
 
 def test_json_reporting_is_deterministic_and_redacts_absolute_path() -> None:

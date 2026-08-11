@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/repository-validator/validation-result-0.1.0.schema.json",
-  "title": "Repository Validator Foundation Result",
+  "$id": "https://example.invalid/repository-validator/validation-result-0.2.0.schema.json",
+  "title": "Repository Validator Package 2B Result",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -10,42 +10,58 @@
     "request",
     "aggregate_state",
     "exit_code",
+    "process_success",
     "layers_requested",
     "layers_completed",
     "context",
     "findings",
     "counts",
     "readiness_claims",
+    "readiness",
     "publication_eligibility"
   ],
   "properties": {
-    "schema_version": {"const": "0.1.0"},
+    "schema_version": {"const": "0.2.0"},
     "validator_version": {"type": "string"},
     "request": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["targets", "layers", "output_format", "deterministic"],
+      "required": [
+        "targets",
+        "layers",
+        "output_format",
+        "deterministic",
+        "compatibility_mode",
+        "repository_root"
+      ],
       "properties": {
-        "targets": {"type": "array", "items": {"type": "string"}},
+        "targets": {"type": "array", "items": {"type": "string"}, "minItems": 1},
         "layers": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
         "output_format": {"enum": ["console", "json"]},
-        "deterministic": {"type": "boolean"}
+        "deterministic": {"type": "boolean"},
+        "compatibility_mode": {"enum": ["current", "strict"]},
+        "repository_root": {"type": ["string", "null"]}
       }
     },
-    "aggregate_state": {
-      "enum": ["valid", "valid-with-warnings", "invalid", "blocked"]
-    },
-    "exit_code": {"enum": [0, 1, 2, 3, 64]},
+    "aggregate_state": {"enum": ["valid", "valid-with-warnings", "invalid", "blocked"]},
+    "exit_code": {"enum": [0, 1, 2]},
+    "process_success": {"type": "boolean"},
     "layers_requested": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
     "layers_completed": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
     "context": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["foundation_only", "substantive_rules_installed", "capabilities"],
+      "required": [
+        "foundation_only",
+        "substantive_rules_installed",
+        "capabilities",
+        "compatibility_mode"
+      ],
       "properties": {
-        "foundation_only": {"const": true},
-        "substantive_rules_installed": {"const": false},
+        "foundation_only": {"const": false},
+        "substantive_rules_installed": {"const": true},
         "capabilities": {"type": "array", "items": {"type": "string"}},
+        "compatibility_mode": {"enum": ["current", "strict"]},
         "runtime_metadata": {"type": "object"}
       }
     },
@@ -62,12 +78,24 @@
       }
     },
     "readiness_claims": {"type": "array", "items": {"type": "string"}},
+    "readiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository_compatible",
+        "repository_validated",
+        "repository_validated_status"
+      ],
+      "properties": {
+        "repository_compatible": {"type": ["boolean", "null"]},
+        "repository_validated": {"type": "null"},
+        "repository_validated_status": {"const": "not-evaluated"}
+      }
+    },
     "publication_eligibility": {"type": "null"}
   },
   "$defs": {
-    "layer": {
-      "enum": ["structural", "registry", "repository", "family", "publication"]
-    },
+    "layer": {"enum": ["structural", "registry", "repository", "family", "publication"]},
     "authority_reference": {
       "type": "object",
       "additionalProperties": false,
@@ -83,7 +111,20 @@
     "finding": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["code", "severity", "layer", "path", "line", "column", "field", "message", "authority", "remediation"],
+      "required": [
+        "code",
+        "severity",
+        "layer",
+        "path",
+        "line",
+        "column",
+        "field",
+        "message",
+        "authority",
+        "remediation",
+        "compatibility_entry_id",
+        "canonical_treatment"
+      ],
       "properties": {
         "code": {"type": "string"},
         "severity": {"enum": ["INFO", "WARNING", "ERROR", "BLOCKING"]},
@@ -94,7 +135,9 @@
         "field": {"type": ["string", "null"]},
         "message": {"type": "string"},
         "authority": {"oneOf": [{"$ref": "#/$defs/authority_reference"}, {"type": "null"}]},
-        "remediation": {"type": ["string", "null"]}
+        "remediation": {"type": ["string", "null"]},
+        "compatibility_entry_id": {"type": ["string", "null"]},
+        "canonical_treatment": {}
       }
     }
   }

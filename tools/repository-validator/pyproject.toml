@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "repository-validator"
-version = "0.1.0"
-description = "Foundation for the governed, non-mutating repository validator"
+version = "0.2.0"
+description = "Governed, non-mutating repository artifact validator"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["PyYAML>=6.0.1,<7"]

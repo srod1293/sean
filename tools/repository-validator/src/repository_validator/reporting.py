@@ -7,7 +7,7 @@ import re
 from pathlib import PurePosixPath, PureWindowsPath
 from typing import Any
 
-from .models import ValidationResult
+from .models import ExecutionFailure, ValidationResult
 
 
 def normalize_display_path(value: str | None) -> str | None:
@@ -33,7 +33,9 @@ def _redacted_result_dict(result: ValidationResult) -> dict[str, Any]:
     return payload
 
 
-def render_json(result: ValidationResult) -> str:
+def render_json(result: ValidationResult | ExecutionFailure) -> str:
+    if isinstance(result, ExecutionFailure):
+        return json.dumps(result.to_dict(), ensure_ascii=False, indent=2, sort_keys=True)
     return json.dumps(
         _redacted_result_dict(result),
         ensure_ascii=False,
@@ -42,13 +44,25 @@ def render_json(result: ValidationResult) -> str:
     )
 
 
-def render_console(result: ValidationResult) -> str:
+def render_console(result: ValidationResult | ExecutionFailure) -> str:
+    if isinstance(result, ExecutionFailure):
+        return (
+            "repository-validator execution failure\n"
+            f"exit-code: {result.exit_code}\n"
+            f"{result.code}: {result.message}"
+        )
     payload = _redacted_result_dict(result)
     lines = [
         f"repository-validator {payload['validator_version']}",
         f"state: {payload['aggregate_state']}",
         f"exit-code: {payload['exit_code']}",
+        f"compatibility: {payload['request']['compatibility_mode']}",
         "foundation-only: " + str(payload["context"]["foundation_only"]).lower(),
+        "repository-compatible: "
+        + str(payload["readiness"]["repository_compatible"]).lower(),
+        "repository-validated: "
+        + str(payload["readiness"]["repository_validated_status"]),
+        "publication-eligibility: null",
     ]
     for finding in payload["findings"]:
         location = finding["path"] or "<validator>"

@@ -1,55 +1,252 @@
-"""Foundation engine that cannot produce a false validation success."""
+"""Package 2B single-file validation engine."""
 
 from __future__ import annotations
 
+from pathlib import Path
+from typing import Iterable
+
 from . import __version__
+from .compatibility import (
+    compatibility_findings,
+    compatibility_suppressed_fields,
+    has_legacy_core_order,
+)
 from .models import (
     AggregateState,
+    CompatibilityMode,
+    ExecutionFailure,
     Finding,
+    Readiness,
     Severity,
     ValidationContext,
+    ValidationLayer,
     ValidationRequest,
     ValidationResult,
 )
+from .parsing import DuplicateKeyError, ParsingError, parse_artifact
+from .registries import validate_projection_set
+from .rules.registry import core_metadata_findings, finding_from_rule, registry_findings
+from .rules.structural import front_matter_findings, markdown_fence_findings
 
-FOUNDATION_CAPABILITIES = (
+PACKAGE_2B_CAPABILITIES = (
     "typed-foundation-models",
     "deterministic-console-reporting",
     "deterministic-json-reporting",
     "safe-parser-interfaces",
     "registry-projection-interfaces",
+    "single-file-artifact-validation",
+    "package-2b-structural-rules",
+    "package-2b-registry-rules",
+    "package-2b-compatibility-modes",
 )
 
 
 def capabilities() -> dict[str, object]:
     return {
         "validator_version": __version__,
-        "foundation_only": True,
-        "substantive_rules_installed": False,
-        "capabilities": list(FOUNDATION_CAPABILITIES),
+        "foundation_only": False,
+        "substantive_rules_installed": True,
+        "capabilities": list(PACKAGE_2B_CAPABILITIES),
         "limitations": [
-            "Validation requests are blocked until later controlled packages install rules.",
-            "No repository readiness or publication eligibility claim is available.",
+            "Package 2B validates one explicitly requested file only.",
+            "Repository-validated readiness and publication eligibility are not evaluated.",
         ],
     }
 
 
-def validate(request: ValidationRequest) -> ValidationResult:
-    """Return a deterministic blocked result without reading request targets."""
+def validate(request: ValidationRequest) -> ValidationResult | ExecutionFailure:
+    root = Path(request.repository_root or Path.cwd()).resolve()
+    projection_result = validate_projection_set(root)
+    if not projection_result.valid:
+        diagnostics = projection_result.diagnostics
+        if any(diagnostic.code == "VAL-CFG-001" for diagnostic in diagnostics):
+            return ExecutionFailure(
+                3,
+                "VAL-CFG-001",
+                "Registry or registry-schema configuration is malformed.",
+            )
+        findings = tuple(_context_finding(diagnostic) for diagnostic in diagnostics)
+        return _result(
+            request,
+            AggregateState.BLOCKED,
+            2,
+            findings,
+            layers_completed=(),
+        )
+    assert projection_result.projection_set is not None
+    projections = projection_result.projection_set
+    target_label = request.targets[0]
+    target = _resolve_target(root, target_label)
+    if target is None or not target.is_file():
+        finding = finding_from_rule(
+            projections,
+            "VAL-CTX-004",
+            path=target_label,
+            line=None,
+            column=None,
+            message="Requested artifact is unavailable.",
+        )
+        return _result(request, AggregateState.BLOCKED, 2, (finding,), layers_completed=())
+    relative = target.relative_to(root).as_posix()
+    try:
+        source = target.read_bytes()
+    except OSError:
+        finding = finding_from_rule(
+            projections,
+            "VAL-CTX-004",
+            path=relative,
+            message="Requested artifact is unreadable.",
+        )
+        return _result(request, AggregateState.BLOCKED, 2, (finding,), layers_completed=())
 
-    finding = Finding(
-        code="FOUNDATION-RULES-UNAVAILABLE",
-        severity=Severity.BLOCKING,
-        layer=None,
-        message="Substantive validation rules are unavailable in Package 1.",
-        remediation="Complete and approve a later controlled implementation package.",
+    findings: list[Finding] = []
+    parsed = None
+    decoded_text = ""
+    try:
+        parsed = parse_artifact(relative, target, source)
+        decoded_text = parsed.text
+        structural = front_matter_findings(path=relative, text=parsed.text, projections=projections)
+        findings.extend(structural)
+    except DuplicateKeyError as exc:
+        decoded_text = source.decode("utf-8", errors="replace").lstrip("\ufeff")
+        findings.extend(
+            front_matter_findings(
+                path=relative,
+                text=decoded_text,
+                projections=projections,
+                duplicate_location=(exc.line, exc.column),
+            )
+        )
+    except ParsingError as exc:
+        try:
+            decoded_text = source.decode("utf-8")
+        except UnicodeDecodeError:
+            decoded_text = ""
+        if decoded_text:
+            root_error = "Expected a YAML mapping" in str(exc)
+            findings.extend(
+                front_matter_findings(
+                    path=relative,
+                    text=decoded_text,
+                    projections=projections,
+                    parse_error=None if root_error else exc,
+                    root_error=root_error,
+                )
+            )
+        else:
+            findings.append(
+                finding_from_rule(
+                    projections,
+                    "VAL-YAML-003",
+                    path=relative,
+                    line=1,
+                    column=1,
+                    message="Source is not valid UTF-8.",
+                )
+            )
+    if decoded_text:
+        findings.extend(markdown_fence_findings(relative, decoded_text, projections))
+    if parsed is not None and not any(f.code.startswith("VAL-YAML-") for f in findings):
+        compatibility = compatibility_findings(parsed, projections, request.compatibility_mode)
+        findings.extend(compatibility)
+        suppress_order = has_legacy_core_order(parsed, projections)
+        findings.extend(
+            core_metadata_findings(
+                parsed,
+                projections,
+                suppressed_order=suppress_order,
+            )
+        )
+        findings.extend(
+            registry_findings(
+                parsed,
+                projections,
+                suppressed_fields=compatibility_suppressed_fields(parsed, projections),
+            )
+        )
+    aggregate, exit_code = _aggregate(findings)
+    completed = (ValidationLayer.STRUCTURAL,)
+    if parsed is not None and not any(f.code.startswith("VAL-YAML-") for f in findings):
+        completed = (ValidationLayer.STRUCTURAL, ValidationLayer.REGISTRY)
+    return _result(request, aggregate, exit_code, tuple(findings), layers_completed=completed)
+
+
+def _resolve_target(root: Path, target_label: str) -> Path | None:
+    target = Path(target_label)
+    candidate = target if target.is_absolute() else root / target
+    try:
+        resolved = candidate.resolve()
+        resolved.relative_to(root)
+    except (OSError, ValueError):
+        return None
+    return resolved
+
+
+def _context_finding(diagnostic) -> Finding:
+    severity = Severity.BLOCKING
+    authority = None
+    if diagnostic.authority is not None:
+        from .models import AuthorityReference
+
+        authority = AuthorityReference(
+            path=diagnostic.authority.path,
+            section=diagnostic.authority.section,
+            governing_id=diagnostic.authority.governing_id,
+            expected_version=diagnostic.authority.expected_version,
+            owner=diagnostic.authority.owner,
+        )
+    return Finding(
+        code=diagnostic.code,
+        severity=severity,
+        layer=ValidationLayer.REGISTRY,
+        message=diagnostic.message,
+        path=diagnostic.projection_path,
+        authority=authority,
+        remediation=diagnostic.remediation,
     )
+
+
+def _aggregate(findings: Iterable[Finding]) -> tuple[AggregateState, int]:
+    values = tuple(findings)
+    if any(finding.severity is Severity.BLOCKING for finding in values):
+        return AggregateState.BLOCKED, 2
+    if any(finding.severity is Severity.ERROR for finding in values):
+        return AggregateState.INVALID, 1
+    if any(finding.severity is Severity.WARNING for finding in values):
+        return AggregateState.VALID_WITH_WARNINGS, 0
+    return AggregateState.VALID, 0
+
+
+def _readiness(findings: tuple[Finding, ...], exit_code: int) -> Readiness:
+    if exit_code != 0:
+        return Readiness(repository_compatible=False)
+    warnings = [finding for finding in findings if finding.severity is Severity.WARNING]
+    if not warnings:
+        return Readiness(repository_compatible=True)
+    permitted = all(finding.compatibility_entry_id for finding in warnings)
+    return Readiness(repository_compatible=permitted)
+
+
+def _result(
+    request: ValidationRequest,
+    aggregate: AggregateState,
+    exit_code: int,
+    findings: tuple[Finding, ...],
+    *,
+    layers_completed: tuple[ValidationLayer, ...],
+) -> ValidationResult:
     return ValidationResult(
-        schema_version="0.1.0",
+        schema_version="0.2.0",
         validator_version=__version__,
         request=request,
-        aggregate_state=AggregateState.BLOCKED,
-        exit_code=2,
-        context=ValidationContext(capabilities=FOUNDATION_CAPABILITIES),
-        findings=(finding,),
+        aggregate_state=aggregate,
+        exit_code=exit_code,
+        context=ValidationContext(
+            capabilities=PACKAGE_2B_CAPABILITIES,
+            compatibility_mode=request.compatibility_mode,
+        ),
+        findings=findings,
+        layers_completed=layers_completed,
+        readiness=_readiness(findings, exit_code),
+        publication_eligibility=None,
     )

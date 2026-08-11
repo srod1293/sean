@@ -9,33 +9,33 @@ from repository_validator.cli import main
 
 def test_help_exits_zero(capsys: pytest.CaptureFixture[str]) -> None:
     assert main([]) == 0
-    assert "foundation-only" in capsys.readouterr().out.lower()
+    assert "repository validator" in capsys.readouterr().out.lower()
 
 
 def test_version_exits_zero(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as exc:
         main(["--version"])
     assert exc.value.code == 0
-    assert capsys.readouterr().out.strip() == "0.1.0"
+    assert capsys.readouterr().out.strip() == "0.2.0"
 
 
-def test_capabilities_identifies_foundation_only(
+def test_capabilities_identifies_package_2b(
     capsys: pytest.CaptureFixture[str],
 ) -> None:
     assert main(["capabilities"]) == 0
     output = capsys.readouterr().out
-    assert "status: foundation-only" in output
-    assert "substantive-rules-installed: false" in output
+    assert "status: package-2b" in output
+    assert "substantive-rules-installed: true" in output
 
 
 def test_capabilities_json(capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["capabilities", "--format", "json"]) == 0
     payload = json.loads(capsys.readouterr().out)
-    assert payload["foundation_only"] is True
-    assert payload["substantive_rules_installed"] is False
+    assert payload["foundation_only"] is False
+    assert payload["substantive_rules_installed"] is True
 
 
-def test_validate_is_blocked_without_reading_target(
+def test_validate_blocks_missing_target(
     tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     target = tmp_path / "must-not-be-read.md"
@@ -43,17 +43,18 @@ def test_validate_is_blocked_without_reading_target(
     assert main(["validate", str(target)]) == 2
     output = capsys.readouterr().out.lower()
     assert "state: blocked" in output
-    assert "repository-compatible" not in output
-    assert "repository-validated" not in output
-    assert "publication-eligible" not in output
+    assert "repository-compatible: false" in output
+    assert "repository-validated: not-evaluated" in output
+    assert "publication-eligibility: null" in output
     assert not target.exists()
 
 
-def test_validate_json_is_blocked(capsys: pytest.CaptureFixture[str]) -> None:
-    assert main(["validate", "README.md", "--format", "json"]) == 2
+def test_validate_json_validates_real_file(capsys: pytest.CaptureFixture[str]) -> None:
+    fixture = Path(__file__).resolve().parents[1] / "fixtures" / "artifacts" / "package-2b" / "valid-canonical.md"
+    assert main(["validate", str(fixture), "--format", "json"]) == 0
     payload = json.loads(capsys.readouterr().out)
-    assert payload["aggregate_state"] == "blocked"
-    assert payload["exit_code"] == 2
+    assert payload["aggregate_state"] == "valid"
+    assert payload["exit_code"] == 0
     assert payload["readiness_claims"] == []
     assert payload["publication_eligibility"] is None
 
