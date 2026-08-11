@@ -16,16 +16,20 @@ def test_version_exits_zero(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as exc:
         main(["--version"])
     assert exc.value.code == 0
-    assert capsys.readouterr().out.strip() == "0.2.0"
+    assert capsys.readouterr().out.strip() == "0.3.0"
 
 
-def test_capabilities_identifies_package_2b(
+def test_capabilities_identifies_architecture_4a(
     capsys: pytest.CaptureFixture[str],
 ) -> None:
     assert main(["capabilities"]) == 0
     output = capsys.readouterr().out
-    assert "status: package-2b" in output
+    assert "architecture-family-adapter-4a" in output
     assert "substantive-rules-installed: true" in output
+    assert "repository-wide" not in output
+    assert "AIS" not in output
+    assert "ledger" not in output
+    assert "publication-eligibility validation" not in output
 
 
 def test_capabilities_json(capsys: pytest.CaptureFixture[str]) -> None:

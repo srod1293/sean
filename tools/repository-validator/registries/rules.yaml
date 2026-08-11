@@ -60,6 +60,39 @@ rules:
     remediation: Restore the exact cited authority or change the projection through separately approved governance.
     package_2a_treatment: projection-validation
     release_status: released
+  - rule_id: VAL-FAM-001
+    title: Artifact family cannot be resolved.
+    classification: artifact-validation-rule
+    layer: Family
+    severity: BLOCKING
+    authority:
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 4 — Managed-Family Discovery, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 16. Artifact-Family Registry, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Validate an explicitly registered managed-family artifact or update family projections through approved governance.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-FAM-002
+    title: Artifact matches multiple families.
+    classification: artifact-validation-rule
+    layer: Family
+    severity: ERROR
+    authority:
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 4 — Managed-Family Discovery, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 16. Artifact-Family Registry, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Correct overlapping governed family projections through approved governance.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-FAM-101
+    title: Architecture-family field is missing.
+    classification: artifact-validation-rule
+    layer: Family
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 10.1 Architecture-Family Requirements, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 11. Supplemental Metadata, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Add the missing Architecture-family field with governed meaning.
+    package_2a_treatment: catalog-only
+    release_status: released
   - rule_id: VAL-MD-001
     title: Markdown fence is unbalanced.
     classification: artifact-validation-rule

@@ -1,9 +1,10 @@
 # Repository Validator
 
-Version 0.2.0 contains the Phase 4 Workstream 3 Package 2B validator. It
-validates one explicitly requested artifact against the frozen Package 2A
-projection set, using the released structural, universal core metadata,
-controlled-value, semantic-version, and scoped compatibility rules.
+Version 0.3.0 contains the Phase 4 Workstream 3 Package 2B validator plus
+Architecture Family Adapter 4A. It validates one explicitly requested artifact
+against the governed projection set, using the released structural, universal
+core metadata, controlled-value, semantic-version, scoped compatibility, and
+Architecture-family required-field rules.
 
 Python is the sole executable rule-engine authority. The PowerShell script at
 `scripts/validate-repository.ps1` remains a pass-through launcher only.
@@ -46,15 +47,19 @@ Run tests with:
     $env:PYTHONDONTWRITEBYTECODE = '1'
     & "$validatorVenv\Scripts\python.exe" -m pytest -p no:cacheprovider tools/repository-validator/tests
 
-## Package 2B guarantees and limitations
+## Package 2B and Architecture 4A guarantees and limitations
 
 - Output goes to stdout by default; no report file is written.
 - Validation performs no network access and no implicit Git operation.
 - Validation reads one explicitly requested file and does not scan the repository.
+- Architecture-family validation runs only for Package 2A allowlisted
+  Architecture artifacts.
+- Architecture Family Adapter 4A validates `owner`, `version`, and
+  `canonical_path` for allowlisted Architecture family members.
 - Current compatibility mode is the default; strict mode rejects approved
   warning-only legacy forms with `VAL-COMPAT-002`.
 - `repository-compatible` is evaluated only within completed Package 2B layers.
 - `repository-validated` is not evaluated.
 - `publication_eligibility` remains `null`.
-- Repository, family, identity, relationship, link, path, ledger, publication,
+- AIS, repository, identity, relationship, link, path, ledger, publication,
   migration, template, and CI behavior remain deferred.

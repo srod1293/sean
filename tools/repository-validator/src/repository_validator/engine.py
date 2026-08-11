@@ -25,10 +25,11 @@ from .models import (
 )
 from .parsing import DuplicateKeyError, ParsingError, parse_artifact
 from .registries import validate_projection_set
+from .rules.family import architecture_family_findings, resolve_architecture_family
 from .rules.registry import core_metadata_findings, finding_from_rule, registry_findings
 from .rules.structural import front_matter_findings, markdown_fence_findings
 
-PACKAGE_2B_CAPABILITIES = (
+VALIDATOR_CAPABILITIES = (
     "typed-foundation-models",
     "deterministic-console-reporting",
     "deterministic-json-reporting",
@@ -38,6 +39,7 @@ PACKAGE_2B_CAPABILITIES = (
     "package-2b-structural-rules",
     "package-2b-registry-rules",
     "package-2b-compatibility-modes",
+    "architecture-family-adapter-4a",
 )
 
 
@@ -46,9 +48,9 @@ def capabilities() -> dict[str, object]:
         "validator_version": __version__,
         "foundation_only": False,
         "substantive_rules_installed": True,
-        "capabilities": list(PACKAGE_2B_CAPABILITIES),
+        "capabilities": list(VALIDATOR_CAPABILITIES),
         "limitations": [
-            "Package 2B validates one explicitly requested file only.",
+            "Architecture Family Adapter 4A validates one explicitly requested file only.",
             "Repository-validated readiness and publication eligibility are not evaluated.",
         ],
     }
@@ -164,10 +166,13 @@ def validate(request: ValidationRequest) -> ValidationResult | ExecutionFailure:
                 suppressed_fields=compatibility_suppressed_fields(parsed, projections),
             )
         )
+        findings.extend(architecture_family_findings(parsed, projections))
     aggregate, exit_code = _aggregate(findings)
     completed = (ValidationLayer.STRUCTURAL,)
     if parsed is not None and not any(f.code.startswith("VAL-YAML-") for f in findings):
         completed = (ValidationLayer.STRUCTURAL, ValidationLayer.REGISTRY)
+        if resolve_architecture_family(parsed.path, projections) is not None:
+            completed = completed + (ValidationLayer.FAMILY,)
     return _result(request, aggregate, exit_code, tuple(findings), layers_completed=completed)
 
 
@@ -242,7 +247,7 @@ def _result(
         aggregate_state=aggregate,
         exit_code=exit_code,
         context=ValidationContext(
-            capabilities=PACKAGE_2B_CAPABILITIES,
+            capabilities=VALIDATOR_CAPABILITIES,
             compatibility_mode=request.compatibility_mode,
         ),
         findings=findings,
