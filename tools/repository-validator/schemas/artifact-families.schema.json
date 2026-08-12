@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://example.invalid/repository-validator/artifact-families-1.0.0.schema.json", "title": "Artifact Family Scope Projection",
+  "type": "object", "additionalProperties": false,
+  "required": ["registry_name", "schema_version", "projection_version", "owner", "authorities", "families"],
+  "properties": {
+    "registry_name": {"type": "string", "const": "artifact-families"}, "schema_version": {"type": "string", "const": "1.0.0"}, "projection_version": {"type": "string", "const": "1.0.0"}, "owner": {"type": "string", "const": "Repository Architecture"},
+    "authorities": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["path", "reference_type"], "properties": {"governing_id": {"type": ["string", "null"]}, "path": {"type": "string", "minLength": 1}, "section": {"type": ["string", "null"]}, "expected_version": {"type": ["string", "null"]}, "owner": {"type": ["string", "null"]}, "reference_type": {"type": "string", "enum": ["policy-authority", "implementation-governance", "scope-evidence", "compatibility-evidence"]}}}},
+    "families": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["family_id", "owner", "scope_mode", "artifacts", "excluded_paths"], "properties": {
+      "family_id": {"type": "string", "const": "architecture"}, "owner": {"type": "string", "const": "Repository Architecture"}, "scope_mode": {"type": "string", "const": "exact-path-allowlist"},
+      "artifacts": {"type": "array", "minItems": 10, "items": {"type": "object", "additionalProperties": false, "required": ["path", "classification", "authority_id", "expected_version"], "properties": {"path": {"type": "string", "minLength": 1}, "classification": {"type": "string", "enum": ["policy-authority", "supporting-context", "compatibility-evidence"]}, "authority_id": {"type": ["string", "null"]}, "expected_version": {"type": ["string", "null"]}}}},
+      "excluded_paths": {"type": "array", "minItems": 1, "items": {"type": "string", "const": "docs/architecture/repository-metadata-standard.md"}}
+    }} }
+  }
+}

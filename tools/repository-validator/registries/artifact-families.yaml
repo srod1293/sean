@@ -1,0 +1,24 @@
+registry_name: artifact-families
+schema_version: "1.0.0"
+projection_version: "1.0.0"
+owner: Repository Architecture
+authorities:
+  - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 4. Managed Artifacts and Supporting Documentation, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+  - {governing_id: ARC-INDEX-001, path: docs/architecture/README.md, section: Architecture Document Set, expected_version: "2.0.0", owner: Repository Architecture, reference_type: scope-evidence}
+families:
+  - family_id: architecture
+    owner: Repository Architecture
+    scope_mode: exact-path-allowlist
+    artifacts:
+      - {path: docs/architecture/01-platform-vision.md, classification: supporting-context, authority_id: null, expected_version: null}
+      - {path: docs/architecture/02-knowledge-object-model.md, classification: policy-authority, authority_id: ARC-KOM-001, expected_version: "2.1.0"}
+      - {path: docs/architecture/03-metadata-standard.md, classification: policy-authority, authority_id: ARC-MET-001, expected_version: "2.1.0"}
+      - {path: docs/architecture/04-relationship-model.md, classification: policy-authority, authority_id: ARC-REL-001, expected_version: "1.2.0"}
+      - {path: docs/architecture/05-repository-standards.md, classification: policy-authority, authority_id: ARC-REP-001, expected_version: "1.1.0"}
+      - {path: docs/architecture/06-retrieval-strategy.md, classification: policy-authority, authority_id: ARC-RET-001, expected_version: "1.1.0"}
+      - {path: docs/architecture/07-platform-adapter-model.md, classification: policy-authority, authority_id: ARC-ADP-001, expected_version: "1.1.0"}
+      - {path: docs/architecture/08-governance-model.md, classification: policy-authority, authority_id: ARC-GOV-001, expected_version: "2.0.0"}
+      - {path: docs/architecture/09-readme-navigation-standard.md, classification: compatibility-evidence, authority_id: null, expected_version: null}
+      - {path: docs/architecture/README.md, classification: policy-authority, authority_id: ARC-INDEX-001, expected_version: "2.0.0"}
+    excluded_paths:
+      - docs/architecture/repository-metadata-standard.md

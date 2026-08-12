@@ -1,0 +1,42 @@
+registry_name: controlled-values
+schema_version: "1.0.0"
+projection_version: "1.0.0"
+owner: Repository Architecture
+authorities:
+  - governing_id: ARC-MET-001
+    path: docs/architecture/03-metadata-standard.md
+    section: 13. Canonical Object-Type Registry
+    expected_version: "2.1.0"
+    owner: Repository Architecture
+    reference_type: policy-authority
+  - governing_id: ARC-MET-001
+    path: docs/architecture/03-metadata-standard.md
+    section: 15. Universal Lifecycle
+    expected_version: "2.1.0"
+    owner: Repository Architecture
+    reference_type: policy-authority
+core_field_order:
+  - title
+  - id
+  - object_type
+  - status
+semantic_version_pattern: '^[0-9]+\.[0-9]+\.[0-9]+$'
+object_types:
+  - {value: ai-system-specification, meaning: "A platform-independent specification defining an AI system's authoritative behavior, responsibilities, controls, dependencies, limitations, and implementation contract", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: applied-learning-record, meaning: "Record of confirmed application of learning", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: architecture, meaning: "Foundational architecture or design decision that is not itself a normative standard", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: framework, meaning: "Reusable organization of concepts or capabilities", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: guide, meaning: "Explanatory or procedural guidance", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: index, meaning: "Managed navigation and discovery artifact", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: learning-record, meaning: "Record of a learning event or lesson", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: prompt, meaning: "Reusable AI prompt or instruction set", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: reference, meaning: "Durable reference material", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: source-note, meaning: "Source-derived evidence or reference notes", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: standard, meaning: "Required conventions, rules, or governed behavior", authority_section: "13. Canonical Object-Type Registry"}
+  - {value: template, meaning: "Governed reusable starting artifact", authority_section: "13. Canonical Object-Type Registry"}
+lifecycles:
+  - {value: approved, meaning: "Accepted as authoritative", authority_section: "15. Universal Lifecycle"}
+  - {value: archived, meaning: "Retained but no longer active guidance", authority_section: "15. Universal Lifecycle"}
+  - {value: draft, meaning: "Being developed and may contain unresolved work", authority_section: "15. Universal Lifecycle"}
+  - {value: published, meaning: "Approved and active for routine intended use", authority_section: "15. Universal Lifecycle"}
+  - {value: review, meaning: "Structurally ready for deliberate evaluation", authority_section: "15. Universal Lifecycle"}

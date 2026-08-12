@@ -1,10 +1,10 @@
 ﻿---
-id: ARC-REL-001
-object_type: architecture-standard
 title: Relationship Model
+id: ARC-REL-001
+object_type: standard
 status: draft
 owner: Repository Architecture
-version: "1.0"
+version: "1.2.0"
 canonical_path: docs/architecture/04-relationship-model.md
 relationships:
   references:
@@ -141,6 +141,25 @@ Requirements:
 - represent values as YAML lists
 - omit empty relationship types
 - do not duplicate the same ID under the same relationship type
+
+During the metadata migration compatibility period, this nested representation remains valid for existing architecture documents. An approved artifact-family standard may instead authorize flat relationship fields whose names and meanings match this model.
+
+Validators may support both representations during transition. A single artifact must not express the same relationship in both nested and flat form, and existing nested relationships must not be converted automatically merely to achieve flatness.
+
+### AI System Specification Family Fields
+
+The AI System Specification family may use these approved flat relationship fields under the controlled dual model:
+
+| Field | Direction | Expected target |
+|---|---|---|
+| `knowledge_dependencies` | From the AI System Specification to knowledge it depends on | Managed knowledge artifacts |
+| `behavior_dependencies` | From the AI System Specification to reusable behavior it depends on | Managed behavior artifacts |
+| `platform_adapters` | From the AI System Specification to adapters that implement it | Managed platform-adapter artifacts |
+| `related_systems` | From the AI System Specification to meaningfully associated systems | Managed AI System Specifications |
+
+Values must be stable managed-artifact IDs, not filenames or paths. Omit unresolved targets rather than inventing IDs. An artifact must not duplicate the same relationship through nested and flat representations. Platform adapters implement specifications but do not replace them.
+
+The existing `supersedes` and `superseded_by` semantics govern replacement relationships for AI System Specifications. Family-scoped flat use of those names retains the direction and meaning defined by this model.
 
 ---
 
@@ -558,9 +577,9 @@ superseded_by:
 
 ```yaml
 ---
-id: ARC-REL-001
-object_type: architecture-standard
 title: Relationship Model
+id: ARC-REL-001
+object_type: standard
 status: draft
 relationships:
   references:
@@ -576,9 +595,9 @@ relationships:
 
 ```yaml
 ---
+title: Repository Contribution Guide
 id: GDE-REP-001
 object_type: guide
-title: Repository Contribution Guide
 status: published
 relationships:
   implements:
@@ -595,9 +614,9 @@ relationships:
 
 ```yaml
 ---
+title: Applied Learning from AI Workflow Design
 id: LRN-AI-014
 object_type: learning-record
-title: Applied Learning from AI Workflow Design
 status: published
 relationships:
   derived_from:
@@ -613,9 +632,9 @@ relationships:
 
 ```yaml
 ---
+title: Strategic Execution Plan Template
 id: TMP-STR-002
 object_type: template
-title: Strategic Execution Plan Template
 status: published
 relationships:
   supports:
@@ -631,13 +650,13 @@ New object:
 
 ```yaml
 ---
-id: ARC-MET-002
-object_type: architecture-standard
-title: Metadata Standard
+title: Illustrative Workflow Standard
+id: EX-STD-002
+object_type: standard
 status: approved
 relationships:
   supersedes:
-    - ARC-MET-001
+    - EX-STD-001
 ---
 ```
 
@@ -645,13 +664,13 @@ Previous object:
 
 ```yaml
 ---
-id: ARC-MET-001
-object_type: architecture-standard
-title: Metadata Standard
+title: Illustrative Legacy Process Standard
+id: EX-STD-001
+object_type: standard
 status: archived
 relationships:
   superseded_by:
-    - ARC-MET-002
+    - EX-STD-002
 ---
 ```
 
@@ -877,3 +896,12 @@ Relationships should:
 The objective is not to build a complex knowledge graph.
 
 The objective is to make important relationships visible, stable, and useful.
+
+---
+
+## Revision History
+
+| Version | Status | Summary |
+|---|---|---|
+| `"1.1.0"` | `draft` | Established the controlled relationship vocabulary and transitional dual representation model. |
+| `"1.2.0"` | `draft` | Added family-scoped flat relationship fields for AI System Specifications without changing the foundational vocabulary or nested model. |

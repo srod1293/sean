@@ -1,10 +1,10 @@
 ﻿---
-id: ARC-REP-001
-object_type: architecture-standard
 title: Repository Standards
+id: ARC-REP-001
+object_type: standard
 status: draft
 owner: Repository Architecture
-version: "1.0"
+version: "1.1.0"
 canonical_path: docs/architecture/05-repository-standards.md
 relationships:
   references:
@@ -322,7 +322,7 @@ Do not rename non-Markdown formats to `.md` merely to make them appear compatibl
 
 ## Document Structure
 
-A managed Knowledge Object should generally contain:
+A managed artifact in an explicitly governed family should generally contain:
 
 1. YAML front matter
 2. One level-one heading
@@ -334,9 +334,9 @@ Example:
 
 ```markdown
 ---
+title: Example Guide
 id: GDE-001
 object_type: guide
-title: Example Guide
 status: draft
 ---
 
@@ -354,6 +354,8 @@ status: draft
 
 ...
 ```
+
+Supporting Markdown outside an explicitly governed artifact family is not required to use managed-artifact metadata. Repository structure, navigation, and maintenance guidance still apply according to the supporting file's role.
 
 Not every supporting file requires this complete structure.
 
@@ -443,3 +445,4 @@ Specify the language when known:
 ```yaml
 status: draft
 ```
+````

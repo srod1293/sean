@@ -24,6 +24,7 @@ It explains:
 
 | Section                                                                       | Purpose                                                                                                                                  |
 | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| [AI Systems](ai-systems/README.md)                                            | Governed, platform-independent AI system specifications, family rules, responsibilities, controls, and implementation contracts.        |
 | [AI Platforms](ai-platforms/README.md)                                        | Reference material for comparing AI platforms, agents, coding tools, workflow tools, MCP patterns, and enterprise AI platform decisions. |
 | [MCP Integration and Public API Context Strategy](ai-platforms/mcp/README.md) | Documentation for designing AI-accessible tools, API integrations, public data context, and MCP-style business capabilities.             |
 | UI Product Design                                                             | Guidance for designing user-facing AI workflows, interfaces, prototypes, review queues, and approval experiences.                        |
@@ -36,6 +37,8 @@ It explains:
 
 | Document                                                                                                                                     | Description                                                                                                                 |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| [AI Systems](ai-systems/README.md)                                                                                                           | Index for governed, platform-independent AI system specifications and domain areas.                                         |
+| [AI System Specification Standard](ai-systems/ai-system-specification-standard.md)                                                           | Defines AI System Specification metadata, identifiers, routing, relationships, lifecycle, validation, and authority rules.  |
 | [AI Platforms Documentation](ai-platforms/README.md)                                                                                         | Index for AI platform comparison and architecture documentation.                                                            |
 | [Enterprise AI Product Solution Architecture Capability Model](ai-platforms/enterprise-ai-product-solution-architecture-capability-model.md) | Defines the end-to-end enterprise AI architecture model from business strategy through measurement and scaling.             |
 | [AI Platform Feature Comparison & Usage Guide](ai-platforms/ai-platform-feature-comparison-and-usage-guide.md)                               | Compares AI platforms, coding tools, workflow assistants, and best-fit use cases.                                           |

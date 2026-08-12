@@ -460,10 +460,9 @@ function Test-GitRemote {
 }
 
 function Test-GitSync {
-    try {
-        & git fetch origin --quiet
-    }
-    catch {
+    & git fetch origin --quiet 2>$null
+
+    if ($LASTEXITCODE -ne 0) {
         Add-Result `
             -Status "WARNING" `
             -Check "Git fetch" `
@@ -472,32 +471,48 @@ function Test-GitSync {
         return
     }
 
-    $upstream = (
-        & git rev-parse `
-            --abbrev-ref `
-            --symbolic-full-name `
-            "@{u}" `
+    $branch = (& git branch --show-current 2>$null).Trim()
+    $upstreamOutput = @(
+        & git for-each-ref `
+            --format="%(upstream:short)" `
+            "refs/heads/$branch" `
             2>$null
-    ).Trim()
+    )
 
-    if ([string]::IsNullOrWhiteSpace($upstream)) {
-        Add-Result `
-            -Status "WARNING" `
-            -Check "Git upstream tracking" `
-            -Details "The current branch does not have a detectable upstream branch."
+    $upstream = ($upstreamOutput -join "").Trim()
 
-        return
+    if (
+        $LASTEXITCODE -ne 0 -or
+        [string]::IsNullOrWhiteSpace($upstream)
+    ) {
+        $upstream = "origin/main"
+
+        & git rev-parse --verify --quiet $upstream 2>$null | Out-Null
+
+        if ($LASTEXITCODE -ne 0) {
+            Add-Result `
+                -Status "WARNING" `
+                -Check "Git synchronization" `
+                -Details "No upstream is configured, and origin/main could not be resolved for comparison."
+
+            return
+        }
     }
 
-    $counts = (
+    $countsOutput = @(
         & git rev-list `
             --left-right `
             --count `
             "$upstream...HEAD" `
             2>$null
-    ).Trim()
+    )
 
-    if ($counts -notmatch "^\s*(\d+)\s+(\d+)\s*$") {
+    $counts = ($countsOutput -join "").Trim()
+
+    if (
+        $LASTEXITCODE -ne 0 -or
+        $counts -notmatch "^\s*(\d+)\s+(\d+)\s*$"
+    ) {
         Add-Result `
             -Status "WARNING" `
             -Check "Git synchronization" `

@@ -1,13 +1,13 @@
 ﻿---
-id: ARC-VIS-001
 title: AI Knowledge Platform Vision
-object_type: architecture-standard
+id: ARC-VIS-001
+object_type: standard
+status: draft
 domain:
   - enterprise-ai
   - knowledge-management
 owner: Sean Rogers
-status: draft
-version: "0.1"
+version: "0.2.0"
 created: 2026-07-28
 last_updated: 2026-07-28
 canonical_path: docs/architecture/01-platform-vision.md
@@ -317,18 +317,15 @@ These levels may appear within one knowledge object when clearly separated, or t
 
 ## 13. Lifecycle Intent
 
-Knowledge objects should move through a controlled lifecycle appropriate to their type. The shared lifecycle vocabulary is defined by the Governance Model, but the architecture anticipates states such as:
+Knowledge objects should move through the universal lifecycle defined by the Metadata Standard and Governance Model:
 
 - draft;
-- in-review;
-- reviewed;
+- review;
 - approved;
 - published;
-- applied;
-- deprecated; and
 - archived.
 
-Not every object uses every state. Meeting records, learning records, standards, prompts, tools, and generated exports may follow different permitted transitions while sharing consistent status language.
+Not every managed artifact must pass through every state. Domain concepts such as completion, application, review activity, validation, relocation, or deprecation must not be introduced as lifecycle values without a governed revision of the universal lifecycle.
 
 Publication status does not establish factual truth. It establishes that the object passed the applicable repository process.
 

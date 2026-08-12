@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://example.invalid/repository-validator/controlled-values-1.0.0.schema.json", "title": "Controlled Values Projection",
+  "type": "object", "additionalProperties": false,
+  "required": ["registry_name", "schema_version", "projection_version", "owner", "authorities", "core_field_order", "semantic_version_pattern", "object_types", "lifecycles"],
+  "properties": {
+    "registry_name": {"type": "string", "const": "controlled-values"}, "schema_version": {"type": "string", "const": "1.0.0"}, "projection_version": {"type": "string", "const": "1.0.0"}, "owner": {"type": "string", "const": "Repository Architecture"},
+    "authorities": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["path", "reference_type"], "properties": {"governing_id": {"type": ["string", "null"]}, "path": {"type": "string", "minLength": 1}, "section": {"type": ["string", "null"]}, "expected_version": {"type": ["string", "null"]}, "owner": {"type": ["string", "null"]}, "reference_type": {"type": "string", "enum": ["policy-authority", "implementation-governance", "scope-evidence", "compatibility-evidence"]}}}},
+    "core_field_order": {"type": "array", "minItems": 4, "items": {"type": "string", "enum": ["title", "id", "object_type", "status"]}},
+    "semantic_version_pattern": {"type": "string", "minLength": 1},
+    "object_types": {"type": "array", "minItems": 12, "items": {"type": "object", "additionalProperties": false, "required": ["value", "meaning", "authority_section"], "properties": {"value": {"type": "string", "minLength": 1}, "meaning": {"type": "string", "minLength": 1}, "authority_section": {"type": "string", "const": "13. Canonical Object-Type Registry"}}}},
+    "lifecycles": {"type": "array", "minItems": 5, "items": {"type": "object", "additionalProperties": false, "required": ["value", "meaning", "authority_section"], "properties": {"value": {"type": "string", "enum": ["approved", "archived", "draft", "published", "review"]}, "meaning": {"type": "string", "minLength": 1}, "authority_section": {"type": "string", "const": "15. Universal Lifecycle"}}}}
+  }
+}

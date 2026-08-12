@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/repository-validator/registry-projection-1.0.0.schema.json",
+  "title": "Repository Validator Projection Envelope",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["registry_name", "schema_version", "projection_version", "owner", "authorities"],
+  "properties": {
+    "registry_name": {"type": "string", "minLength": 1},
+    "schema_version": {"type": "string", "minLength": 1, "const": "1.0.0"},
+    "projection_version": {"type": "string", "minLength": 1, "const": "1.0.0"},
+    "owner": {"type": "string", "const": "Repository Architecture"},
+    "authorities": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["path", "reference_type"],
+        "properties": {
+          "governing_id": {"type": ["string", "null"]},
+          "path": {"type": "string", "minLength": 1, "pattern": "(?!.*(?:^|/)\\.\\.?/)[A-Za-z0-9._/-]+"},
+          "section": {"type": ["string", "null"]},
+          "expected_version": {"type": ["string", "null"]},
+          "owner": {"type": ["string", "null"]},
+          "reference_type": {"type": "string", "enum": ["policy-authority", "implementation-governance", "scope-evidence", "compatibility-evidence"]}
+        }
+      }
+    }
+  }
+}

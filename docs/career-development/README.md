@@ -12,6 +12,13 @@ This directory contains Sean Rogers's structured career-development records.
 - [Open API Framework](open-api-framework/README.md)
 - [Restaurant Technology KPIs](restaurant-technology-kpis/README.md)
 
+## AI System Governance
+
+- [Career Development AI Systems](../ai-systems/career-development/README.md)
+- [Career Development AI System Specification](../ai-systems/career-development/career-development-ai-system-specification-v1.0.0.md)
+
+The Career Development AI System Specification is governed under the repository-wide AI Systems family and defines system-level behavior and responsibilities. Career Development knowledge, behavior, training, applied-learning, and source-note artifacts remain in this domain. Knowledge and behavior artifacts support the system but do not override its specification. The pilot specification remains in `review` and is not yet published.
+
 ## Records
 
 - `training/` Ã¢â‚¬â€ processed training lessons

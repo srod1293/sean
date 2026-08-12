@@ -1,10 +1,10 @@
 ---
-id: ARC-KOM-001
-object_type: architecture-standard
 title: Knowledge Object Model
+id: ARC-KOM-001
+object_type: standard
 status: draft
 owner: Repository Architecture
-version: 1.0
+version: "2.1.0"
 canonical_path: docs/architecture/02-knowledge-object-model.md
 relationships:
   references:
@@ -90,7 +90,7 @@ Supporting repository files that exist only for navigation or repository mainten
 
 ## Canonical Object Types
 
-The repository currently recognizes the following canonical object types.
+The Metadata Standard (`ARC-MET-001`) governs the permanent controlled values for `object_type`. This model describes their conceptual roles but does not create aliases or independent controlled values.
 
 | Object Type | Purpose |
 |---|---|
@@ -101,11 +101,15 @@ The repository currently recognizes the following canonical object types.
 | `template` | Reusable starting point for creating new content |
 | `prompt` | Reusable AI prompt or instruction set |
 | `source-note` | Captures distilled knowledge from an external source |
-| `learning-record` | Documents completed learning and applied knowledge |
+| `learning-record` | Documents a learning event or lesson |
+| `applied-learning-record` | Documents confirmed application of learning |
 | `reference` | Long-term reference material |
 | `index` | Navigation and discovery document |
+| `ai-system-specification` | A platform-independent specification defining an AI system's authoritative behavior, responsibilities, controls, dependencies, limitations, and implementation contract |
 
-Additional object types may be introduced when justified by repository evolution.
+Additional object types may be introduced only through the extension governance defined by `ARC-MET-001`. Legacy values are migration inputs rather than permanent aliases.
+
+The AI System Specification family standard extends the universal metadata contract for that family. It does not duplicate or replace the permanent registry authority of `ARC-MET-001`.
 
 ---
 
@@ -171,3 +175,13 @@ Approved
 Published
   ↓
 Archived
+```
+
+---
+
+## Revision History
+
+| Version | Status | Summary |
+|---|---|---|
+| `"2.0.0"` | `draft` | Established the coordinated canonical Knowledge Object model and delegated permanent metadata registries to ARC-MET-001. |
+| `"2.1.0"` | `draft` | Added the AI System Specification family to the descriptive object model while preserving ARC-MET-001 as registry authority. |

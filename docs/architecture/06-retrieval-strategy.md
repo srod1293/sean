@@ -1,10 +1,10 @@
 ﻿---
-id: ARC-RET-001
-object_type: architecture-standard
 title: Retrieval Strategy
+id: ARC-RET-001
+object_type: standard
 status: draft
 owner: Repository Architecture
-version: "1.0"
+version: "1.1.0"
 canonical_path: docs/architecture/06-retrieval-strategy.md
 relationships:
   references:
@@ -240,9 +240,9 @@ Metadata supports structured filtering and classification.
 Important retrieval fields include:
 
 ```yaml
+title:
 id:
 object_type:
-title:
 status:
 domain:
 tags:
@@ -251,6 +251,8 @@ relationships:
 ```
 
 Metadata should help narrow the candidate set before full document content is loaded.
+
+Retrieval systems should prefer canonical object types and lifecycle values. During the controlled compatibility period, they may read documented legacy field order, object types, statuses, and two-part versions, but must treat them as migration warnings rather than permanent controlled values.
 
 ---
 
@@ -305,6 +307,17 @@ relationships:
 ```
 
 Relationship expansion should be selective.
+
+An approved artifact family may use flat relationship fields instead:
+
+```yaml
+references:
+  - ARC-MET-001
+implements:
+  - ARC-REP-001
+```
+
+Retrieval systems should recognize both approved representations during migration and must not count the same relationship twice. Existing nested architecture relationships remain valid and do not require automatic conversion.
 
 Do not retrieve every connected object automatically.
 
@@ -733,8 +746,8 @@ Retrieval summaries must not silently replace canonical source content.
 The repository may generate structured indexes containing fields such as:
 
 ```yaml
-id:
 title:
+id:
 object_type:
 status:
 canonical_path:
