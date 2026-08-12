@@ -175,6 +175,30 @@ rules:
     remediation: Represent the affected universal core field as a scalar string conforming to its canonical field contract.
     package_2a_treatment: catalog-only
     release_status: released
+  - rule_id: VAL-PATH-001
+    title: Canonical path is invalid
+    classification: artifact-validation-rule
+    layer: Repository
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 11.3 `canonical_path`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Replace canonical_path with the governed repository-relative POSIX path identifying the artifact's expected repository location.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-PATH-002
+    title: Canonical path does not match repository location
+    classification: artifact-validation-rule
+    layer: Repository
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 11.3 `canonical_path`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Update governed metadata or move the artifact through governed review so canonical_path and repository location agree.
+    package_2a_treatment: catalog-only
+    release_status: released
   - rule_id: VAL-REG-001
     title: Object type is unsupported.
     classification: artifact-validation-rule

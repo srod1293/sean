@@ -28,6 +28,7 @@ from .registries import validate_projection_set
 from .repository import discover_managed_artifacts
 from .rules.family import architecture_family_findings, resolve_architecture_family
 from .rules.identity import current_tree_identity_findings
+from .rules.paths import current_tree_path_findings
 from .rules.registry import core_metadata_findings, finding_from_rule, registry_findings
 from .rules.structural import front_matter_findings, markdown_fence_findings
 
@@ -44,6 +45,7 @@ VALIDATOR_CAPABILITIES = (
     "architecture-family-adapter-4a",
     "repository-context-discovery-foundation-5a",
     "current-tree-duplicate-live-id-validation-5b",
+    "current-tree-canonical-path-validation-5c",
 )
 
 
@@ -57,6 +59,7 @@ def capabilities() -> dict[str, object]:
             "Architecture Family Adapter 4A validates one explicitly requested file only.",
             "Phase 5A provides internal explicit-root managed discovery only.",
             "Phase 5B duplicate live-ID validation is internal/API-level only and exposes no public command.",
+            "Phase 5C canonical-path validation is internal/API-level only and exposes no public command.",
             "Repository-validated readiness and publication eligibility are not evaluated.",
         ],
     }
@@ -240,6 +243,156 @@ def validate_current_tree_duplicate_live_ids(
         layers_completed=(ValidationLayer.REPOSITORY,),
         readiness=Readiness(None),
     )
+
+
+def validate_current_tree_canonical_paths(
+    repository_root: str | Path,
+) -> ValidationResult | ExecutionFailure:
+    """Run bounded Phase 5C canonical-path validation without a public CLI mode."""
+
+    root = Path(repository_root).resolve()
+    request = ValidationRequest(
+        targets=("<current-tree-canonical-paths>",),
+        layers=(ValidationLayer.REPOSITORY,),
+        repository_root=str(root),
+    )
+    projection_result = validate_projection_set(root)
+    if not projection_result.valid:
+        diagnostics = projection_result.diagnostics
+        if any(diagnostic.code == "VAL-CFG-001" for diagnostic in diagnostics):
+            return ExecutionFailure(
+                3,
+                "VAL-CFG-001",
+                "Registry or registry-schema configuration is malformed.",
+            )
+        findings = tuple(_context_finding(diagnostic) for diagnostic in diagnostics)
+        return _result(request, AggregateState.BLOCKED, 2, findings, layers_completed=())
+    assert projection_result.projection_set is not None
+    projections = projection_result.projection_set
+    discovery = discover_managed_artifacts(root, projections)
+    if discovery.findings:
+        aggregate, exit_code = _aggregate(discovery.findings)
+        return _result(
+            request,
+            aggregate,
+            exit_code,
+            discovery.findings,
+            layers_completed=(),
+            readiness=Readiness(None),
+        )
+    if discovery.context is None:
+        return _result(
+            request,
+            AggregateState.BLOCKED,
+            2,
+            (),
+            layers_completed=(),
+            readiness=Readiness(None),
+        )
+    findings, parsed = _current_tree_parse_findings(
+        discovery.context.root,
+        discovery.managed_artifacts,
+        projections,
+        include_family=True,
+    )
+    findings = findings + current_tree_path_findings(
+        discovery.context.root,
+        discovery.managed_artifacts,
+        parsed,
+        projections,
+    )
+    aggregate, exit_code = _aggregate(findings)
+    return _result(
+        request,
+        aggregate,
+        exit_code,
+        findings,
+        layers_completed=(ValidationLayer.REPOSITORY,),
+        readiness=Readiness(None),
+    )
+
+
+def _current_tree_parse_findings(
+    repository_root: Path,
+    artifacts,
+    projections,
+    *,
+    include_family: bool = False,
+) -> tuple[tuple[Finding, ...], tuple[object, ...]]:
+    findings: list[Finding] = []
+    parsed_artifacts = []
+    for artifact in artifacts:
+        if not artifact.exists:
+            continue
+        path = artifact.path
+        absolute_path = repository_root / Path(*path.split("/"))
+        try:
+            source = absolute_path.read_bytes()
+        except OSError:
+            findings.append(
+                finding_from_rule(
+                    projections,
+                    "VAL-CTX-004",
+                    path=path,
+                    message="Requested artifact is unreadable.",
+                )
+            )
+            continue
+        parsed = None
+        decoded_text = ""
+        try:
+            parsed = parse_artifact(path, absolute_path, source)
+            decoded_text = parsed.text
+            findings.extend(front_matter_findings(path=path, text=parsed.text, projections=projections))
+        except DuplicateKeyError as exc:
+            decoded_text = source.decode("utf-8", errors="replace").lstrip("\ufeff")
+            findings.extend(
+                front_matter_findings(
+                    path=path,
+                    text=decoded_text,
+                    projections=projections,
+                    duplicate_location=(exc.line, exc.column),
+                )
+            )
+        except ParsingError as exc:
+            try:
+                decoded_text = source.decode("utf-8")
+            except UnicodeDecodeError:
+                decoded_text = ""
+            if decoded_text:
+                root_error = "Expected a YAML mapping" in str(exc)
+                findings.extend(
+                    front_matter_findings(
+                        path=path,
+                        text=decoded_text,
+                        projections=projections,
+                        parse_error=None if root_error else exc,
+                        root_error=root_error,
+                    )
+                )
+            else:
+                findings.append(
+                    finding_from_rule(
+                        projections,
+                        "VAL-YAML-003",
+                        path=path,
+                        line=1,
+                        column=1,
+                        message="Source is not valid UTF-8.",
+                    )
+                )
+        if decoded_text:
+            findings.extend(markdown_fence_findings(path, decoded_text, projections))
+        if parsed is None:
+            continue
+        yaml_failed = any(finding.path == path and finding.code.startswith("VAL-YAML-") for finding in findings)
+        if yaml_failed:
+            continue
+        findings.extend(core_metadata_findings(parsed, projections))
+        if include_family:
+            findings.extend(architecture_family_findings(parsed, projections))
+        parsed_artifacts.append(parsed)
+    return tuple(findings), tuple(parsed_artifacts)
 
 
 def _resolve_target(root: Path, target_label: str) -> Path | None:

@@ -74,7 +74,7 @@ def test_valid_complete_projection_set() -> None:
 def test_exact_released_catalog_and_clarified_contracts() -> None:
     projection = load_projection_set(REPO_ROOT).rules
     rules = {rule.rule_id: rule for rule in projection.rules}
-    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 26
+    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 28
     assert rules["VAL-CTX-001"].title == "Repository context is unavailable."
     assert rules["VAL-CTX-001"].severity == "BLOCKING"
     assert rules["VAL-CTX-001"].classification == "repository-context diagnostic"
@@ -87,6 +87,14 @@ def test_exact_released_catalog_and_clarified_contracts() -> None:
     assert rules["VAL-FAM-002"].severity == "ERROR"
     assert rules["VAL-FAM-101"].title == "Architecture-family field is missing."
     assert rules["VAL-FAM-101"].severity == "ERROR"
+    assert rules["VAL-PATH-001"].title == "Canonical path is invalid"
+    assert rules["VAL-PATH-001"].classification == "artifact-validation-rule"
+    assert rules["VAL-PATH-001"].layer == "Repository"
+    assert rules["VAL-PATH-001"].severity == "ERROR"
+    assert rules["VAL-PATH-002"].title == "Canonical path does not match repository location"
+    assert rules["VAL-PATH-002"].classification == "artifact-validation-rule"
+    assert rules["VAL-PATH-002"].layer == "Repository"
+    assert rules["VAL-PATH-002"].severity == "ERROR"
     assert all(rule_id not in rules for rule_id in ("VAL-CTX-002", "VAL-FAM-201", "VAL-FAM-202", "VAL-FAM-203", "VAL-FAM-204"))
     assert rules["VAL-YAML-005"].title == "YAML front matter root is not a mapping."
     assert rules["VAL-YAML-005"].severity == "ERROR"
@@ -431,6 +439,7 @@ def test_no_deferred_registry_or_later_scope_module_exists() -> None:
         "rules/__init__.py",
         "rules/family.py",
         "rules/identity.py",
+        "rules/paths.py",
         "rules/structural.py",
         "rules/registry.py",
     ):
@@ -439,7 +448,6 @@ def test_no_deferred_registry_or_later_scope_module_exists() -> None:
         "publication.py",
         "families",
         "rules/core.py",
-        "rules/paths.py",
         "rules/relationships.py",
         "rules/links.py",
         "rules/publication.py",

@@ -196,7 +196,7 @@ def test_no_namespace_ledger_or_new_registry_behavior(tmp_path: Path) -> None:
 def test_rule_catalog_contains_only_phase_5b_identity_addition() -> None:
     projections = load_projection_set(REPO_ROOT)
     ids = [rule.rule_id for rule in projections.rules.rules]
-    assert len(ids) == 26
+    assert len(ids) == 28
     assert "VAL-ID-004" in ids
     assert not {
         "VAL-ID-001",

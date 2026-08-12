@@ -1,8 +1,9 @@
 # Repository Validator
 
-Version 0.4.1 contains the Phase 4 Workstream 3 Package 2B validator,
+Version 0.4.2 contains the Phase 4 Workstream 3 Package 2B validator,
 Architecture Family Adapter 4A, and Phase 5A repository-context discovery
 foundation, plus bounded Phase 5B internal current-tree duplicate live-ID
+validation and bounded Phase 5C internal current-tree canonical-path
 validation. The public CLI validates one explicitly requested artifact against
 the governed projection set, using the released structural, universal core
 metadata, controlled-value, semantic-version, scoped compatibility, and
@@ -49,7 +50,7 @@ Run tests with:
     $env:PYTHONDONTWRITEBYTECODE = '1'
     & "$validatorVenv\Scripts\python.exe" -m pytest -p no:cacheprovider tools/repository-validator/tests
 
-## Package 2B, Architecture 4A, and Phase 5A guarantees and limitations
+## Package 2B, Architecture 4A, and Phase 5 guarantees and limitations
 
 - Output goes to stdout by default; no report file is written.
 - Validation performs no network access and no implicit Git operation.
@@ -64,10 +65,12 @@ Run tests with:
 - Phase 5A does not expose public repository-wide validation.
 - Phase 5B duplicate live-ID validation is internal/API-level behavior only and
   does not expose a public repository-wide command.
+- Phase 5C canonical-path validation is internal/API-level behavior only and
+  does not expose a public repository-wide command.
 - Current compatibility mode is the default; strict mode rejects approved
   warning-only legacy forms with `VAL-COMPAT-002`.
 - `repository-compatible` is evaluated only within completed Package 2B layers.
 - `repository-validated` is not evaluated.
 - `publication_eligibility` remains `null`.
-- AIS, namespace, relationship, link, path, ledger, publication, migration,
-  template, and CI behavior remain deferred.
+- AIS, namespace, relationship, link, filename/path grammar, ledger,
+  publication, migration, template, and CI behavior remain deferred.
