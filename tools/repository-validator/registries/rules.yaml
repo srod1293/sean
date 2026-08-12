@@ -111,6 +111,19 @@ rules:
     remediation: Add the missing Architecture-family field with governed meaning.
     package_2a_treatment: catalog-only
     release_status: released
+  - rule_id: VAL-ID-004
+    title: Live ID is duplicated
+    classification: artifact-validation-rule
+    layer: Repository
+    severity: ERROR
+    authority:
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7.2 `id`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 18. Identifier and Namespace Governance, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 5 — Historical Identifier Non-Reuse, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+    remediation: Resolve the duplicate live identity through governed identity review.
+    package_2a_treatment: catalog-only
+    release_status: released
   - rule_id: VAL-MD-001
     title: Markdown fence is unbalanced.
     classification: artifact-validation-rule

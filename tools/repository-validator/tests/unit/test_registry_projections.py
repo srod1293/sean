@@ -74,7 +74,7 @@ def test_valid_complete_projection_set() -> None:
 def test_exact_released_catalog_and_clarified_contracts() -> None:
     projection = load_projection_set(REPO_ROOT).rules
     rules = {rule.rule_id: rule for rule in projection.rules}
-    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 25
+    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 26
     assert rules["VAL-CTX-001"].title == "Repository context is unavailable."
     assert rules["VAL-CTX-001"].severity == "BLOCKING"
     assert rules["VAL-CTX-001"].classification == "repository-context diagnostic"
@@ -430,6 +430,7 @@ def test_no_deferred_registry_or_later_scope_module_exists() -> None:
         "repository.py",
         "rules/__init__.py",
         "rules/family.py",
+        "rules/identity.py",
         "rules/structural.py",
         "rules/registry.py",
     ):
@@ -438,7 +439,6 @@ def test_no_deferred_registry_or_later_scope_module_exists() -> None:
         "publication.py",
         "families",
         "rules/core.py",
-        "rules/identity.py",
         "rules/paths.py",
         "rules/relationships.py",
         "rules/links.py",

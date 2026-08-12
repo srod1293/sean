@@ -1,10 +1,11 @@
 # Repository Validator
 
-Version 0.4.0 contains the Phase 4 Workstream 3 Package 2B validator,
+Version 0.4.1 contains the Phase 4 Workstream 3 Package 2B validator,
 Architecture Family Adapter 4A, and Phase 5A repository-context discovery
-foundation. It validates one explicitly requested artifact against the governed
-projection set, using the released structural, universal core metadata,
-controlled-value, semantic-version, scoped compatibility, and
+foundation, plus bounded Phase 5B internal current-tree duplicate live-ID
+validation. The public CLI validates one explicitly requested artifact against
+the governed projection set, using the released structural, universal core
+metadata, controlled-value, semantic-version, scoped compatibility, and
 Architecture-family required-field rules.
 
 Python is the sole executable rule-engine authority. The PowerShell script at
@@ -61,10 +62,12 @@ Run tests with:
 - Phase 5A consumes exact registered paths from `artifact-families.yaml` and
   does not infer managed status from front matter, directory, or extension.
 - Phase 5A does not expose public repository-wide validation.
+- Phase 5B duplicate live-ID validation is internal/API-level behavior only and
+  does not expose a public repository-wide command.
 - Current compatibility mode is the default; strict mode rejects approved
   warning-only legacy forms with `VAL-COMPAT-002`.
 - `repository-compatible` is evaluated only within completed Package 2B layers.
 - `repository-validated` is not evaluated.
 - `publication_eligibility` remains `null`.
-- AIS, identity, relationship, link, path, ledger, publication,
-  migration, template, and CI behavior remain deferred.
+- AIS, namespace, relationship, link, path, ledger, publication, migration,
+  template, and CI behavior remain deferred.

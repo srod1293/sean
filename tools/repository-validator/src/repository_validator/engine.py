@@ -25,7 +25,9 @@ from .models import (
 )
 from .parsing import DuplicateKeyError, ParsingError, parse_artifact
 from .registries import validate_projection_set
+from .repository import discover_managed_artifacts
 from .rules.family import architecture_family_findings, resolve_architecture_family
+from .rules.identity import current_tree_identity_findings
 from .rules.registry import core_metadata_findings, finding_from_rule, registry_findings
 from .rules.structural import front_matter_findings, markdown_fence_findings
 
@@ -41,6 +43,7 @@ VALIDATOR_CAPABILITIES = (
     "package-2b-compatibility-modes",
     "architecture-family-adapter-4a",
     "repository-context-discovery-foundation-5a",
+    "current-tree-duplicate-live-id-validation-5b",
 )
 
 
@@ -53,6 +56,7 @@ def capabilities() -> dict[str, object]:
         "limitations": [
             "Architecture Family Adapter 4A validates one explicitly requested file only.",
             "Phase 5A provides internal explicit-root managed discovery only.",
+            "Phase 5B duplicate live-ID validation is internal/API-level only and exposes no public command.",
             "Repository-validated readiness and publication eligibility are not evaluated.",
         ],
     }
@@ -178,6 +182,66 @@ def validate(request: ValidationRequest) -> ValidationResult | ExecutionFailure:
     return _result(request, aggregate, exit_code, tuple(findings), layers_completed=completed)
 
 
+def validate_current_tree_duplicate_live_ids(
+    repository_root: str | Path,
+) -> ValidationResult | ExecutionFailure:
+    """Run bounded Phase 5B duplicate live-ID validation without a public CLI mode."""
+
+    root = Path(repository_root).resolve()
+    request = ValidationRequest(
+        targets=("<current-tree-live-ids>",),
+        layers=(ValidationLayer.REPOSITORY,),
+        repository_root=str(root),
+    )
+    projection_result = validate_projection_set(root)
+    if not projection_result.valid:
+        diagnostics = projection_result.diagnostics
+        if any(diagnostic.code == "VAL-CFG-001" for diagnostic in diagnostics):
+            return ExecutionFailure(
+                3,
+                "VAL-CFG-001",
+                "Registry or registry-schema configuration is malformed.",
+            )
+        findings = tuple(_context_finding(diagnostic) for diagnostic in diagnostics)
+        return _result(request, AggregateState.BLOCKED, 2, findings, layers_completed=())
+    assert projection_result.projection_set is not None
+    projections = projection_result.projection_set
+    discovery = discover_managed_artifacts(root, projections)
+    if discovery.findings:
+        aggregate, exit_code = _aggregate(discovery.findings)
+        return _result(
+            request,
+            aggregate,
+            exit_code,
+            discovery.findings,
+            layers_completed=(),
+            readiness=Readiness(None),
+        )
+    if discovery.context is None:
+        return _result(
+            request,
+            AggregateState.BLOCKED,
+            2,
+            (),
+            layers_completed=(),
+            readiness=Readiness(None),
+        )
+    findings = current_tree_identity_findings(
+        discovery.context.root,
+        discovery.managed_artifacts,
+        projections,
+    )
+    aggregate, exit_code = _aggregate(findings)
+    return _result(
+        request,
+        aggregate,
+        exit_code,
+        findings,
+        layers_completed=(ValidationLayer.REPOSITORY,),
+        readiness=Readiness(None),
+    )
+
+
 def _resolve_target(root: Path, target_label: str) -> Path | None:
     target = Path(target_label)
     candidate = target if target.is_absolute() else root / target
@@ -241,6 +305,7 @@ def _result(
     findings: tuple[Finding, ...],
     *,
     layers_completed: tuple[ValidationLayer, ...],
+    readiness: Readiness | None = None,
 ) -> ValidationResult:
     return ValidationResult(
         schema_version="0.2.0",
@@ -254,6 +319,6 @@ def _result(
         ),
         findings=findings,
         layers_completed=layers_completed,
-        readiness=_readiness(findings, exit_code),
+        readiness=readiness or _readiness(findings, exit_code),
         publication_eligibility=None,
     )

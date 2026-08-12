@@ -9,7 +9,7 @@ from repository_validator.rules import family
 
 
 def test_package_imports_and_version() -> None:
-    assert repository_validator.__version__ == "0.4.0"
+    assert repository_validator.__version__ == "0.4.1"
     assert all((cli, engine, models, parsing, registries, repository, reporting, schema_validation, family))
 
 
