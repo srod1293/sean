@@ -43,8 +43,14 @@ Operational instructions that primarily define assistant behavior belong in `../
 | `../certifications/` | Certification records |
 | `../source-notes/` | Approved supporting source material |
 
-## Current Primary File
+## Current Canonical Knowledge File
+
+- `career-development-ai-artifact-knowledge-file-v3.0.0.md`
+
+This file is the current canonical Knowledge File for the standardized Career Development AI System.
+
+## Historical Evidence
 
 - `career-development-log-knowledge-file-v2.2.md`
 
-The current primary file contains the reference knowledge used by the Career Development Log GPT.
+The v2.2 file remains preserved historical and prior-production evidence for the Career Development Log GPT. It is not the current canonical Knowledge File.
