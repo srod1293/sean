@@ -44,8 +44,10 @@ Reference standards, schemas, mappings, and reusable domain knowledge belong in 
 | `../certifications/` | Certification records |
 | `../source-notes/` | Approved supporting source material |
 
-## Current Status
+## Current Canonical Behavioral File
 
-This directory has been created to preserve future versioned behavior artifacts associated with the Career Development Log GPT.
+- `career-development-ai-artifact-behavioral-file-v1.0.0.md`
 
-The active Builder instructions remain configured in the Custom GPT Builder until an approved repository snapshot is added here.
+This file is the current canonical Behavioral File companion for the standardized Career Development AI System.
+
+Repository Behavioral Files are canonical reusable repository behavior artifacts. Production Custom GPT Builder instructions and runtime configuration remain separate deployment/runtime configuration where applicable. This repository artifact does not automatically replace or deploy external production Builder configuration.
