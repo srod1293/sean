@@ -26,6 +26,7 @@ from .models import (
 from .parsing import DuplicateKeyError, ParsingError, parse_artifact
 from .registries import validate_projection_set
 from .repository import discover_managed_artifacts
+from .rules.ai_system import current_tree_ai_system_package_findings
 from .rules.family import architecture_family_findings, resolve_architecture_family
 from .rules.identity import current_tree_identity_findings
 from .rules.paths import current_tree_path_findings
@@ -46,6 +47,7 @@ VALIDATOR_CAPABILITIES = (
     "repository-context-discovery-foundation-5a",
     "current-tree-duplicate-live-id-validation-5b",
     "current-tree-canonical-path-validation-5c",
+    "current-tree-ai-system-package-validation-4b",
 )
 
 
@@ -60,6 +62,7 @@ def capabilities() -> dict[str, object]:
             "Phase 5A provides internal explicit-root managed discovery only.",
             "Phase 5B duplicate live-ID validation is internal/API-level only and exposes no public command.",
             "Phase 5C canonical-path validation is internal/API-level only and exposes no public command.",
+            "Priority 4B AI System package validation is internal/API-level only and exposes no public command.",
             "Repository-validated readiness and publication eligibility are not evaluated.",
         ],
     }
@@ -308,6 +311,42 @@ def validate_current_tree_canonical_paths(
         exit_code,
         findings,
         layers_completed=(ValidationLayer.REPOSITORY,),
+        readiness=Readiness(None),
+    )
+
+
+def validate_current_tree_ai_system_packages(
+    repository_root: str | Path,
+) -> ValidationResult | ExecutionFailure:
+    """Run bounded Priority 4B AI System package validation without a public CLI mode."""
+
+    root = Path(repository_root).resolve()
+    request = ValidationRequest(
+        targets=("<current-tree-ai-system-packages>",),
+        layers=(ValidationLayer.REPOSITORY, ValidationLayer.FAMILY),
+        repository_root=str(root),
+    )
+    projection_result = validate_projection_set(root)
+    if not projection_result.valid:
+        diagnostics = projection_result.diagnostics
+        if any(diagnostic.code == "VAL-CFG-001" for diagnostic in diagnostics):
+            return ExecutionFailure(
+                3,
+                "VAL-CFG-001",
+                "Registry or registry-schema configuration is malformed.",
+            )
+        findings = tuple(_context_finding(diagnostic) for diagnostic in diagnostics)
+        return _result(request, AggregateState.BLOCKED, 2, findings, layers_completed=())
+    assert projection_result.projection_set is not None
+    projections = projection_result.projection_set
+    findings = current_tree_ai_system_package_findings(root, projections)
+    aggregate, exit_code = _aggregate(findings)
+    return _result(
+        request,
+        aggregate,
+        exit_code,
+        findings,
+        layers_completed=(ValidationLayer.REPOSITORY, ValidationLayer.FAMILY),
         readiness=Readiness(None),
     )
 

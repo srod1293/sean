@@ -5,12 +5,12 @@ import repository_validator
 from repository_validator import (
     cli, engine, models, parsing, registries, repository, reporting, schema_validation,
 )
-from repository_validator.rules import family, paths
+from repository_validator.rules import ai_system, family, paths
 
 
 def test_package_imports_and_version() -> None:
-    assert repository_validator.__version__ == "0.4.2"
-    assert all((cli, engine, models, parsing, registries, repository, reporting, schema_validation, family, paths))
+    assert repository_validator.__version__ == "0.5.0"
+    assert all((cli, engine, models, parsing, registries, repository, reporting, schema_validation, ai_system, family, paths))
 
 
 def test_json_schemas_parse() -> None:

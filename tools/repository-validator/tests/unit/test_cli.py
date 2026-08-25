@@ -16,7 +16,7 @@ def test_version_exits_zero(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as exc:
         main(["--version"])
     assert exc.value.code == 0
-    assert capsys.readouterr().out.strip() == "0.4.2"
+    assert capsys.readouterr().out.strip() == "0.5.0"
 
 
 def test_capabilities_identifies_architecture_4a(
@@ -27,6 +27,7 @@ def test_capabilities_identifies_architecture_4a(
     assert "architecture-family-adapter-4a" in output
     assert "repository-context-discovery-foundation-5a" in output
     assert "current-tree-canonical-path-validation-5c" in output
+    assert "current-tree-ai-system-package-validation-4b" in output
     assert "substantive-rules-installed: true" in output
     assert "repository-wide" not in output
     assert "AIS" not in output

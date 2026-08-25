@@ -40,6 +40,8 @@ SCHEMAS = (
     "compatibility.schema.json",
 )
 AUTHORITIES = (*ARCHITECTURE_PATHS,
+    "docs/ai-systems/ai-system-specification-standard.md",
+    "docs/ai-systems/README.md",
     "phase-4-workstream-3-validator-modernization-decision-log.md",
     "phase-4-workstream-3-validator-modernization-implementation-specification.md",
 )
@@ -74,7 +76,7 @@ def test_valid_complete_projection_set() -> None:
 def test_exact_released_catalog_and_clarified_contracts() -> None:
     projection = load_projection_set(REPO_ROOT).rules
     rules = {rule.rule_id: rule for rule in projection.rules}
-    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 28
+    assert set(rules) == RELEASED_RULE_IDS and len(rules) == 32
     assert rules["VAL-CTX-001"].title == "Repository context is unavailable."
     assert rules["VAL-CTX-001"].severity == "BLOCKING"
     assert rules["VAL-CTX-001"].classification == "repository-context diagnostic"
