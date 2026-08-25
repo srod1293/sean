@@ -19,6 +19,8 @@ SCHEMAS = (
 )
 AUTHORITIES = (
     *ARCHITECTURE_PATHS,
+    "docs/ai-systems/ai-system-specification-standard.md",
+    "docs/ai-systems/README.md",
     "phase-4-workstream-3-validator-modernization-decision-log.md",
     "phase-4-workstream-3-validator-modernization-implementation-specification.md",
 )

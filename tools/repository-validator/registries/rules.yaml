@@ -6,6 +6,50 @@ authorities:
   - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
   - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
 rules:
+  - rule_id: VAL-AIS-001
+    title: AI System package README is missing.
+    classification: artifact-validation-rule
+    layer: Repository
+    severity: ERROR
+    authority:
+      - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 5. Canonical Routing and Filenames, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: docs/ai-systems/README.md, section: Canonical Routing, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Add the required domain README.md for the AI System package or remove the incomplete package through governed review.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-AIS-002
+    title: AI System package specification count is invalid.
+    classification: artifact-validation-rule
+    layer: Repository
+    severity: ERROR
+    authority:
+      - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 5. Canonical Routing and Filenames, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: docs/ai-systems/README.md, section: Canonical Routing, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Ensure each AI System package directory contains exactly one AI System Specification using the governed filename pattern.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-AIS-003
+    title: AI System Specification family metadata is invalid.
+    classification: artifact-validation-rule
+    layer: Family
+    severity: ERROR
+    authority:
+      - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 6. Universal Core Metadata, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 7. Required Family Metadata, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Align the AI System Specification with required family metadata before package validation.
+    package_2a_treatment: catalog-only
+    release_status: released
+  - rule_id: VAL-AIS-004
+    title: AI System Specification package metadata is inconsistent.
+    classification: artifact-validation-rule
+    layer: Repository
+    severity: ERROR
+    authority:
+      - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 5. Canonical Routing and Filenames, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+      - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 7. Required Family Metadata, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
+    remediation: Align domain, version, canonical_path, and filename package evidence through governed review.
+    package_2a_treatment: catalog-only
+    release_status: released
   - rule_id: VAL-CFG-001
     title: Registry or registry-schema configuration is malformed.
     classification: internal-configuration-diagnostic

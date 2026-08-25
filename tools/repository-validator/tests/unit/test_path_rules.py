@@ -20,6 +20,8 @@ SCHEMAS = (
 )
 AUTHORITIES = (
     *ARCHITECTURE_PATHS,
+    "docs/ai-systems/ai-system-specification-standard.md",
+    "docs/ai-systems/README.md",
     "phase-4-workstream-3-validator-modernization-decision-log.md",
     "phase-4-workstream-3-validator-modernization-implementation-specification.md",
 )
@@ -206,7 +208,7 @@ def test_no_new_registry_or_deferred_scope_behavior(tmp_path: Path) -> None:
 def test_rule_catalog_contains_only_phase_5c_path_additions() -> None:
     projections = load_projection_set(REPO_ROOT)
     ids = {rule.rule_id for rule in projections.rules.rules}
-    assert len(ids) == 28
+    assert len(ids) == 32
     assert {"VAL-PATH-001", "VAL-PATH-002"} <= ids
     assert not {
         "VAL-PATH-003",

@@ -67,7 +67,7 @@ def _render_capabilities(output_format: str) -> str:
         return json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True)
     lines = [
         f"repository-validator {data['validator_version']}",
-        "status: package-2b",
+        "status: package-2b-plus-priority-4b",
         f"substantive-rules-installed: {str(data['substantive_rules_installed']).lower()}",
         "capabilities:",
     ]
