@@ -8,12 +8,13 @@ This folder contains reusable prompt instruction files for Custom GPTs and AI-as
 |---|---|
 | `BKAuditFile.md` | Instructions for Burger King audit and validation workflows |
 | `BKPricingEmail.md` | Instructions for Burger King pricing email generation |
-| `MeetingRecap.md` | Instructions for meeting summaries, decisions, and action registers |
+| [`MeetingRecap.md`](MeetingRecap.md) | Canonical Meeting Recap v1.0.0 instructions |
+| [`meeting-recap-v1.1.0.md`](meeting-recap-v1.1.0.md) | Meeting Recap v1.1.0 release candidate. See the [system index](../../../../ai-systems/meeting-recap/README.md) for lifecycle details. |
 | `ProfessionalEmailGPT.md` | Instructions for drafting and refining professional emails |
 | `PromptAnalyzer.md` | Instructions for reviewing, scoring, and improving prompts |
 | `PromptAssistant.md` | Instructions for helping create structured prompts |
-| `QuestionEnhancement.md` | Instructions for improving user questions before execution |
-| `QuestionEnhancementAssistant.md` | Assistant behavior for clarifying and improving questions |
+| `QuestionEnhancement.md` | Instructions for clarifying and improving user questions (preserved duplicate source) |
+| `QuestionEnhancementAssistant.md` | Instructions for clarifying and improving user questions (primary source) |
 | `ResearchAssistant.md` | Instructions for research, synthesis, and structured findings |
 
 ## Usage
