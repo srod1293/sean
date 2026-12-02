@@ -1,6 +1,6 @@
 ﻿# Career Log Wrapper API
 
-A narrow FastAPI service that connects the Career Development Log Custom GPT to `seanrpar/sean/main`.
+A narrow FastAPI service that connects the Career Development Log Custom GPT to a configured GitHub repository and branch.
 
 ## Security model
 
@@ -8,13 +8,13 @@ The service:
 
 - authenticates the GPT with a separate wrapper API bearer key;
 - keeps the GitHub token server-side;
-- hard-codes owner, repository, and branch through environment variables;
+- uses environment variables to configure the repository owner, name, and target branch;
 - permits Markdown writes only under approved prefixes;
 - rejects deletes, path traversal, and force pushes;
 - blocks common high-confidence credential patterns;
 - prepares an HMAC-signed exact-package approval token;
 - rejects any package changed after preparation;
-- rejects publishing when `main` changed after preparation;
+- rejects publishing when the target branch changed after preparation;
 - creates one Git commit containing all approved file changes.
 
 ## Environment variables
@@ -27,21 +27,23 @@ Required:
 - `WRAPPER_API_KEY`
 - `APPROVAL_SIGNING_SECRET`
 
-Configured defaults:
+Repository settings with application defaults:
 
-- `GITHUB_OWNER=seanrpar`
-- `GITHUB_REPO=sean`
-- `GITHUB_BRANCH=main`
-- `ALLOWED_PREFIXES=docs/career-development/,templates/career-development/`
+- `GITHUB_OWNER` sets the repository owner.
+- `GITHUB_REPO` sets the repository name.
+- `GITHUB_BRANCH` sets the target branch.
+- `ALLOWED_PREFIXES` sets the comma-separated repository-relative path prefixes the wrapper permits.
 
 ## GitHub token permissions
 
-Use a fine-grained personal access token restricted to `sean` with repository **Contents: Read and write**. Do not grant Workflows permission because this wrapper rejects `.github/` paths.
+Use a fine-grained personal access token restricted to the configured repository with repository **Contents: Read and write**. Do not grant Workflows permission because this wrapper rejects `.github/` paths.
 
 ## Run locally on Windows PowerShell
 
+From the repository root, use Python 3.12 to match the Dockerfile. The commands require access to the dependencies listed in [requirements.txt](requirements.txt).
+
 ```powershell
-cd wrapper-api
+Set-Location tools/career-log-wrapper
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -59,33 +61,21 @@ http://127.0.0.1:8000/docs
 ## Run tests
 
 ```powershell
-pytest
+python -m pytest
 ```
 
 ## Docker
+
+From `tools/career-log-wrapper`, with Docker running and a local `.env` configured:
 
 ```powershell
 docker build -t career-log-wrapper .
 docker run --rm -p 8000:8000 --env-file .env career-log-wrapper
 ```
 
-## Deploy
+## Deployment prerequisites
 
-Deploy the Docker image or Python service to an HTTPS host that supports:
-
-- TLS 1.2 or later on port 443;
-- environment-variable secrets;
-- request/response payloads below 100,000 characters;
-- responses within 45 seconds;
-- outbound HTTPS access to `api.github.com`.
-
-Once deployed:
-
-1. replace `https://YOUR-WRAPPER-DOMAIN.example.com` in `../openapi/action-schema.yaml`;
-2. configure GPT Action authentication as **API Key** with **Bearer** auth;
-3. enter the value of `WRAPPER_API_KEY` in the GPT editor;
-4. paste the schema into the GPT Action editor;
-5. test every operation before enabling live writes.
+FastAPI exposes a generated schema at `/openapi.json` on a running wrapper. The repository does not include a static GPT Action schema or a verified hosted endpoint. GPT Action setup requires an approved HTTPS host and review of the generated schema for the target deployment, including bearer authentication and the intended operations, before enabling writes.
 
 ## Production notes
 

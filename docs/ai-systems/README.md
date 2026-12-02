@@ -40,11 +40,20 @@ docs/ai-systems/<domain>/<system-name>-ai-system-specification-v<version>.md
 
 A domain index at `docs/ai-systems/<domain>/README.md` is required when canonical domain specifications are introduced.
 
-## Current Domain Areas
+## Standardized systems
 
-### Career Development
+The [portfolio closeout](../../phase-4-priority-3-existing-ai-systems-standardization-portfolio-closeout-report.md) records ten repository-standardized systems. Each package describes its lifecycle and production deployment status.
 
-Career Development is the first intended pilot domain. Its current AI System Specification draft remains noncanonical until the family-governance package and pilot-alignment package are reviewed and approved. This index does not present or link that draft as a canonical specification.
+- [YAML Markdown Instructions Converter](yaml-markdown-instructions-converter/README.md)
+- [Career Development](career-development/README.md)
+- [Question Enhancement Assistant](question-enhancement-assistant/README.md)
+- [Research Assistant](research-assistant/README.md)
+- [Prompt Assistant](prompt-assistant/README.md)
+- [Prompt Analyzer](prompt-analyzer/README.md)
+- [Meeting Recap](meeting-recap/README.md)
+- [Professional Email](professional-email/README.md)
+- [BK Pricing Email](bk-pricing-email/README.md)
+- [BK Audit File](bk-audit-file/README.md)
 
 ## Navigation
 
