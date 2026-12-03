@@ -27,6 +27,7 @@ Use these templates to:
 | Template | Purpose |
 | --- | --- |
 | [AI Use Case Intake Template](ai-use-case-intake-template.md) | Captures business need, workflow, value, data needs, platform fit, governance concerns, and success metrics. |
+| [Codex Repository Integration Prompt](repository-integration-prompt.md) | Routes approved source material through classification, validation, review, and controlled integration. |
 | [MCP Tool Contract Template](mcp-tool-contract-template.md) | Defines the business and technical contract for an AI-accessible tool. |
 | [UI Tool Evaluation Checklist](ui-tool-evaluation-checklist.md) | Helps select the right UI, design, diagramming, or prototyping tool for AI product development. |
 

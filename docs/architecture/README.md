@@ -550,44 +550,45 @@ Retrieve supporting documents only when the question requires broader context.
 
 ## Contribution Workflow
 
-The minimum workflow for changing an architecture document is:
+Use this workflow for additions and maintenance. The [Knowledge Development How-To](knowledge-development-and-documentation-integration-how-to.md) is the standalone handoff. The [refinement completion report](2026-12-03-repository-refinement-completion-report.md) records historical evidence and deferred work.
 
-1. Synchronize the repository.
-2. Identify the affected architecture object.
-3. Review dependent documents.
-4. Edit only the intended file or files.
-5. Validate metadata and document structure.
-6. Inspect `git status`.
-7. Stage only intended files.
-8. Review the staged diff.
-9. Commit with a clear message.
-10. Pull remote changes if necessary.
-11. Push to `main`.
-12. Verify the commit and tracked files.
-13. Review related indexes or platform representations when applicable.
+1. Receive the source material or development objective and identify any missing inputs.
+2. Verify the current approved repository and family standards.
+3. Confirm clean, synchronized `main`, then use a dedicated branch for the approved scope.
+4. Classify the change as supporting documentation, a governed artifact, or executable work.
+5. Search for existing coverage, related artifacts, and canonical sources.
+6. Select the existing content family and template where applicable.
+7. Draft the change and preserve source attribution and uncertainty.
+8. Apply applicable metadata and governed relationships.
+9. Update the nearest relevant navigation entry.
+10. Review source fidelity, quality, disclosure, and confidentiality.
+11. Run the applicable checks in the matrix below.
+12. Report the diff and exact integration allowlist.
+13. Obtain human approval for the proposed scope before staging.
+14. Stage explicit paths and verify the full staged diff and exact path set.
+15. Commit the approved scope and verify the resulting commit.
+16. Obtain authorization for remote publication.
+17. Publish the approved branch through a GitHub pull request. Verify the head, base, file scope, and required checks and approvals before merging.
+18. After integration, fast-forward local `main`, verify synchronization, and confirm a clean worktree and index.
 
 ---
 
 ## Recommended Git Sequence
 
-Before troubleshooting or committing:
+Before starting a contribution, check that the workspace is clean. Then synchronize `main` before creating a work branch. If synchronization needs a non-fast-forward operation, report the divergence for review.
 
 ```powershell
 git status
-git branch --show-current
+git switch main
 git fetch origin
-git pull origin main
+git pull --ff-only origin main
+git rev-list --left-right --count origin/main...HEAD
 ```
 
-Stage a specific file:
+After scope approval, stage only the literal paths from the allowlist using `git add --` followed by those paths. Verify the staged scope and content before committing.
 
 ```powershell
-git add "docs/architecture/<file-name>.md"
-```
-
-Review staged content:
-
-```powershell
+git diff --cached --check
 git diff --cached --name-only
 git diff --cached
 ```
@@ -598,26 +599,32 @@ Commit:
 git commit -m "docs: describe the architecture change"
 ```
 
-Push:
-
-```powershell
-git push origin main
-```
-
-Verify:
+Verify the local commit before requesting publication. Upon authorization, push only the approved work branch. Use the pull request checks and repository protections to govern the merge. After the merge, repeat the clean-state synchronization above and verify that local and remote `main` agree.
 
 ```powershell
 git log -1 --oneline
+git show --stat HEAD
 git status
 ```
 
-Avoid using:
+## Risk-Based Validation Matrix
 
-```powershell
-git add .
-```
+Apply the relevant rows and all governing family requirements. Ordinary Markdown changes use targeted documentation checks. When the scope spans multiple rows, run the applicable checks for each.
 
-when unrelated untracked files are present.
+| Change type | Minimum validation |
+| --- | --- |
+| Ordinary supporting Markdown | Source fidelity, formatting, placement, relative links and path casing, disclosure, and change scope. |
+| Governed knowledge artifact | Applicable metadata, controlled values, identifiers, relationships, and lifecycle. |
+| Behavioral or instruction artifact | Applicable metadata, instruction consistency, boundaries, and version alignment. |
+| AI System specification | Package governance, version authority, artifact references, and applicable schema and identity checks. |
+| AI System release candidate | Structural validation and comparative runtime evaluation before promotion. |
+| Governance or registry change | YAML parsing, duplicate-key detection, schema validation, and relevant regression tests. |
+| Validator implementation change | Full applicable Validator suite and focused regression coverage. |
+| Career Log Wrapper change | Applicable isolated automated tests using synthetic fixtures and credentials, with outbound network and subprocess launches blocked. |
+| Dependency change | Dependency integrity, compatibility, and affected regression tests. |
+| Architecture change | Targeted impact assessment and applicable governance validation. |
+
+Use the existing [Repository Validator](../../tools/repository-validator/README.md) and [Career Log Wrapper](../../tools/career-log-wrapper/README.md) instructions for applicable runs. Record outcomes as **Passed**, **Failed**, **Expected rejection**, **Warning**, **Not performed**, or **Blocked**. Record scope, evidence, and limitations. Historical results belong to the revision and execution that produced them.
 
 ---
 
