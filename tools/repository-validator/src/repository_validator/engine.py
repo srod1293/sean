@@ -427,7 +427,12 @@ def _current_tree_parse_findings(
         yaml_failed = any(finding.path == path and finding.code.startswith("VAL-YAML-") for finding in findings)
         if yaml_failed:
             continue
-        findings.extend(core_metadata_findings(parsed, projections))
+        findings.extend(compatibility_findings(parsed, projections, CompatibilityMode.CURRENT))
+        findings.extend(
+            core_metadata_findings(
+                parsed, projections, suppressed_order=has_legacy_core_order(parsed, projections)
+            )
+        )
         if include_family:
             findings.extend(architecture_family_findings(parsed, projections))
         parsed_artifacts.append(parsed)

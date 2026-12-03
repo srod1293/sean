@@ -1,6 +1,6 @@
 ---
 title: Meeting Recap Knowledge File
-id:
+id: ""
 object_type: reference
 status: review
 owner: Repository Architecture

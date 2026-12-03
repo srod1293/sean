@@ -49,6 +49,19 @@ The domain and system-name path components use lowercase hyphenated values. The 
 
 The family index is `docs/ai-systems/README.md`. A domain index at `docs/ai-systems/<domain>/README.md` is required when canonical specifications are introduced for that domain.
 
+### 5.1 Package Version Authority
+
+A standardized package has exactly one canonical baseline. Its package directory and specification `domain` identify the logical system. Versions retain the same `system_name` and any assigned AIS ID. Lifecycle remains on each artifact. Authority belongs to the package index.
+
+For backward compatibility, a package with exactly one specification and no `version_authority` declaration has that specification as its baseline. A package with multiple specifications must declare every version in the domain README's YAML front matter. The `version_authority` mapping uses quoted three-part version keys. Each entry has these fields:
+
+- `authority` is `canonical` for exactly one version and `candidate` for each other version. Candidate specifications and companions must be in `review`.
+- `specification` names the matching Markdown file in the package directory. Every specification must be referenced exactly once and receives independent validation.
+- `knowledge` and `behavior` are repository-relative Markdown paths in the existing Knowledge and Behavioral directories. Each companion must match its role, package domain, version, and declared artifact path.
+- `source` contains a repository-relative prompt `path` under `docs/ai-platforms/prompts/`. A working-tree prompt must exist and its filename must end in `-v<version>.md`. A canonical baseline can prescribe a historical prompt by additionally declaring a full Git commit `revision`. The Validator checks the pinned reference's form. Release review verifies the historical file at that revision.
+
+The [Meeting Recap package index](meeting-recap/README.md) shows this declaration in use. The existing README front matter and artifact metadata provide one authority map per package without adding a separate registry.
+
 ## 6. Universal Core Metadata
 
 Every managed AI System Specification begins with the universal core fields in the exact order governed by `ARC-MET-001`:
@@ -71,6 +84,8 @@ After the universal core, every AI System Specification requires:
 - `canonical_path`: repository-relative canonical path.
 
 Approved and published specifications must contain meaningful values for every universal and family-required field.
+
+The internal package check permits the exact YAML string `id: ""` for an unresolved `draft` or `review` AI System Specification, including a review-stage canonical baseline. The same exception covers Knowledge and Behavioral companions explicitly declared by the package version authority map while those artifacts remain in `draft` or `review`. YAML null, whitespace-only values, and blank approved or published IDs are invalid. This exception applies to package validation. General single-artifact identifier validation and publication requirements still apply. Package validation does not allocate IDs or determine publication readiness.
 
 ## 8. Optional Family Metadata
 

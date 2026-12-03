@@ -18,14 +18,14 @@ rules:
     package_2a_treatment: catalog-only
     release_status: released
   - rule_id: VAL-AIS-002
-    title: AI System package specification count is invalid.
+    title: AI System package specification coverage or version authority is invalid.
     classification: artifact-validation-rule
     layer: Repository
     severity: ERROR
     authority:
       - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 5. Canonical Routing and Filenames, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
       - {governing_id: null, path: docs/ai-systems/README.md, section: Canonical Routing, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
-    remediation: Ensure each AI System package directory contains exactly one AI System Specification using the governed filename pattern.
+    remediation: Provide exactly one canonical baseline and explicitly declare every candidate version in the package index.
     package_2a_treatment: catalog-only
     release_status: released
   - rule_id: VAL-AIS-003
@@ -47,7 +47,7 @@ rules:
     authority:
       - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 5. Canonical Routing and Filenames, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
       - {governing_id: null, path: docs/ai-systems/ai-system-specification-standard.md, section: 7. Required Family Metadata, expected_version: "1.0.0", owner: Repository Architecture, reference_type: policy-authority}
-    remediation: Align domain, version, canonical_path, and filename package evidence through governed review.
+    remediation: Align identity, domain, version, canonical_path, filename, and version-specific references through governed review.
     package_2a_treatment: catalog-only
     release_status: released
   - rule_id: VAL-CFG-001
