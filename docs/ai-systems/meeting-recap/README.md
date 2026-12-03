@@ -1,3 +1,22 @@
+---
+version_authority:
+  "1.0.0":
+    authority: canonical
+    specification: meeting-recap-ai-system-specification-v1.0.0.md
+    knowledge: docs/ai-platforms/knowledge/meeting-recap-knowledge-file-v1.0.0.md
+    behavior: docs/ai-platforms/behavior/meeting-recap-behavioral-file-v1.0.0.md
+    source:
+      path: docs/ai-platforms/prompts/skills/custom-gpts/MeetingRecap.md
+      revision: f4a59e4c433bebc4e0a295341454de3aeecf76e9
+  "1.1.0":
+    authority: candidate
+    specification: meeting-recap-ai-system-specification-v1.1.0.md
+    knowledge: docs/ai-platforms/knowledge/meeting-recap-knowledge-file-v1.1.0.md
+    behavior: docs/ai-platforms/behavior/meeting-recap-behavioral-file-v1.1.0.md
+    source:
+      path: docs/ai-platforms/prompts/skills/custom-gpts/meeting-recap-v1.1.0.md
+---
+
 # Meeting Recap
 
 Canonical repository identity:
@@ -11,6 +30,8 @@ Preserved alias:
 ## Canonical baseline v1.0.0
 
 Meeting Recap converts supplied meeting material into Meeting Minutes with an Action Register, followed by one Recap Email. The v1.0.0 package remains the canonical baseline for this refinement. Its existing artifact metadata records `review`.
+
+The baseline and its companions have unresolved governed IDs under the review-stage package policy. Canonical baseline authority governs routing. Publication still requires the applicable governed IDs and release approval.
 
 | Artifact | Source |
 |---|---|

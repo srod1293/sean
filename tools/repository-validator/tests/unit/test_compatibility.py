@@ -1,6 +1,10 @@
 from pathlib import Path
 
 from repository_validator.compatibility import compatibility_findings
+from repository_validator.engine import (
+    validate_current_tree_canonical_paths,
+    validate_current_tree_duplicate_live_ids,
+)
 from repository_validator.models import CompatibilityMode
 from repository_validator.parsing import parse_artifact
 from repository_validator.registries import load_projection_set
@@ -34,3 +38,12 @@ def test_strict_compatibility_replaces_warning() -> None:
     findings = compatibility_findings(_artifact("legacy-object-type.md"), projections, CompatibilityMode.STRICT)
     assert [finding.code for finding in findings] == ["VAL-COMPAT-002"]
     assert findings[0].compatibility_entry_id == "architecture-readme-legacy-object-type"
+
+
+def test_current_tree_checks_preserve_scoped_compatibility_warnings() -> None:
+    for validate_tree in (validate_current_tree_duplicate_live_ids, validate_current_tree_canonical_paths):
+        result = validate_tree(ROOT)
+        assert result.exit_code == 0
+        assert {finding.code for finding in result.findings} == {
+            "VAL-COMPAT-001", "VAL-REG-002", "VAL-VER-002"
+        }

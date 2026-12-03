@@ -5,8 +5,10 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
+from ..compatibility import compatibility_findings, has_legacy_core_order
 from ..models import (
     AuthorityReference,
+    CompatibilityMode,
     Finding,
     ManagedArtifactReference,
     ParsedArtifact,
@@ -103,7 +105,12 @@ def current_tree_identity_findings(
         yaml_failed = any(finding.path == path and finding.code.startswith("VAL-YAML-") for finding in findings)
         if yaml_failed:
             continue
-        findings.extend(core_metadata_findings(parsed, projections))
+        findings.extend(compatibility_findings(parsed, projections, CompatibilityMode.CURRENT))
+        findings.extend(
+            core_metadata_findings(
+                parsed, projections, suppressed_order=has_legacy_core_order(parsed, projections)
+            )
+        )
         live_id = parsed.metadata.get("id")
         if isinstance(live_id, str) and live_id != "":
             participants.append(IdentityParticipant(path, parsed, live_id))
