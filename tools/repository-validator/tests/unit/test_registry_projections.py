@@ -42,8 +42,8 @@ SCHEMAS = (
 AUTHORITIES = (*ARCHITECTURE_PATHS,
     "docs/ai-systems/ai-system-specification-standard.md",
     "docs/ai-systems/README.md",
-    "phase-4-workstream-3-validator-modernization-decision-log.md",
-    "phase-4-workstream-3-validator-modernization-implementation-specification.md",
+    "tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md",
+    "tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md",
 )
 
 
@@ -397,12 +397,12 @@ def test_atx_heading_parsing_preserves_literal_hash_and_closing_markers(newline:
 
 def test_numbered_heading_matches_exactly_and_case_sensitively() -> None:
     exact = ProjectionReference(
-        "phase-4-workstream-3-validator-modernization-implementation-specification.md", "implementation-governance",
+        "tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md", "implementation-governance",
         "13. Rule Identifier Contract", None, "1.0.0", None,
     )
     assert _authority_diagnostics(REPO_ROOT, exact) == []
     wrong_case = ProjectionReference(
-        "phase-4-workstream-3-validator-modernization-implementation-specification.md", "implementation-governance",
+        "tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md", "implementation-governance",
         "13. rule identifier contract", None, "1.0.0", None,
     )
     diagnostics = _authority_diagnostics(REPO_ROOT, wrong_case)

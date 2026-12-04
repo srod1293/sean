@@ -29,6 +29,11 @@ architecture authority. `docs/architecture/repository-metadata-standard.md`
 remains noncanonical migration provenance and is not used as validator
 authority.
 
+## Implementation provenance
+
+- [Workstream 3 Validator modernization decision log](phase-4-workstream-3-validator-modernization-decision-log.md)
+- [Workstream 3 Validator modernization implementation specification](phase-4-workstream-3-validator-modernization-implementation-specification.md)
+
 ## Local development
 
 Use Python 3.11 or later in an isolated environment outside the repository:

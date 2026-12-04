@@ -6,7 +6,7 @@ status: review
 owner: Repository Architecture
 version: "1.0.0"
 domain: yaml-markdown-instructions-converter
-canonical_path: phase-4-priority-3-system-1-yaml-markdown-instructions-converter-standardization-completion-report.md
+canonical_path: docs/ai-systems/yaml-markdown-instructions-converter/phase-4-priority-3-system-1-yaml-markdown-instructions-converter-standardization-completion-report.md
 ---
 
 # Priority 3 System 1 YAML Markdown Instructions Converter Standardization Completion Report

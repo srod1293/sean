@@ -3,7 +3,7 @@ param(
     [Parameter(Position = 0)]
     [string]$Target,
 
-    [string]$PlanPath = ".\phase-2-repository-readmes.md",
+    [string]$PlanPath = ".\docs\architecture\phase-2-repository-readmes.md",
 
     [switch]$Apply
 )

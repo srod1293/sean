@@ -4,7 +4,7 @@ projection_version: "1.0.0"
 owner: Repository Architecture
 authorities:
   - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
-  - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+  - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
 rules:
   - rule_id: VAL-AIS-001
     title: AI System package README is missing.
@@ -56,11 +56,11 @@ rules:
     layer: Registry configuration
     severity: not-applicable
     authority:
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 14. Registry Projection Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 33. Error Handling and Internal Failures, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 14. Registry Projection Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 33. Error Handling and Internal Failures, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Correct the governed projection or schema and rerun projection validation.
     package_2a_treatment: projection-validation
     release_status: released
@@ -80,7 +80,7 @@ rules:
     severity: ERROR
     authority:
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 24. Backward Compatibility and Migration, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 6 — Compatibility Configuration, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 6 — Compatibility Configuration, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Migrate the legacy form to its canonical contract before strict validation.
     package_2a_treatment: catalog-only
     release_status: released
@@ -90,15 +90,15 @@ rules:
     layer: Repository/context
     severity: BLOCKING
     authority:
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 4 — Managed-Family Discovery", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 7 — Warnings and Repository-Validated Readiness", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 8 — Report-Output Policy", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "13. Rule Identifier Contract", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "16. Artifact-Family Registry", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "21. Readiness Claims", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "26. Repository Context Contract", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "34. Implementation Phases", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 3 — Rule Identifiers, Severities, and Exit Codes", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 4 — Managed-Family Discovery", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 7 — Warnings and Repository-Validated Readiness", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: "Decision 8 — Report-Output Policy", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "13. Rule Identifier Contract", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "16. Artifact-Family Registry", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "21. Readiness Claims", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "26. Repository Context Contract", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: "34. Implementation Phases", expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Supply an existing explicit repository root satisfying the governed repository-context contract and rerun repository-context discovery.
     package_2a_treatment: catalog-only
     release_status: released
@@ -107,7 +107,7 @@ rules:
     classification: projection-context-diagnostic
     layer: Registry/projection context
     severity: BLOCKING
-    authority: [{governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}]
+    authority: [{governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}]
     remediation: Align the projection with the exact approved authority version through governed review.
     package_2a_treatment: projection-validation
     release_status: released
@@ -117,8 +117,8 @@ rules:
     layer: Registry/projection context
     severity: BLOCKING
     authority:
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 14. Registry Projection Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 2 — Machine-Readable Registry Model, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 14. Registry Projection Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Restore the exact cited authority or change the projection through separately approved governance.
     package_2a_treatment: projection-validation
     release_status: released
@@ -128,8 +128,8 @@ rules:
     layer: Family
     severity: BLOCKING
     authority:
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 4 — Managed-Family Discovery, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 16. Artifact-Family Registry, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 4 — Managed-Family Discovery, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 16. Artifact-Family Registry, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Validate an explicitly registered managed-family artifact or update family projections through approved governance.
     package_2a_treatment: catalog-only
     release_status: released
@@ -139,8 +139,8 @@ rules:
     layer: Family
     severity: ERROR
     authority:
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 4 — Managed-Family Discovery, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 16. Artifact-Family Registry, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 4 — Managed-Family Discovery, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 16. Artifact-Family Registry, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Correct overlapping governed family projections through approved governance.
     package_2a_treatment: catalog-only
     release_status: released
@@ -164,7 +164,7 @@ rules:
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 7.2 `id`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 18. Identifier and Namespace Governance, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 5 — Historical Identifier Non-Reuse, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-decision-log.md, section: Decision 5 — Historical Identifier Non-Reuse, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Resolve the duplicate live identity through governed identity review.
     package_2a_treatment: catalog-only
     release_status: released
@@ -227,7 +227,7 @@ rules:
     authority:
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 11.3 `canonical_path`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Replace canonical_path with the governed repository-relative POSIX path identifying the artifact's expected repository location.
     package_2a_treatment: catalog-only
     release_status: released
@@ -239,7 +239,7 @@ rules:
     authority:
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 11.3 `canonical_path`, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
       - {governing_id: ARC-MET-001, path: docs/architecture/03-metadata-standard.md, section: 21. Validation Layers, expected_version: "2.1.0", owner: Repository Architecture, reference_type: policy-authority}
-      - {governing_id: null, path: phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
+      - {governing_id: null, path: tools/repository-validator/phase-4-workstream-3-validator-modernization-implementation-specification.md, section: 13. Rule Identifier Contract, expected_version: "1.0.0", owner: null, reference_type: implementation-governance}
     remediation: Update governed metadata or move the artifact through governed review so canonical_path and repository location agree.
     package_2a_treatment: catalog-only
     release_status: released

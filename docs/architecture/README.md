@@ -674,15 +674,13 @@ The architecture should evolve deliberately rather than through uncoordinated ed
 
 ## Generated and Supporting Files
 
-Files such as the following may support architecture work:
+Generated indexes and historical review packages may support architecture work.
 
-```text
-repository-index.txt
-repository-tree.txt
-phase-2-repository-readmes.md
-phase-3-knowledge-architecture-review.md
-phase-4-metadata-lifecycle-review.md
-```
+- `repository-index.txt`
+- `repository-tree.txt`
+- [Phase 2 repository README package](phase-2-repository-readmes.md)
+- [Phase 3 knowledge architecture review package](phase-3-knowledge-architecture-review.md)
+- [Phase 4 metadata and lifecycle review package](phase-4-metadata-lifecycle-review.md)
 
 These files are not automatically canonical architecture standards.
 
@@ -740,14 +738,7 @@ After this guide is committed, the next recommended activity is an architecture-
 - missing guidance
 - repository implementation readiness
 
-The review may use:
-
-```text
-phase-3-knowledge-architecture-review.md
-phase-4-metadata-lifecycle-review.md
-```
-
-only after their purpose and content have been assessed.
+Assess the purpose and content of the [historical review packages](#generated-and-supporting-files) before using them in the review.
 
 ---
 
