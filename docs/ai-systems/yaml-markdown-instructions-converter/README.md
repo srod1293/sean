@@ -9,6 +9,11 @@ This directory contains the standardized AI System companion artifacts for the e
 - [Behavioral File](../../ai-platforms/behavior/yaml-markdown-instructions-converter-behavioral-file-v1.0.0.md)
 - [Existing v3.0.0 converter source](../../ai-platforms/prompts/skills/custom-gpts/yaml-markdown-instructions-converter-v3.0.0.md)
 
+## Historical closeouts
+
+- [Objective 2B converter alignment](phase-4-objective-2b-yaml-markdown-instructions-converter-completion-report.md)
+- [Priority 3 System 1 standardization](phase-4-priority-3-system-1-yaml-markdown-instructions-converter-standardization-completion-report.md)
+
 ## Canonical Responsibilities
 
 The AI System Specification defines the platform-independent system contract.
