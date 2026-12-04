@@ -53,3 +53,7 @@ The Career Development AI System Specification is governed under the repository-
 
 The `knowledge/` and `behavior/` directories support the Career Development Log GPT but do not replace the existing training, certification, applied-learning, source-note, or index structures.
 <!-- CAREER-DEVELOPMENT-NAVIGATION:END -->
+
+## Proposals for Review
+
+- [Implementation Experience, Product Discovery and Responsible AI Development](implementation-to-product-discovery-review.md) — Sanitized candidate evidence and suggested development; not approved accomplishments or assigned initiatives.
