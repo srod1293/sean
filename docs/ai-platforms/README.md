@@ -23,7 +23,7 @@ The goal is to help answer questions such as:
 | [MCP Integration and Public API Context Strategy](mcp/README.md) | Index for MCP tool design, public API context strategy, and AI-accessible business capabilities. |
 | [Public API Catalog for MCP Context Strategy](mcp/public-api-catalog.md) | Catalog of public APIs and open data sources for AI MCP workflows, monitoring, analysis, and decision support. |
 | [UI Tools for AI Tool Product Development](ui-tools-for-ai-tool-product-development.md) | Explains UI, product design, diagramming, and prototyping tools for AI-enabled workflows. |
-```
+| [Weekly Intelligence and Evidence-Based Product Opportunity Discovery](weekly-intelligence-workflow.md) | Proposed workflow for evidence-based summaries, product discovery and human-reviewed validation. |
 
 
 ## Recommended Future Additions
