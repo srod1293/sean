@@ -11,8 +11,11 @@ BK Audit File helps update Burger King pricing tables based on whether the user 
 - AI System Specification: `docs/ai-systems/bk-audit-file/bk-audit-file-ai-system-specification-v1.0.0.md`
 - Knowledge File: `docs/ai-platforms/knowledge/bk-audit-file-knowledge-file-v1.0.0.md`
 - Behavioral File: `docs/ai-platforms/behavior/bk-audit-file-behavioral-file-v1.0.0.md`
-- Completion Report: `phase-4-priority-3-system-10-bk-audit-file-standardization-completion-report.md`
 - Primary source: `docs/ai-platforms/prompts/skills/custom-gpts/BKAuditFile.md`
+
+## Historical standardization
+
+- [Standardization completion report](phase-4-priority-3-system-10-bk-audit-file-standardization-completion-report.md)
 
 ## Boundaries
 

@@ -42,7 +42,7 @@ A domain index at `docs/ai-systems/<domain>/README.md` is required when canonica
 
 ## Standardized systems
 
-The [portfolio closeout](../../phase-4-priority-3-existing-ai-systems-standardization-portfolio-closeout-report.md) records ten repository-standardized systems. Each package describes its lifecycle and production deployment status.
+The [portfolio closeout](phase-4-priority-3-existing-ai-systems-standardization-portfolio-closeout-report.md) records ten repository-standardized systems. Each package describes its lifecycle and production deployment status.
 
 - [YAML Markdown Instructions Converter](yaml-markdown-instructions-converter/README.md)
 - [Career Development](career-development/README.md)
@@ -54,6 +54,21 @@ The [portfolio closeout](../../phase-4-priority-3-existing-ai-systems-standardiz
 - [Professional Email](professional-email/README.md)
 - [BK Pricing Email](bk-pricing-email/README.md)
 - [BK Audit File](bk-audit-file/README.md)
+
+## Historical delivery and standardization records
+
+- [AI Artifact Framework completion report](phase-4-priority-1-ai-artifact-framework-completion-report.md)
+- [Generic Repository Artifact Pipeline completion report](phase-4-priority-2-generic-repository-artifact-pipeline-completion-report.md)
+- [YAML Markdown Instructions Converter alignment closeout](yaml-markdown-instructions-converter/phase-4-objective-2b-yaml-markdown-instructions-converter-completion-report.md)
+- [Career Development standardization closeout](career-development/phase-4-priority-3-system-2-career-development-ai-system-standardization-completion-report.md)
+- [Question Enhancement Assistant standardization closeout](question-enhancement-assistant/phase-4-priority-3-system-3-question-enhancement-assistant-standardization-completion-report.md)
+- [Research Assistant standardization closeout](research-assistant/phase-4-priority-3-system-4-research-assistant-standardization-completion-report.md)
+- [Prompt Assistant standardization closeout](prompt-assistant/phase-4-priority-3-system-5-prompt-assistant-standardization-completion-report.md)
+- [Prompt Analyzer standardization closeout](prompt-analyzer/phase-4-priority-3-system-6-prompt-analyzer-standardization-completion-report.md)
+- [Meeting Recap standardization closeout](meeting-recap/phase-4-priority-3-system-7-meeting-recap-standardization-completion-report.md)
+- [Professional Email standardization closeout](professional-email/phase-4-priority-3-system-8-professional-email-standardization-completion-report.md)
+- [BK Pricing Email standardization closeout](bk-pricing-email/phase-4-priority-3-system-9-bk-pricing-email-standardization-completion-report.md)
+- [BK Audit File standardization closeout](bk-audit-file/phase-4-priority-3-system-10-bk-audit-file-standardization-completion-report.md)
 
 ## Navigation
 

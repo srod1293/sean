@@ -698,6 +698,15 @@ Before committing them, determine:
 
 ---
 
+## Historical Phase 4 records
+
+- [Repository implementation decision log](phase-4-repository-implementation-decision-log.md)
+- [Workstream 1 metadata governance closeout](phase-4-workstream-1-closeout-report.md)
+- [Workstream 2 AI System specification closeout](phase-4-workstream-2-closeout-report.md)
+- [Workstream 3 Validator v1 completion report](phase-4-workstream-3-validator-v1-completion-report.md)
+
+---
+
 ## Architecture Completion Criteria
 
 The initial architecture phase is complete when:
