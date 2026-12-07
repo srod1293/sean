@@ -74,3 +74,11 @@ A chronological index of approved career-development records.
 | unknown | [Career Development GPT and Secure GitHub Automation](applied-learning/2026-07-13-career-development-gpt-secure-github-automation.md) | Self-directed project with OpenAI ChatGPT assistance | AI product development | applied |
 
 <!-- Add newest approved records at the top. -->
+
+## Records Awaiting Governance Review
+
+Course completion below is owner-confirmed. These draft records are not part of the approved-record table above.
+
+| Date Completed | Lesson or Record | Provider | Primary Career Domain | Review State |
+|---|---|---|---|---|
+| 2026-12-07 | [Cursor 101: Run AI Agents That Actually Ship Code](training/2026/2026-12-07-cursor-101-run-ai-agents-that-actually-ship-code.md) | LinkedIn Learning | AI-assisted software development | Draft; governed ID unresolved |
