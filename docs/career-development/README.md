@@ -57,3 +57,7 @@ The `knowledge/` and `behavior/` directories support the Career Development Log 
 ## Proposals for Review
 
 - [Implementation Experience, Product Discovery and Responsible AI Development](implementation-to-product-discovery-review.md) — Sanitized candidate evidence and suggested development; not approved accomplishments or assigned initiatives.
+
+## Continuity References
+
+- [Career Optimization and Evidence Continuity Reference](career-optimization-continuation-reference.md) — Sanitized historical career handoff; secondary context, not a new controlled career release.
