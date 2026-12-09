@@ -33,3 +33,8 @@ generate-report.py
 clean-export-file.py
 setup-environment.sh
 archive-old-files.py
+```
+
+## Runbooks
+
+- [Vendor Request Preview: Deferred Execution Runbook](vendor-request-preview-runbook.md) — Instructions only; execution and scheduling remain deferred.
