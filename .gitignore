@@ -33,3 +33,7 @@ npm-debug.log
 # Generated repository review outputs
 reports/
 repository-index.txt
+
+# Private vendor-preview deployment settings and generated output
+vendor_request_preview.local.json
+vendor-preview-output/
