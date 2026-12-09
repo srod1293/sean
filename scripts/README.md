@@ -37,6 +37,8 @@ archive-old-files.py
 
 ## Runbooks
 
+- [Vendor Request Preview: PowerShell Quick Reference](vendor-request-preview-quick-reference.md) — Command, prerequisites, terminal output and manual Outlook handoff.
+
 - [Vendor Request Preview: Deferred Execution Runbook](vendor-request-preview-runbook.md) — Instructions only; execution and scheduling remain deferred.
 
 ## Vendor request preview script
