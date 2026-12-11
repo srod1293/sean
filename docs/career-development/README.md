@@ -56,6 +56,8 @@ The `knowledge/` and `behavior/` directories support the Career Development Log 
 
 ## Proposals for Review
 
+- [Implementation Readiness, Training Effectiveness, and Product Discovery — December 7–11, 2026](2026-12-11-implementation-readiness-learning-review.md) — Sanitized weekly review; candidate evidence and unvalidated discovery exercises.
+
 - [Implementation Experience, Product Discovery and Responsible AI Development](implementation-to-product-discovery-review.md) — Sanitized candidate evidence and suggested development; not approved accomplishments or assigned initiatives.
 
 ## Continuity References
